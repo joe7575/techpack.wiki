@@ -7,7 +7,7 @@ The standard Pusher moves one item every 2 seconds. The fast Pusher will move on
 
 The simplest arrangement with a pusher is:
 
-[[/images/tutorial01|pusher with chest]]
+[[/images/tutorial01.png|pusher with chest]]
 
 
 The Pusher 
