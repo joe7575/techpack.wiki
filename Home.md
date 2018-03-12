@@ -10,7 +10,7 @@ The simplest arrangement with a pusher is:
 [[/images/tutorial01.png|pusher with chest]]
 
 Start the Pusher with a right-click. It shows the state 'running' as infotext.
-The Pusher moves items from reft to right (IN to OUT).
+The Pusher moves items from left to right (IN to OUT).
 If the source chest is empty, the Pusher goes into 'standby' state for some seconds. If the destination
 chest is full, the Pusher goes into 'blocked' state.
 All states can be read by means of the SmartLine Controller (see chap...)
@@ -38,4 +38,27 @@ To increase the throughput, one item can be added several times (blue wool) to a
 
 [[/images/tutorial05.png|distributor2]]
 
+
+## Tubelib Button/Switch, Lamp
+
+All Tubelib nodes, which can be controlled, obtain a unique number which is shown as node infotext.
+This number is used as destination address for commands.
+
+[[/images/tutorial06.png|infotext]]
+
+The Button/Switch is a simple communication node to switch on/off other nodes by means of commands.
+To switch the Pusher on/off, the number (here 0407) has to be entered into the Button formspec.
+(Don't forget the leading zeros!)
+
+[[/images/tutorial07.png|button]]
+
+This node can be configured as button or as switch. For the button configuration, times between 2 to 16 seconds are possible. 
+You can control several nodes by means of one button. In this case all numbers with blanks in between have to be entered.
+
+[[/images/tutorial08.png|button]]
+
+
+The Lamp can be switched on/off by means of the right-clicks or by means of messages commands from a Button/Switch or any other command sending node.
+
+[[/images/tutorial09.png|lamp]]
 
