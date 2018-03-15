@@ -56,4 +56,18 @@ It can craft one item every two seconds.
 [[/images/tutorial16.png|autocrafter_form]]
 
 
+## Funnel, Fast Pusher
+
+The Funnel collects dropped items and stores them in its inventory. 
+Items are sucked up when they are dropped on top of the funnel node.
+
+[[/images/tutorial17.png|funnel]]
+
+The Fast Pusher is similar to the standard Pusher, but it works with double speed (one item every second).
+
+
+
+
+
+
 
