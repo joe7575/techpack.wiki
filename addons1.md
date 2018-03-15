@@ -45,3 +45,15 @@ The Reformer is able to generate one Bio Fuel item every 6 seconds from 4 Bio Ga
 This Bio Fuel is needed by Quarry and Harvester.
 
 
+## Autocrafter
+
+The Autocrafter allows the automated crafting of items based on configured recipes.
+It can craft one item every two seconds.
+
+
+[[/images/tutorial15.png|autocrafter]]
+
+[[/images/tutorial16.png|autocrafter_form]]
+
+
+
