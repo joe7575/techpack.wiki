@@ -27,16 +27,19 @@ The Harvester has to be placed in the middle of the harvesting area.
 The Harvester processes one ground node every 4 seconds. 
 It requires one item Bio Fuel per 20 nodes.
 
-[[/images/tutorial12.png|quarry_form]]
+[[/images/tutorial12.png|harvester]]
 
 The primary function of the Harvester is to dig trees to produce wood and leaves. The leaves are needed to produce Bio Fuel.
 
 ## Fermenter and Reformer
 
-[[/images/tutorial13.png|quarry_form]]
+[[/images/tutorial13.png|fermenter]]
 
 The Fermenter is able to obtain Bio Gas from any leaves (provided by the Harvester).
 The Fermenter obtains one Bio Gas item every 4 seconds from 2 leave items.
+
+[[/images/tutorial14.png|reformer]]
+
 
 The Reformer is able to generate one Bio Fuel item every 6 seconds from 4 Bio Gas items.
 This Bio Fuel is needed by Quarry and Harvester.
