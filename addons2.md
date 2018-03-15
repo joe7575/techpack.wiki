@@ -23,19 +23,23 @@ The Door node works in the same manner than the Gate node. Also the Door nodes o
 
 [[/images/tutorial19.png|door]]
 
-The Programmer is a tool to collect node numbers (right mouse button) from Door/Gate/Lamp or other nodes to program 
-Repeater nodes (left mouse button).
-
-[[/images/tutorial20.png|]]
-
-This is especially useful if you want to switch many node like a street lights.
-
+The Programmer is a tool to collect node numbers (right mouse button) from Door/Gate/Lamp or other nodes to program
+(left mouse button) Repeater nodes.
+This is especially useful if you want to switch on/off many node at the same time like for street lights.
 
 ## Repeater
 
-[[/images/tutorial21.png|]]
+[[/images/tutorial20.png|]]
 
 The Repeater is a concentrator node to distribute received commands to all connected nodes.
-The list of destination node numbers can be programmed by means of the Programmer.
+The list of destination node numbers can easily programmed by means of the Programmer.
 
 
+## Timer
+
+The Timer (in combination with Repeater nodes) can be used to switch e.g. the street lights on/off.
+
+[[/images/tutorial21.png|]]
+
+Here the Repeater (with number 0123) and with it, the lamps behind the Repeater are switched
+on at 6 o'clock in the morning and switched off 8 o'clock in the evening.
