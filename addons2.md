@@ -29,7 +29,7 @@ This is especially useful if you want to switch on/off many node at the same tim
 
 ## Repeater
 
-[[/images/tutorial20.png|]]
+[[/images/tutorial20.png|repeater]]
 
 The Repeater is a concentrator node to distribute received commands to all connected nodes.
 The list of destination node numbers can easily programmed by means of the Programmer.
@@ -39,7 +39,20 @@ The list of destination node numbers can easily programmed by means of the Progr
 
 The Timer (in combination with Repeater nodes) can be used to switch e.g. the street lights on/off.
 
-[[/images/tutorial21.png|]]
+[[/images/tutorial21.png|timer]]
 
 Here the Repeater (with number 0123) and with it, the lamps behind the Repeater are switched
 on at 6 o'clock in the morning and switched off 8 o'clock in the evening.
+
+
+## Sequencer
+The Sequencer node allows to define sequences of on/off commands with time delays in between. 
+For this purpose, a sequence of up to 8 steps can be programmed, each with
+destination node numbers, on/off command, and time gap to the next step in seconds.
+The Sequencer can run endless or only once and can be switches on/off by other nodes.
+
+[[/images/tutorial22.png|sequencer]]
+
+In this example a lamp is switched on/off every 2 seconds (don't forget so click "Run endless")
+The  Sequencer allows also smaller times like 0.2 sec, but between the last and the first rule
+a delay of 1 sec is needed (to prevent overload situations).
