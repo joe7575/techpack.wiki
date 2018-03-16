@@ -33,8 +33,16 @@ All commands, requests and responses are send as text strings.
 | Tubelib Color Lamp    | [[/images/color_lamp.png]]   | Rx: "on", "off" | The color has to be selected by means of the node form |
 | Tubelib Door Block    | [[/images/door.png]]         | Rx: "on", "off" | The texture has to be selected by means of the node form |
 | Tubelib Gate Block    | [[/images/gate.png]]         | Rx: "on", "off" | The texture has to be selected by means of the node form |
-| Tubelib Mesecons Converter | [[/images/mesecon_converter.png]] | Tx/Rx: "on", "off" | Converter between Mesecons and Tubelib commands with Programmer support. |
-| Tubelib Repeater      | [[/images/repeater.png]] | pass trough | Distributes all received commands to all connected nodes. With Programmer support. |
-
-
-
+| Tubelib Mesecons Converter | [[/images/mesecon_converter.png]] | Tx/Rx: "on", "off" | Converter between Mesecons and Tubelib commands with Programmer support |
+| Tubelib Repeater      | [[/images/repeater.png]]     | Forwards all commands | With Programmer support |
+| Tubelib Sequencer     | [[/images/sequencer.png]]    | Rx: "on", "off", Tx: "on", "off" | |
+| Tubelib Timer         | [[/images/timer.png]]        | Tx: "on", "off" | |
+| Automatic Gravel Sieve | [[/images/gravel_sieve.png]] | - | Tube support (push/pull) |
+| SmartLine Button/Switch | [[/images/sl_button.png]]       | Tx: "on", "off" | |
+| SmartLine Controller  | [[/images/controller.png]]   | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped" |
+| SmartLine Display     | [[/images/display.png]]      | Rx: "text", "row", "clear" | see SmartLine Controller documentation |
+| SmartLine Player Detector | [[/images/detector.png]] | Tx: "on", "off" | With Programmer support |
+| SmartLine Repeater    | [[/images/sl_repeater.png]]  | Forwards all commands | With Programmer support |
+| SmartLine Sequencer   | [[/images/sl_sequencer.png]] | Rx: "on", "off", Tx: "on", "off" | |
+| SmartLine Signal Tower | [[/images/signal_tower.png]] | Rx: "green", "amber", "red", "off" <br> Req: "state" >>  state | States: "green", "amber", "red", "off" |
+| SmartLine Timer       | [[/images/sl_timer.png]]     | Tx: "on", "off" | |
