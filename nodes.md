@@ -6,6 +6,8 @@ Req:.......request/response messages the node supports
 Tx:..  ......commands the node sends to other nodes  
 Rx:.. ......commands from other nodes, the node supports  
   
+All commands, requests and responses are send as text strings.
+  
   
   
 
@@ -23,7 +25,16 @@ Rx:.. ......commands from other nodes, the node supports
 | Tubelib Fermenter     | [[/images/fermenter.png]]    | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" |
 | Tubelib Funnel        | [[/images/funnel.png]]       | - | Tube support (push/pull) |
 | Tubelib Grinder       | [[/images/grinder.png]]      | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" |
-| Tubelib Harvester     | [[/images/harvester.png]]    | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" <br> Fuel states: full", "loaded", "empty"  |
+| Tubelib Harvester     | [[/images/harvester.png]]    | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" <br> Fuel states: "full", "loaded", "empty"  |
+| Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped", "standby", "blocked" |
+| Tubelib Quarry        | [[/images/quarry.png]]       | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" <br> Fuel states: "full", "loaded", "empty"  |
+| Tubelib Reformer      | [[/images/reformer.png]]     | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" |
+| Tubelib Access Lock   | [[/images/access_lock.png]]  | Tx: "on", "off" | |
+| Tubelib Color Lamp    | [[/images/color_lamp.png]]   | Rx: "on", "off" | The color has to be selected by means of the node form |
+| Tubelib Door Block    | [[/images/door.png]]         | Rx: "on", "off" | The texture has to be selected by means of the node form |
+| Tubelib Gate Block    | [[/images/gate.png]]         | Rx: "on", "off" | The texture has to be selected by means of the node form |
+| Tubelib Mesecons Converter | [[/images/mesecon_converter.png]] | Tx/Rx: "on", "off" | Converter between Mesecons and Tubelib commands with Programmer support. |
+| Tubelib Repeater      | [[/images/repeater.png]] | pass trough | Distributes all received commands to all connected nodes. With Programmer support. |
 
 
 
