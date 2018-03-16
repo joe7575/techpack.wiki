@@ -12,8 +12,8 @@ The Tutorial is divided into the following chapters.
 
 ## TechPack provides following APIs (for Mod programmers)
 
-* Tubelib ![api.md](https://github.com/joe7575/techpack/blob/master/tubelib/api.md)
-* SmartLine Controller ![api.md](https://github.com/joe7575/techpack/blob/master/smartline/api.md)
+* [[https://github.com/joe7575/techpack/blob/master/tubelib/api.md|Tubelib API]]
+* [[https://github.com/joe7575/techpack/blob/master/smartline/api.md|SmartLine Controller API]]
 
 
 
