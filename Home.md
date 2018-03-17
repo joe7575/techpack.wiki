@@ -5,7 +5,8 @@ The Tutorial is divided into the following chapters.
 * [[Pusher, Distributor, Tubes|tubelib]]
 * [[Quarry, Grinder, Harvester, Fermenter, Reformer,...|addons1]]
 * [[Timer, Sequencer, Repeater, Gate, Access Lock,...|addons2]] 
-* [[SmartLine|SmartLine]]
+* [[SmartLine Nodes|SmartLine]]
+* [[SmartLine Controller|Controller]]
 * Gravel Sieve (tbd)
 * [[Overview over all supported Nodes|nodes]]
 
