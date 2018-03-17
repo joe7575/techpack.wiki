@@ -1,4 +1,4 @@
-# Communication Nodes
+# Timer, Sequencer, Repeater, Gate, Access Lock,...
 
 This extension provides Timer, Sequencer, Repeater, Gate, Door, Access Lock, Mesecons Converter and Color Lamp nodes, all with tubelib communication support.
 
