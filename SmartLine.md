@@ -3,19 +3,71 @@
 The following SmartLine nodes are functional identical to the Tubelib nodes with the same names,
 the only different is the node housing. (see [[addons2]])
 
-## Repeater
-[[/images/sl_repeater.png]] 
+### Button/Switch
+[[/images/sl_button.png]]  
+You can switch on/off other nodes by means of the Button/Switch.
+To switch the node on/off, the number of the node has to be entered into the Button form.
+(Don't forget the leading zeros!)
+This node can be configured as button or as switch. For the button configuration, times between 2 to 16 seconds are possible. 
+You can control several nodes by means of one button. In this case all numbers with blanks in between have to be entered.
+
+### Repeater
+[[/images/sl_repeater.png]]  
 The Repeater is a concentrator node to distribute received commands to all connected nodes.
 The list of destination node numbers can easily programmed by means of the Programmer.
 
-## Timer
-[[/images/sl_timer.png]] 
+### Timer
+[[/images/sl_timer.png]]  
 The Timer is for a daytime controlled sending of commands e.g. to switch street lights on/off.
 
-## Sequencer
-[[/images/sl_sequencer.png]] 
+### Sequencer
+[[/images/sl_sequencer.png]]  
 The Sequencer node allows to define sequences of on/off commands with time delays in between. 
 For this purpose, a sequence of up to 8 steps can be programmed, each with
 destination node numbers, on/off command, and time gap to the next step in seconds.
 The Sequencer can run endless or only once and can be switches on/off by other nodes.
+
+## New SmartLine Nodes
+
+### Player Detector
+[[/images/detector.png]]  
+The Player Detector sends a "on" command to all connected nodes, when a player is nearby (4 nodes radius).
+The player name can be requested by means of a "name" request command (see [[Controller|Controller]])
+The Player Detector can be programmed with player names (with blanks in between). In this case only the "known"
+players trigger the command.
+
+### Signal Tower
+[[/images/signal_tower.png]]  
+A Signal Tower is used to indicate machine or controller states optically. The Signal Tower 
+has green, amber, and red lamps, which can be switched on by means of the 
+corresponding commands "green", "amber", "red", and "off".
+In addition the Signal Tower supports to request the node state, which is "green", "amber", "red", or "off".
+(To control the Signal Tower, see [[Controller|Controller]])
+
+### Display
+[[/images/display.png]]  
+The Display is used for text outputs from the Controller.
+Is supports commands to clear the screen, position related output and scroll mode. 
+(To control the Display, see [[Controller|Controller]])
+
+### Controller
+[[/images/controller.png]]  
+The most complex node of SmartLine is the SmartLine Controller, a 'computer' to control and monitor Tubelib based machines.
+You don't need any programming skills, it is more like a configuration based on rules with conditions and actions.
+    
+Examples for conditions are:
+ - the Player Detector detects a player
+ - a button is pressed
+ - a node state is fault, blocked, standby,...
+ - a timer is expired 
+
+Examples for actions are:
+ - switch on/off tubelib nodes, like lamps, door blocks, machines
+ - send mail/chat messages to the owner
+ - output a text message to the display
+ - set timer variables 
+ - set/reset flag variables
+
+(see [[Controller|Controller]])
+
 
