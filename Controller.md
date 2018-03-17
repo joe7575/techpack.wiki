@@ -27,9 +27,9 @@ If the condition(s) is/are true, the action in the same row (rule) is executed.
 But the action is executed only once. The condition has to become false and then true
 again, to trigger the action again.
 
-For example: If you turn on a switch, the connected lamp is turned on. It is normally nit useful
+For example: If you turn on a switch, the connected lamp is turned on. It is normally not useful
 to send cyclically "on" commands to the lamp as long as the switch is turned on.
-But turn off the lamp, you have to define a second rule.
+But to turn off the lamp, you have to define a second rule.
 
 [[/images/tutorial24.png|controller example1]]
 
@@ -50,15 +50,17 @@ The controller has a state page which shows the current state of each rule.
 [[/images/tutorial25.png|controller state page]]
 
 Condition 1 in row 1 is currently true (green color), the action in row 1 was executed but is currently out-of-date (red color).
-Condition 1 in row 2 is currently false (red color), the action in row 2 was not executed (red color).
+Condition 1 in row 2 is currently false (red color), the action in row 2 is not active (grey color).
 
   
 [[/images/tutorial26.png|controller state page]]
 
 Now Condition 1 in row 2 is true (green color) and the action in row 2 was currently executed (green color).
 
+To update the states you have to use the update button.
 
 
+------------------------------------------------------------------
 
 Variables and timers: 
  - 8 flags (set/reset) can be used to store conditions 
@@ -69,13 +71,6 @@ Variables and timers:
    for delayed actions. 
 
 The controller executes all rules once per second. 
-Independent how long the input condition stays 'true',
-the corresponding action will be triggered only once.
-The condition has to become false and then true again, to 
-re-trigger/execute the action again.
-
-The 'label' has no function. It is only used
-to give rules a name.
 
 Edit command examples:
  - 'x 1 8'  exchange rows 1 with row 8
