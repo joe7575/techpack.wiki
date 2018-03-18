@@ -113,7 +113,7 @@ An easier way to implement a blinking light is to use a Sequencer, but this exam
 ### Output the Pusher State cyclically on the Display
 To show a node state on the display, the following rules can be used:
 
-[[/images/tutorial28.png|action and times]]
+[[/images/tutorial29.png|action and times]]
 
 * Rule 1 clears the display after start of the Controller
 * Condition 1 or rule 2 reads the state from the Pusher and checks it for false. This will never be true, thus we need condition 2.
