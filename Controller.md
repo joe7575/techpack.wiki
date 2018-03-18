@@ -118,7 +118,7 @@ To show a node state on the display, the following rules can be used:
 * Rule 1 clears the display after start of the Controller
 * Condition 1 or rule 2 reads the state from the Pusher and checks it for false. This will never be true, thus we need condition 2.
 * Condition 2 uses the toggle flag which causes the action is executed every second time
-* The action in rule 2 uses the type "Display: overwrite one line" and the text "Pusher is \*". The '\*' character is a reverence to the received state from the same rule.
+* The action in rule 2 uses the type "Display: overwrite one line" and the text "Pusher is \*". The '\*' character is a reference to the received state from the same rule.
 
 The same rule in text form:
 ```
