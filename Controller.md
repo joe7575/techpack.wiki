@@ -91,3 +91,42 @@ The commands work according to the following examples:
 - 'c 1 2'  copy row 1 to 2
 - 'd 3'    delete row 3
 
+
+## Further Examples
+
+### Use of Action Flags and Timers
+To trigger more than one action based on one condition, the action flags are used.  
+To trigger an action delayed, a timer is used.
+
+The following example shows, how a blinking light could be implemented:
+[[/images/tutorial28.png|action and times]]
+
+* Rule 1 start the timer t1 after the Controller is started
+* The Action in Rule 2 is executed, after t1 is expired. It turns the light (0482) on.
+* The action flag action2 is used to start timer t2
+* The Action in Rule 4 is executed, after t2 is expired. It turns the light (0482) off.
+* The action flag action4 is used to start timer t1
+
+An easier way to implement a blinking light is to use a Sequencer, but this example shows how to use action flags and timers.
+
+
+### Output the Pusher State cyclically on the Display
+To show a node state on the display, the following rules can be used:
+
+[[/images/tutorial28.png|action and times]]
+
+* Rule 1 clears the display after start of the Controller
+* Condition 1 or rule 2 reads the state from the Pusher and checks it for false. This will never be true, thus we need condition 2.
+* Condition 2 uses the toggle flag which causes the action is executed every second time
+* The action in rule 2 uses the type "Display: overwrite one line" and the text "Pusher is *". The '*' character is a reverence to the received state from the same rule.
+
+The same rule in text form:
+```
+IF  'node state request' from '0479' is 'false'  OR  'toggle flag'  THEN  'Display: overwrite on line' number '0484'   Display line '2' text 'Pusher is *'
+```
+
+
+
+
+
+
