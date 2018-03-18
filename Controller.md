@@ -14,6 +14,8 @@ Actions are:
  - output a text message to the display
  - set timer variables 
  - set/reset flag variables
+
+## Rules Window
  
 [[/images/tutorial23.png|controller form]]
 
@@ -39,13 +41,17 @@ how the controller operates.
 
 The label is only used to describe the rules, it is not needed for the rule execution.
 
-Condition 1 (```i(0481)==on```) is the inputs from the switch. If this is "on" the 
+Condition 1 ```i(0481)==on``` is the inputs from the switch. If this is "on" the 
 action ```cmnd(0482,on)``` is executes, which turns the lamp on.
 "0481" is the number of the switch, "0482" the number of the lamp.
 
 The second row is used to switch the lamp off again.
+The second condition in both rules is not needed. In this case use ```or``` as operator and ```false``` as second condition.
 
-The controller has a state page which shows the current state of each rule.
+
+## States Window
+
+The Controller has a states window which shows the current state of each rule.
 
 [[/images/tutorial25.png|controller state page]]
 
@@ -57,28 +63,31 @@ Condition 1 in row 2 is currently false (red color), the action in row 2 is not 
 
 Now Condition 1 in row 2 is true (green color) and the action in row 2 was currently executed (green color).
 
+  
+[[/images/tutorial27.png|controller state page]]
+
+The states window shows in addition:
+* Received input commands from other nodes
+* Used Timers and their values
+* Used Flags and their values
+* Running time of the Controller in seconds
+
 To update the states you have to use the update button.
 
 
-------------------------------------------------------------------
+## Flags and Timers
 
-Variables and timers: 
- - 8 flags (set/reset) can be used to store conditions 
-    for later use.
- - Action flags (one flag for each rule, set when action is executed)
-    The flag can be used as condition for subsequent rules.
- - 8 timers (resolution in seconds) can be use
-   for delayed actions. 
+The Controller support:
+- 8 flags (f1..f8) to store conditions (true/false) for later use
+- 8 timers (resolution in seconds) to delayed actions 
+- Action flags (one flag for each rule, is set when the action was executed. The flag can be used as condition for subsequent rules.
 
-The controller executes all rules once per second. 
 
-Edit command examples:
- - 'x 1 8'  exchange rows 1 with row 8
- - 'c 1 2'  copy row 1 to 2
- - 'd 3'    delete row 3
+## Edit commands
 
-The state view shows the current state of all rules.
-The colors show, if conditions are true or false and
-if actions were already executed or not.
-It has a 'update' button to update the view.
+The Controller supports the exchange, copy and delete row commands, entered into the command field.
+The commands work according to the following examples:
+- 'x 1 8'  exchange rows 1 with row 8
+- 'c 1 2'  copy row 1 to 2
+- 'd 3'    delete row 3
 
