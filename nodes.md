@@ -22,13 +22,13 @@ All commands, requests and responses are send as text strings.
 | default Locked Chest  | [[/images/chest.png]]        | - | Tube support (push/pull) |
 | default Furnace       | [[/images/furnace.png]]      | - | Tube support (push/pull), "burnable" items are used as fuel |
 | Tubelib Autocrafter   | [[/images/autocrafter.png]]  | - | Tube support (push/pull) |
-| Tubelib Fermenter     | [[/images/fermenter.png]]    | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" |
+| Tubelib Fermenter     | [[/images/fermenter.png]]    | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" |
 | Tubelib Funnel        | [[/images/funnel.png]]       | - | Tube support (push/pull) |
-| Tubelib Grinder       | [[/images/grinder.png]]      | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" |
-| Tubelib Harvester     | [[/images/harvester.png]]    | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" <br> Fuel states: "full", "loaded", "empty"  |
+| Tubelib Grinder       | [[/images/grinder.png]]      | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" |
+| Tubelib Harvester     | [[/images/harvester.png]]    | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" <br> Fuel states: "full", "loaded", "empty"  |
 | Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped", "standby", "blocked" |
-| Tubelib Quarry        | [[/images/quarry.png]]       | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" <br> Fuel states: "full", "loaded", "empty"  |
-| Tubelib Reformer      | [[/images/reformer.png]]     | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "blocked" |
+| Tubelib Quarry        | [[/images/quarry.png]]       | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" <br> Fuel states: "full", "loaded", "empty"  |
+| Tubelib Reformer      | [[/images/reformer.png]]     | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" |
 | Tubelib Access Lock   | [[/images/access_lock.png]]  | Tx: "on", "off" | |
 | Tubelib Color Lamp    | [[/images/color_lamp.png]]   | Rx: "on", "off" | The color has to be selected by means of the node form |
 | Tubelib Door Block    | [[/images/door.png]]         | Rx: "on", "off" | The texture has to be selected by means of the node form |

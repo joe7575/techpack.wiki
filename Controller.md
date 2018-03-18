@@ -125,7 +125,7 @@ The same rule in text form:
 IF  'node state request' from '0479' is 'false'  OR  'toggle flag'  THEN  'Display: overwrite on line' number '0484'   Display line '2' text 'Pusher is *'
 ```
 
-
+For an overview over all supported nodes, see [[nodes(nodes]].
 
 
 
