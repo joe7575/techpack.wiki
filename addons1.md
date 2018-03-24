@@ -14,7 +14,7 @@ The Quarry digs a hole with 5x5 nodes large and up to 25 nodes deep. It starts w
 
 The quarry depth and the start level can be configured. A level of 0 is the level of the Quarry itself. 
 A level of -1 corresponds to the colored block from the image above.
-The Quarry is able to dig different kinds of the following nodes: cobble, stone, dirt, sand, but also cactus, snow, ice, and corals.
+The Quarry is able to dig different kinds of the following nodes: cobble, stone, dirt, sand, but also snow, ice, and corals.
 The Quarry digs one node every 4 seconds.	It requires one item Bio Fuel per 16 nodes.
 
 [[/images/tutorial11.png|quarry_form]]
