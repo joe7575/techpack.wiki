@@ -18,7 +18,10 @@ The list of destination node numbers can easily programmed by means of the Progr
 
 ### Timer
 [[/images/sl_timer.png]]  
-The Timer is for a daytime controlled sending of commands e.g. to switch street lights on/off.
+The Timer is for a daytime controlled sending of commands e.g. to turn street lights on/off.
+The timer checks the time every few seconds. If the block was just loaded, the timer will check the last 4 hours
+for commands.
+
 
 ### Sequencer
 [[/images/sl_sequencer.png]]  

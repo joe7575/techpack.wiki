@@ -37,12 +37,14 @@ The list of destination node numbers can easily programmed by means of the Progr
 
 ## Timer
 
-The Timer (in combination with Repeater nodes) can be used to switch e.g. the street lights on/off.
+The Timer (in combination with Repeater nodes) can be used to turn e.g. the street lights on/off.
 
 [[/images/tutorial21.png|timer]]
 
 Here the Repeater (with number 0123) and with it, the lamps behind the Repeater are switched
 on at 6 o'clock in the morning and switched off 8 o'clock in the evening.
+The timer checks the time every few seconds. If the block was just loaded, the timer will check the last 4 hours
+for commands.
 
 
 ## Sequencer
