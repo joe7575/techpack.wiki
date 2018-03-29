@@ -20,6 +20,7 @@ All commands, requests and responses are send as text strings.
 | Tubelib Pusher        | [[/images/pusher.png]]       | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped", "standby", "blocked" |
 | default Chest         | [[/images/chest.png]]        | - | Tube support (push/pull) |
 | default Locked Chest  | [[/images/chest.png]]        | - | Tube support (push/pull) |
+| Tubelib Protected Chest  | [[/images/chest.png]]        | - | Tube support (push/pull) |
 | default Furnace       | [[/images/furnace.png]]      | - | Tube support (push/pull), "burnable" items are used as fuel |
 | Tubelib Autocrafter   | [[/images/autocrafter.png]]  | - | Tube support (push/pull) |
 | Tubelib Fermenter     | [[/images/fermenter.png]]    | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" |

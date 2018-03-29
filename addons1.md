@@ -66,8 +66,12 @@ Items are sucked up when they are dropped on top of the funnel node.
 The Fast Pusher is similar to the standard Pusher, but it works with double speed (one item every second).
 
 
+## Protected Chest
 
+[[/images/chest.png]] 
 
+The Protected Chest is useful in protected areas (by means of any protection mod). Only players with
+interaction rights on that position can take/move item from/to the chest.
 
 
 
