@@ -58,3 +58,20 @@ The Sequencer can run endless or only once and can be switches on/off by other n
 In this example a lamp is switched on/off every 2 seconds (don't forget so click "Run endless")
 The  Sequencer allows also smaller times like 0.2 sec, but between the last and the first rule
 a delay of 1 sec is needed (to prevent overload situations).
+
+
+## Color Lamp
+
+[[/images/tutorial30.png|color_block]]
+
+The Color Lamp is available in two version, with and without unifieddyes support.
+If unifieddyes is not installed, the node color can be configured after node placement with 
+the right mouse button. In this case 12 different colors available.
+[[/images/tutorial31.png|color_block]]
+
+If unifieddyes is installed, the node color can be changed according to the following:
+- Get some flowers, cactus, or coal.
+- Make some dye, maybe mix some of those dyes together to get more colors.
+- Place a color block on the ground.
+- Wield some dye and punch the block to change its color.
+
