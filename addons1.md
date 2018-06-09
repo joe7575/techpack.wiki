@@ -20,6 +20,11 @@ The Quarry digs one node every 4 seconds.	It requires one item Bio Fuel per 16 n
 [[/images/tutorial11.png|quarry_form]]
 
 
+## Grinder
+
+The Grinder grinds all kinds of cobblestone to gravel, gravel to sand, and sand to clay.
+
+
 ## Harvester
 
 The Harvester is used to farm crops and trees.  The machine is able to harvest an square area of up to 41x41 nodes (radius = 20).
