@@ -2,10 +2,10 @@
 
 The SaferLua Controller is heavily based on [[SaferLua|safer_lua]], a Lua sandbox for safe and secure Lua programs.
 
-All available function to control other nodes are documented ingame (Lua controller menu).
+All available function to control other nodes are documented in game (Lua controller menu).
 
-The controller needs battery power to work. The needed power is directly 
-dependent on the CPU time the controller consumes.
+The controller needs battery power to work. The battery has to be placed near the controller (1 node distance).
+The needed battery power is directly dependent on the CPU time the controller consumes.
 
 Thus, it is important to reduce the controller execution time as much as possible.
 
