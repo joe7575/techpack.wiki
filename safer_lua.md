@@ -22,7 +22,7 @@ SaferLua application are divided in two parts:
 ### Example
 
 
-`init` code, executed first::
+`init` code, executed first:
 
     init()
         a = 1
@@ -38,6 +38,10 @@ SaferLua application are divided in two parts:
 ``ticks`` is a counter, incremented for each call of ``loop``.
 ``elapsed`` is the amount of elapsed time since the last call, relevant 
 only if the area was unloaded in the meantime.
+
+All available functions have the '$' prefix, like ``$print``.
+Beside '$print' the controller has only a limited number of supported functions.
+Functions have to be registered by the mod which uses SaferLua.
 
 
 ### Store
