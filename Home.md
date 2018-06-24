@@ -7,6 +7,7 @@ The Tutorial is divided into the following chapters.
 * [[Timer, Sequencer, Repeater, Gate, Access Lock,...|addons2]] 
 * [[SmartLine Nodes|SmartLine]]
 * [[SmartLine Controller|Controller]]
+* [[SaferLua Controller|Controller2]]
 * Gravel Sieve (tbd)
 * [[Overview over all supported Nodes|nodes]]
 
