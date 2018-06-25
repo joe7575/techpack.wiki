@@ -17,10 +17,28 @@ One possibility is to increase the cycle time for code blocks via the ``ticks`` 
 
 This block will be executed only every 10 ticks (every 10 seconds).
 
+Real init() example:
 
+    DISPLAY = "1234"
+    min = 0
+    
+Real loop() example:
 
-
-
-
-
-
+    -- call code every 60 sec
+    if ticks % 60 == 0 then
+      -- output time in minutes
+      min = min + 1
+      $display(DISPLAY, 1, min, " min")
+    
+      -- Cactus chest overrun
+      sts = $get_status("1234")
+      if sts == "blocked" then $display(DISPLAY, 2, "Cactus full") end
+    
+      -- Tree overrun
+      sts = $get_status("1089")
+      if sts == "blocked" then $display(DISPLAY, 3, "Tree full") end
+    
+      -- Furnace fuel empty
+      sts = $get_status("7895")
+      if sts == "standby" then $display(DISPLAY, 4, "Furnace fuel") end
+    end
