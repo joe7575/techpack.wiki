@@ -17,12 +17,14 @@ One possibility is to increase the cycle time for code blocks via the ``ticks`` 
 
 This block will be executed only every 10 ticks (every 10 seconds).
 
-Real init() example:
+## Real example: Monitoring chest & furnace
+
+init() code:
 
     DISPLAY = "1234"
     min = 0
     
-Real loop() example:
+loop() code:
 
     -- call code every 60 sec
     if ticks % 60 == 0 then
