@@ -2,8 +2,6 @@
 
 The SaferLua Controller is heavily based on [[SaferLua|safer_lua]], a Lua sandbox for safe and secure Lua programs.
 
-All available function to control other nodes are documented in game (Lua controller menu).
-
 The controller needs battery power to work. The battery has to be placed near the controller (1 node distance).
 The needed battery power is directly dependent on the CPU time the controller consumes.
 
@@ -44,3 +42,8 @@ loop() code:
       sts = $get_status("2895")  -- read pusher status
       if sts == "standby" then $display(DISPLAY, 4, "Furnace fuel") end
     end
+
+``$get_status("1034")`` is the command to read status string ('running', 'stopped', 'blocked', 'standby', 'fault') from a tubelib compatible node, like Pushers, Harvester, Quarry, and so on.  
+``$display("0665", 3, "Tree full")`` is the command,to write the text line "Tree full" in row 3 of the display with number "0665"
+
+All available commands to control other nodes are documented in game (Lua controller menu).
