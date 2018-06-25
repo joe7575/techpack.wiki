@@ -33,14 +33,14 @@ loop() code:
       $display(DISPLAY, 1, min, " min")
     
       -- Cactus chest overrun
-      sts = $get_status("1034") -- pusher status
+      sts = $get_status("1034") -- read pusher status
       if sts == "blocked" then $display(DISPLAY, 2, "Cactus full") end
     
       -- Tree chest overrun
-      sts = $get_status("1089")  -- pusher status
+      sts = $get_status("1089")  -- read pusher status
       if sts == "blocked" then $display(DISPLAY, 3, "Tree full") end
     
       -- Furnace fuel empty
-      sts = $get_status("2895")  -- pusher status
+      sts = $get_status("2895")  -- read pusher status
       if sts == "standby" then $display(DISPLAY, 4, "Furnace fuel") end
     end

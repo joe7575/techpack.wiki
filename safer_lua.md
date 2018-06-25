@@ -4,10 +4,11 @@ A subset of the language Lua for safe and secure Lua sandboxes with:
  - limited code length
  - limited execution time
  - limited memory use
- - limited posibilities to call functions
+ - limited possibilities to call functions
 
-SaferLua follows the standard Lua syntax with the following exceptions:
+SaferLua follows the standard Lua syntax with the following restrictions:
  - no loops (for, while, repeat)
+ - no functions (at the moment)
  - no table constructor {..}, see Store for an alternative
  - limited set of available functions
 
@@ -39,9 +40,19 @@ SaferLua application are divided in two parts:
 ``elapsed`` is the amount of elapsed time since the last call, relevant 
 only if the area was unloaded in the meantime.
 
-All available functions have the '$' prefix, like ``$print``.
-Beside '$print' the controller has only a limited number of supported functions.
-Functions have to be registered by the mod which uses SaferLua.
+SaferLua has a limited number of supported functions:
+ - math.floor
+ - math.abs
+ - math.max
+ - math.min
+ - math.random,
+ - tonumber
+ - tostring
+ - type
+ - print
+
+SaferLua applications like the Lua Controller have additional commands like the ``$print``.
+All commands start with the character '$', like ``$get_status()`` or ``$send_cmnd()``
 
 
 ### Store
