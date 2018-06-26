@@ -45,7 +45,7 @@ SaferLua has a limited number of supported functions:
  - math.abs
  - math.max
  - math.min
- - math.random,
+ - math.random
  - tonumber
  - tostring
  - type

@@ -48,3 +48,9 @@ loop() code:
 ``$display("0665", 3, "Tree full")`` is the command,to write the text line "Tree full" in row 3 of the display with number "0665".
 
 All available commands to control other nodes are documented in game (Lua controller menu).
+
+The controller will be restarted (init() is called) every time the Minetest server starts again.
+To store data non-volatile a Server node is available, which can be addressed via the commands ``$server_read()`` and ``$server_write()``. The Server node can be placed everywhere. It can also be used for communication purposes between several Controllers.
+
+
+
