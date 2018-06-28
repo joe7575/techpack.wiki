@@ -33,4 +33,4 @@ Further reading:
 * [[Data Structures]]
 
 See also:
-* [SaferLua Controller examples[|Examples]]
+* [[SaferLua Controller examples|Examples]]
