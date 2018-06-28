@@ -36,7 +36,7 @@ normal loop cycle). In this case the system variable event is set:
 
     if event then
         -- event has occurred
-        if $input("3456") == "on then  -- check input from node with the number "3456"
+        if $input("3456") == "on" then  -- check input from node with the number "3456"
             -- do some action...
         end
     end
