@@ -36,7 +36,10 @@ normal loop cycle). In this case the system variable event is set:
 
     if event then
         -- event has occurred
+        if $input("3456") == "on then  -- check input from node with the number "3456"
+            -- do some action...
+        end
     end
 
-The first occurred event will directly processed, further events will may be delayed. The SaferLua Controller
+The first occurred event will directly processed, further events may be delayed. The SaferLua Controller
 allows a maximum of one event per second.
