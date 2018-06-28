@@ -24,6 +24,11 @@ SaferLua directly supports the following standard functions:
  - tostring
  - type
 
+Each SaferLua program has access to the following system variables:
+- ticks - a counter increment for each call of `loop()`
+- elapsed - the amount of seconds since the last call of `loop()` 
+- event - a boolean flag (true/false) to signal the execution of `loop()` based on an event. See [[Loops and Events]]
+
 Further functions and commands may be available by the mod using SaferLua.
 _Commands_ are functions to control the game environment like for [[TechPack nodes|nodes]].
 All _Commands_ start with the character '$', like `$print()`.
