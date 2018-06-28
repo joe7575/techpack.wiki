@@ -9,6 +9,7 @@ _Arrays_ are lists of elements, which can be addressed by means of an index. An 
 - get(idx)          - return the value of the array element on index `idx`
 - remove(idx)       - remove the array element on index `idx`
 - insert(idx, val)  - insert a new element at index `idx` (the array becomes one element longer)
+- size()            - read the size of the _array_
 
 Example:
 
@@ -17,6 +18,7 @@ Example:
     a.insert(5,7)          --> {1,2,3,4,7,6}
     a.remove(3)            --> {1,2,4,7,6}
     a.insert(1, "hello")   --> {"hello",1,2,4,7,6}
+    a.size()               --> function returns 10
 
 ## Stores
 Unlike _arrays_, which are indexed by a range of numbers, _stores_ are indexed by keys, which can be a string or a number. The main operations on a _store_ are storing a value with some key and extracting the value given the key.
@@ -24,6 +26,7 @@ The _store_ has the following methods:
  - set(key, val)   - store/overwrite the value `val` behind the keyword `key`
  - get(key) - read the value behind `key`      
  - del(key) - delete a value
+ - size()   - read the size of the _store_
 
 Example:
 
@@ -32,6 +35,7 @@ Example:
     s.get("val")           --> returns 12
     s.set(0, "hello")      --> {val = 12, [0] = "hello"}
     s.del("val")           --> {[0] = "hello"}
+    s.size()               --> function returns 6
 
 ## Sets
 A _set_ is an unordered collection with no duplicate elements. The basic use of a _set_ is to test if an element is in the _set_, e.g. if a player name is stored in the _set_.
@@ -39,6 +43,7 @@ The _set_ has the following methods:
  - add(val)  - add a value to the _set_
  - del(val) - delete a value from the _set_
  - has(val) - test if value is stored in the _set_
+ - size()  - read the size of the _set_
 
 Example:
 
@@ -47,5 +52,6 @@ Example:
     s.del("Tom")                      --> {Lucy = true, Joe = true, Susi = true}
     s.has("Tom")                      --> function returns `true`
     s.has("Mike")                     --> function returns `false`
+    s.size()                          --> function returns 11
 
 All tree types of data structures allow nested elements, e.g. you can store a _set_ in a _store_ or an _array_.
