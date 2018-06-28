@@ -54,4 +54,8 @@ Example:
     s.has("Mike")                     --> function returns `false`
     s.size()                          --> function returns 11
 
-All tree types of data structures allow nested elements, e.g. you can store a _set_ in a _store_ or an _array_.
+All three types of data structures allow nested elements, e.g. you can store a _set_ in a _store_ or an _array_ and so on. But note that the overall size of the data structure can't exceed the predefined limit. This value is configurable for the server admin. The default value is 1000.
+The configured limit can be read via `$maxDataStructSize()`:
+
+    $maxDataStructSize()  --> function return the limit, e.g. 1000
+
