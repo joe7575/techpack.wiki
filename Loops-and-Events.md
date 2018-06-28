@@ -5,7 +5,7 @@ The [[SaferLua Controller]] distinguishes between the initialization phase (just
 ## Initialization
 During the initialization phase the function `init()` is executed once. The `init()` function is typically used to initialize variables, e.g. clean the display, or reset other [[nodes]]:
 
-    # initialize variables
+    -- initialize variables
     counter = 1
     table = Store()
     player_name = "unknown"
