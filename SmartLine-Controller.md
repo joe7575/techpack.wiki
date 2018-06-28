@@ -1,4 +1,4 @@
-# SmartLine Controller
+# THIS IS WORK IN PROGRESS
 
 The SmartLine Controller allows to control other Tubelib compatible nodes by means of rules.
 These rules allow to execute actions based on conditions.
