@@ -23,11 +23,10 @@ SaferLua directly supports the following standard functions:
  - tonumber
  - tostring
  - type
- - print
 
 Further functions and commands may be available by the mod using SaferLua.
 _Commands_ are functions to control the game environment like for [[TechPack nodes|nodes]].
-All _Commands_ start with the character '$', like `$print()` `$event()`.
+All _Commands_ start with the character '$', like `$print()`.
 
 Further reading:
 * [[Events and Loops]]
