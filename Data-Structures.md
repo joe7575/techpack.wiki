@@ -38,7 +38,7 @@ A _set_ is an unordered collection with no duplicate elements. The basic use of 
 The _set_ has the following methods:
  - add(val)  - add a value to the _set_
  - del(val) - delete a value from the _set_
- - has(val) - test if value stored in the _set_
+ - has(val) - test if value is stored in the _set_
 
 Example:
 
