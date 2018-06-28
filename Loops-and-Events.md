@@ -27,7 +27,7 @@ The provided number must be an integer value.
 The cycle frequency can be changed in the `init()` function, but also in the `loop()` function.
 
 ## Events
-To have the possibility to react directly on a received commands, the SaferLua Controller supports events.
+To have the possibility to react directly on a received commands, the [[SaferLua Controller]] supports events.
 Events are usually turned off, but can be activated with the command `events()`:
 
     $events(true)    - activate events
@@ -43,5 +43,5 @@ normal loop cycle). In this case the system variable event is set:
         end
     end
 
-The first occurred event will directly processed, further events may be delayed. The SaferLua Controller
+The first occurred event will directly processed, further events may be delayed. The [[SaferLua Controller]]
 allows a maximum of one event per second.
