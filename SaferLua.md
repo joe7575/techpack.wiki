@@ -1,6 +1,6 @@
 # THIS IS WORK IN PROGRESS
 
-SaferLua [safer_lua] is a programming mod/library with a subset of the language [[https://www.lua.org/manual/5.1/|Lua]] for safe and secure Lua sandboxes with:
+SaferLua [safer_lua] is a programming mod/library with a subset of the language  [Lua](https://www.lua.org/manual/5.1/) for safe and secure Lua sandboxes with:
  - limited code length
  - limited execution time
  - limited memory use
@@ -30,6 +30,8 @@ _Commands_ are functions to control the game environment like for [[TechPack nod
 All _Commands_ start with the character '$', like `$print()` `$event()`.
 
 Further reading:
-* [[Event and Loops]]
+* [[Events and Loops]]
 * [[Data Structures]]
-* [[Examples]]
+
+See also:
+* [SaferLua Controller examples[|Examples]]
