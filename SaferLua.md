@@ -25,7 +25,7 @@ SaferLua directly supports the following standard functions:
  - type
 
 Each SaferLua program has access to the following system variables:
-- ticks - a counter increment for each call of `loop()`
+- ticks - a counter increment for each call of `loop()`. See [[Examples]]
 - elapsed - the amount of seconds since the last call of `loop()` 
 - event - a boolean flag (true/false) to signal the execution of `loop()` based on an event. See [[Loops and Events]]
 
