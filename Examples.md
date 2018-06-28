@@ -3,33 +3,14 @@
 ## Simple Counter
 `init` code, executed first:
 
-init()
+    a = 1
 
-   a = 1
-
-end
-
-``loop`` code, executed cyclically:
-
-loop(ticks, elapsed)
+`loop` code, executed cyclically:
 
     a = a + 1
     $print("a = ", a)
 
 end
-
-``ticks`` is a counter, incremented for each call of ``loop``.
-``elapsed`` is the amount of elapsed time since the last call, relevant 
-only if the area was unloaded in the meantime.
-
-
-## One possibility is to increase the cycle time for code blocks via the ``ticks`` counter:
-
-    if ticks % 10 == 0 then
-        -- code block to do the job...
-    end
-
-This block will be executed only every 10 ticks (every 10 seconds).
 
 ## Real example: Monitoring chest & furnace
 
@@ -59,7 +40,7 @@ loop() code:
       if sts == "standby" then $display(DISPLAY, 4, "Furnace fuel") end
     end
 
-`$get_status("1034")` is the command to read the status string ('running', 'stopped', 'blocked', 'standby', 'fault') from a tubelib compatible node, like Pushers, Harvester, Quarry, and so on.
+`$get_status("1034")` is the command to read the status string from a tubelib compatible node, like Pushers, Harvester, Quarry, and so on.
 
-``$display("0665", 3, "Tree full")`` is the command,to write the text line "Tree full" in row 3 of the display with number "0665".
+`$display("0665", 3, "Tree full")` is the command,to write the text line "Tree full" in row 3 of the display with number "0665".
 
