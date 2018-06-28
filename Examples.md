@@ -1,11 +1,11 @@
 # THIS IS WORK IN PROGRESS
 
 ## Simple Counter
-`init` code, executed first:
+init() code:
 
     a = 1
 
-`loop` code, executed cyclically:
+loop() code:
 
     a = a + 1
     $print("a = ", a)
