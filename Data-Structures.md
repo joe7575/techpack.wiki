@@ -19,11 +19,11 @@ Example:
     a.insert(1, "hello")   --> {"hello",1,2,4,7,6}
 
 ## Stores
-Unlike _arrays_, which are indexed by a range of numbers, _stores_ are indexed by keys, which can be a strings or numbers. The main operations on a _store_ are storing a value with some key and extracting the value given the key.
+Unlike _arrays_, which are indexed by a range of numbers, _stores_ are indexed by keys, which can be a string or a number. The main operations on a _store_ are storing a value with some key and extracting the value given the key.
 The _store_ has the following methods:
- - set(key, val)   - store the value `val` behind the keyword 'key'
- - get(key)       
- - del(key)
+ - set(key, val)   - store/overwrite the value `val` behind the keyword `key`
+ - get(key) - read the value behind `key`      
+ - del(key) - delete a value
 
 Example:
 
@@ -34,8 +34,18 @@ Example:
     s.del("val")           --> {[0] = "hello"}
 
 ## Sets
-A set is an unordered collection with no duplicate elements. The basic use of a set is to test if an element is in the set, e.g. if a player name is stored in the set.
-Lookup(val, ...) as "true" list with:
- - add(val)
- - del(val)
- - has(val)
+A _set_ is an unordered collection with no duplicate elements. The basic use of a _set_ is to test if an element is in the _set_, e.g. if a player name is stored in the _set_.
+The _set_ has the following methods:
+ - add(val)  - add a value to the _set_
+ - del(val) - delete a value from the _set_
+ - has(val) - test if value stored in the _set_
+
+Example:
+
+    s = Set("Tom", "Lucy", "Joe")     --> {Tom = true, Lucy = true, Joe = true}
+    s.add("Susi")                     --> {Tom = true, Lucy = true, Joe = true, Susi = true}
+    s.del("Tom")                      --> {Lucy = true, Joe = true, Susi = true}
+    s.has("Tom")                      --> function returns `true`
+    s.has("Mike")                     --> function returns `false`
+
+All tree types of data structures allow nested elements, e.g. you can store a _set_ in a _store_ or an _array_.
