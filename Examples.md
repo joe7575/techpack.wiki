@@ -1,4 +1,4 @@
-### Example
+# THIS IS WORK IN PROGRESS
 
 
 `init` code, executed first:
@@ -17,43 +17,3 @@
 ``ticks`` is a counter, incremented for each call of ``loop``.
 ``elapsed`` is the amount of elapsed time since the last call, relevant 
 only if the area was unloaded in the meantime.
-
-
-
-### Store
-
-
-Store is a secure shell over the Lua table type.
-It can be used for records ``{key = value}`` and lists ``{1,2,3,4}``
- 
-For records:
-
-    tbl = Store()        --> {}
-    tbl.set(key,value)   --> {key = value}
-    tbl.get(key)         --> returns value
-
-
-'key' can be a number or string  
-'value' can be number, string, boolean, or Store  
-
-Example: tbl.set("a","test")
- 
-For lists::
-
-    tbl = Store(1,2,3,4)  --> {1,2,3,4}
-    tbl.insert(pos, value)
-    tbl.remove(pos)
-
-'pos' must be a number
-
-
-Available Methods:
-
-    tbl.set(key, value)      --> add/set a value
-    tbl.get(key)	            --> read a value
-    tbl.size()               --> return the calculated table size
-    tbl.insert(pos, value)   --> insert value at 'pos' into the list
-    tbl.remove(pos)          --> return and remove the value at 'pos' from the list
-    tbl.sort()               --> sort the list
-    tbl.dump()               --> format the list as string for debugging purposes
-
