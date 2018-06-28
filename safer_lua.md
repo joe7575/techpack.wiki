@@ -1,3 +1,5 @@
+# THIS IS WORK IN PROGRESS
+
 # SaferLua [safer_lua]
 
 A subset of the language Lua for safe and secure Lua sandboxes with:
