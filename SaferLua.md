@@ -29,7 +29,7 @@ _Commands_ are functions to control the game environment like for [[TechPack nod
 All _Commands_ start with the character '$', like `$print()`.
 
 Further reading:
-* [[Events and Loops]]
+* [[Loops and Events]]
 * [[Data Structures]]
 
 See also:
