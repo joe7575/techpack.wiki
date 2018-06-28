@@ -1,4 +1,4 @@
-# WIP
+# THIS IS WORK IN PROGRESS
 
 Store() as key/value store with:
  - set(key, val)
