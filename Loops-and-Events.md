@@ -1,3 +1,5 @@
+# THIS IS WORK IN PROGRESS
+
 The SaferLua Controller distinguishes between the initialization phase (just after the controller was started) and the continuous operational phase, in which the normal code is executed. 
 
 ## Init
