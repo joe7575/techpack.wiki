@@ -15,9 +15,10 @@ Example:
 
     a = Array(1,2,3,4)     --> {1,2,3,4}
     a.add(6)               --> {1,2,3,4,6}
-    a.insert(5,7)          --> {1,2,3,4,7,6}
-    a.remove(3)            --> {1,2,4,7,6}
-    a.insert(1, "hello")   --> {"hello",1,2,4,7,6}
+    a.set(2, 8)            --> {1,8,3,4,6}
+    a.insert(5,7)          --> {1,8,3,4,7,6}
+    a.remove(3)            --> {1,8,4,7,6}
+    a.insert(1, "hello")   --> {"hello",1,8,4,7,6}
     a.size()               --> function returns 10
 
 ## Stores
