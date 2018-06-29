@@ -6,8 +6,8 @@ The Tutorial is divided into the following chapters.
 * [[Quarry, Grinder, Harvester, Fermenter, Reformer,...|addons1]]
 * [[Timer, Sequencer, Repeater, Gate, Access Lock,...|addons2]] 
 * [[SmartLine Nodes|SmartLine]]
-* [[SmartLine Controller]]
-* [[SaferLua Controller]]
+* [[SmartLine ITTT Controller|SmartLine Controller]]
+* [[SaferLua Controller]] **(NEW)**
 * Gravel Sieve (tbd)
 * [[Overview over all supported Nodes|nodes]]
 
