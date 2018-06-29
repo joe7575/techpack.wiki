@@ -17,7 +17,7 @@ The controller has a menu form with the following tabs:
 
 The controller needs battery power to work. The battery pack has to be placed near the controller (1 node distance).
 The needed battery power is directly dependent on the CPU time the controller consumes.
-Because of that, it is important to optimize the execution time of the code (which helps the admin to keep server lags down :)) See [[Loops and Events]]
+Because of that, it is important to optimize the execution time of the code (which helps the admin to keep server lags down :)) See [[Loops and Events]] or [[Examples]]
 
 The controller will be restarted (init() is called) every time the Minetest server starts again.
 To store data non-volatile, a Server node is available. The Server node can be placed everywhere. It can also be used for communication purposes between several Controllers.
