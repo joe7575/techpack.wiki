@@ -30,8 +30,8 @@ The cycle frequency can be changed in the `init()` function, but also in the `lo
 To have the possibility to react directly on a received commands, the [[SaferLua Controller]] supports events.
 Events are usually turned off, but can be activated with the command `events()`:
 
-    $events(true)    - activate events
-    $events(false)   - deactivate events
+    $events(true)    -- enable events
+    $events(false)   -- disable events
 
 If an event occurs (a command was received from another [[node|nodes]]), the `loop()` is executed (in addition to the
 normal loop cycle). In this case the system variable event is set:
