@@ -1,11 +1,11 @@
 # THIS IS WORK IN PROGRESS
 
 The SaferLua Controller is a small computer, programmable in Lua to control [[TechPack nodes|nodes]].
-In contrast to the [[SmartLine Contoller]] this controller allows to implement larger and smarter control and monitoring tasks.
+In contrast to the [[SmartLine Controller]] this controller allows to implement larger and smarter control and monitoring tasks.
 
 [[/images/sl_controller_inventory.png|SaferLua Controller]]
 
-The controller can be programmed in [[SaferLua|safer_lua]], a subset of Lua for safe and secure Lua programs, which can't damage or crash the Minetest server.
+The controller can be programmed in [[SaferLua]], a subset of Lua for safe and secure Lua programs, which can't damage or crash the Minetest server.
 
 The controller has a menu form with the following tabs:
 [[/images/lua_controller_form.png|Controller form]]
