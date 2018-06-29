@@ -50,7 +50,7 @@ Example:
     s = Set("Tom", "Lucy", "Joe")     --> {Tom = true, Lucy = true, Joe = true}
     s.add("Susi")                     --> {Tom = true, Lucy = true, Joe = true, Susi = true}
     s.del("Tom")                      --> {Lucy = true, Joe = true, Susi = true}
-    s.has("Tom")                      --> function returns `true`
+    s.has("Joe")                      --> function returns `true`
     s.has("Mike")                     --> function returns `false`
     s.size()                          --> function returns 11
 
