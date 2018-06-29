@@ -2,9 +2,14 @@
 
 Beside internal functions see [[SaferLua]] the controller supports the following commands to control and monitor other nodes:
 
+## Controller local commands
+
 * `$print(text, text, text)` - Output a text string on the 'outp' tab of the controller menu. The function accepts up to three text arguments. E.g.: `$print("Hello ", name, " !")`
 * `$loopcycle(seconds)` - This function allows to change the call frequency of the controllers loop() function, witch is per default one second. For more info, see [[Loops and Events]].
 * `$events(bool)` - Enable/disable event handling. For more info, see [[Loops and Events]].
+
+## Monitor and control Tubelib compatible nodes
+
 * `$get_input(num)` - Read on input value provided by an external node with the given number _num_. The node has to be connected with the controller to be able to send status messages (on/off commands) to the controller. _num_ is the number of the remote node, like "1234".
 * `$get_status(num)` - Read the status from an external node with the given number _num_. Standard nodes return a status string like: 'running', 'stopped', 'blocked', 'standby', or 'fault'. See [[nodes]] for further information to other tubelib compatible nodes, like Pushers, Harvester, Quarry.
 * `$get_fuel_status(num)` - Read the fuel status from a fuel consuming node like Harvester and Quarry. The node returns "full" or "empty". _num_ is the number of the remote node, like "1234".
@@ -14,6 +19,13 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$send_cmnd(num, text)` - Send a command to another node. _num_ is the number of the remote node, like "1234". _text_ is the command string like "on". See [nodes]] for supported node commands.
 * `$display(num, row, text,...)` Send a text string to the display with number _num_. _row_ is the display row, a value from 1 to 9. _text_ is the string to be displayed. This function allows up to 3 text strings.
 * `$clear_screen(num)` Clear the screen of the display with number _num_.
+
+## Server commands
+The Server is used to store data permanently/non-volatile. See [[]].
+* `$server_write(num, key, value)` - Store a value on the server under the key _key_. _key_ must be a string. _value_ can be either a number or a string. Example: `$server_write("0123", "state", state)`
+* `$server_read(num, key)` - Read a value from the server. _key_ must be a string.
+
+## Further commands
 * `$chat(text,...)` - Send yourself a chat message. This function allows up to 3 text strings.
 * `$door(pos, text)` - Open/Close a door at position "pos". Example: `$door("123,7,-1200", "close")`. Hint: Use the Tubelib Programmer to easily determine the door position.
 
