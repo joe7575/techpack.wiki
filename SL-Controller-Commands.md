@@ -10,8 +10,11 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$get_fuel_status(num)` - Read the fuel status from a fuel consuming node like Harvester and Quarry. The node returns "full" or "empty". _num_ is the number of the remote node, like "1234".
 * `$time_as_str()` - Read the time of day (ingame) als text string in 24h format, like "18:45".
 * `$time_as_num()` - Read the time of day (ingame) als integer number in 24h format, like 1845.
-
-
-* `$display("0665", 3, "Tree full")` is the command,to write the text line "Tree full" in row 3 of the display with number "0665".
+* `$playerdetector(num)` - Read the name status from a Player Detector with the number _num_. If no player is nearby, the nodes returns an empty string `""`.
+* `$send_cmnd(num, text)` - Send a command to another node. _num_ is the number of the remote node, like "1234". _text_ is the command string like "on". See [nodes]] for supported node commands.
+* `$display(num, row, text,...)` Send a text string to the display with number _num_. _row_ is the display row, a value from 1 to 9. _text_ is the string to be displayed. This function allows up to 3 text strings.
+* `$clear_screen(num)` Clear the screen of the display with number _num_.
+* `$chat(text,...)` - Send yourself a chat message. This function allows up to 3 text strings.
+* `$door(pos, text)` - Open/Close a door at position "pos". Example: `$door("123,7,-1200", "close")`. Hint: Use the Tubelib Programmer to easily determine the door position.
 
 All available commands to control other nodes are also documented in game (controller menu).
