@@ -12,7 +12,7 @@ The controller has a menu form with the following tabs:
  - the `init` tab for the initialization code block (see [[Loops and Events]])
  - the `loop` tab for the main code block (see [[Loops and Events]])
  - the `outp` tab for debugging outputs via `$print()`
- - the `notes` tab for your code snippets or other notes (as clipboard)
+ - the `notes` tab for your code snippets or other notes (like a clipboard)
  - the `help` tab with informmatiomns to the evalable commands (see [[SL Controller Commands]])
 
 
