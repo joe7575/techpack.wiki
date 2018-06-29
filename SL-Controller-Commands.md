@@ -21,7 +21,7 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$clear_screen(num)` Clear the screen of the display with number _num_.
 
 ## Server commands
-The Server is used to store data permanently/non-volatile.
+The Server is used to store data permanently/non-volatile. It can also be used to share data between several Controllers.
 * `$server_write(num, key, value)` - Store a value on the server under the key _key_. _key_ must be a string. _value_ can be either a number or a string. Example: `$server_write("0123", "state", state)`
 * `$server_read(num, key)` - Read a value from the server. _key_ must be a string.
 
