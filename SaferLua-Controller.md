@@ -5,6 +5,13 @@ In contrast to the [[SmartLine Contoller]] this controller allows to implement l
 
 [[/images/sl_controller_inventory.png|SaferLua Controller]]
 
+The Controller form has serval tabs:
+ - the `init` tab for the initialization code block (see [[Loops and Events]])
+ - the `loop` tab for the main code block (see [[Loops and Events]])
+ - the `outp` tab for debugging outputs via `$print()`
+ - the `notes` tab for your code snippets or other notes (as clipboard)
+ - the `help` tab with informmatiomns to the evalable commands (see [[SL Controller Commands]])
+
 The controller can be programmed in [[SaferLua|safer_lua]], a subset of Lua for safe and secure Lua programs, which can't hurt or crash the Minetest server.
 
 The controller has a menu form with the following tabs:
