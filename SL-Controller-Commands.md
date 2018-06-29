@@ -22,8 +22,8 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 
 ## Server commands
 The Server is used to store data permanently/non-volatile. It can also be used to share data between several Controllers.
-* `$server_write(num, key, value)` - Store a value on the server under the key _key_. _key_ must be a string. _value_ can be either a number or a string. Example: `$server_write("0123", "state", state)`
-* `$server_read(num, key)` - Read a value from the server. _key_ must be a string.
+* `$server_write(num, key, value)` - Store a value on the server under the key _key_. _key_ must be a string. _value_ can be either a number or a string. _num_ is the number of the Server, like "1234". Example: `$server_write("0123", "state", state)`
+* `$server_read(num, key)` - Read a value from the server. _key_ must be a string. _num_ is the number of the Server, like "1234".
 
 ## Further commands
 * `$chat(text,...)` - Send yourself a chat message. This function allows up to 3 text strings.
