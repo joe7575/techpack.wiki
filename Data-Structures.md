@@ -55,8 +55,8 @@ Example:
     s.has("Mike")              --> function returns `false`
     s.size()                   --> function returns 8
 
-All three types of data structures allow nested elements, e.g. you can store a _set_ in a _store_ or an _array_ and so on. But note that the overall size of the data structure can't exceed the predefined limit. This value is configurable for the server admin. The default value is 1000.
-The configured limit can be read via `$maxDataStructSize()`:
+All three types of data structures allow nested elements, e.g. you can store a _set_ in a _store_ or an _array_ and so on. But note that the overall size over all data structures can't exceed the predefined limit. This value is configurable for the server admin. The default value is 1000.
+The configured limit can be determined via `memsize()`:
 
-    $maxDataStructSize()  --> function returns 1000  (example)
+    memsize()  --> function returns 1000  (example)
 
