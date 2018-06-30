@@ -8,6 +8,7 @@
     1. [[SaferLua]]
     2. [[Loops and Events]]
     3. [[Data Structures]]
+    4. [[Commands|SL Controller Commands]]
 8. [[Overview over all supported Nodes|nodes]]
 
 9. [[Tubelib API|https://github.com/joe7575/techpack/blob/master/tubelib/api.md]]
