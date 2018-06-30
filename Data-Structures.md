@@ -12,6 +12,7 @@ _Arrays_ are lists of elements, which can be addressed by means of an index. An 
  - size()            - return the number of _array_ elements
  - memsize()         - return the needed _array_ memory space
  - next()            - for loop iterator function, returning `idx,val`
+ - sort(reverse)     - sort the array elements in place. If _reverse_ is `true`, sort in descending order.
 
 
 Example:
@@ -38,6 +39,7 @@ The _store_ has the following methods:
  - size()   - return the number of _store_ elements
  - memsize() - return the needed _store_ memory space
  - next()    - for loop iterator function, returning `key,val`
+ - keys(order) - return an array with the keys. If order is `up` or `down`, return the keys as sorted array, in order of the store values.
 
 Example:
 
@@ -51,6 +53,16 @@ Example:
     for key,val in s.next() do
         ...
     end
+
+Keys sort example:
+
+    s = Store()            --> {}
+    s.set("Joe", 800)      --> {Joe=800}
+    s.set("Susi", 1000)    --> {Joe=800, Susi=1000}
+    s.set("Tom", 60)       --> {Joe=800, Susi=1000, Tom=60}
+    s.keys()               --> {Joe, Susi, Tom}
+    s.keys("down")         --> {Susi, Joe, Tom}
+    s.keys("up")           --> {Tom, Joe, Susi}
 
 ## Sets
 A _set_ is an unordered collection with no duplicate elements. The basic use of a _set_ is to test if an element is in the _set_, e.g. if a player name is stored in the _set_.
