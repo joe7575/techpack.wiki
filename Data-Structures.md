@@ -11,6 +11,8 @@ _Arrays_ are lists of elements, which can be addressed by means of an index. An 
  - insert(idx, val)  - insert a new element at index `idx` (the array becomes one element longer)
  - size()            - return the number of _array_ elements
  - memsize()         - return the needed _array_ memory space
+ - next()            - for loop iterator function, returning `idx,val`
+
 
 Example:
 
@@ -23,6 +25,9 @@ Example:
     a.insert(1, "hello")   --> {"hello",1,8,4,7,6}
     a.size()               --> function returns 6
     a.memsize()            --> function returns 10
+    for idx,val in a.next() do
+        ...
+    end
 
 ## Stores
 Unlike _arrays_, which are indexed by a range of numbers, _stores_ are indexed by keys, which can be a string or a number. The main operations on a _store_ are storing a value with some key and extracting the value given the key.
@@ -32,6 +37,7 @@ The _store_ has the following methods:
  - del(key) - delete a value
  - size()   - return the number of _store_ elements
  - memsize() - return the needed _store_ memory space
+ - next()    - for loop iterator function, returning `key,val`
 
 Example:
 
@@ -42,6 +48,9 @@ Example:
     s.del("val")           --> {[0] = "hello"}
     s.size()               --> function returns 1
     s.memsize()            --> function returns 6
+    for key,val in s.next() do
+        ...
+    end
 
 ## Sets
 A _set_ is an unordered collection with no duplicate elements. The basic use of a _set_ is to test if an element is in the _set_, e.g. if a player name is stored in the _set_.
@@ -51,6 +60,7 @@ The _set_ has the following methods:
  - has(val) - test if value is stored in the _set_
  - size()  - return the number of _set_ elements
  - memsize() - return the needed _set_ memory space
+ - next()    - for loop iterator function, returning `idx,val`
 
 Example:
 
@@ -61,6 +71,9 @@ Example:
     s.has("Mike")              --> function returns `false`
     s.size()                   --> function returns 2
     s.memsize()                --> function returns 8
+    for idx,val in s.next() do
+        ...
+    end
 
 All three types of data structures allow nested elements, e.g. you can store a _set_ in a _store_ or an _array_ and so on. But note that the overall size over all data structures can't exceed the predefined limit. This value is configurable for the server admin. The default value is 1000.
 The configured limit can be determined via `memsize()`:
