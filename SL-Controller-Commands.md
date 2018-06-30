@@ -28,6 +28,7 @@ The Server is used to store data permanently/non-volatile. It can also be used t
 
 ## Further commands
 * `$chat(text,...)` - Send yourself a chat message. This function allows up to 3 text strings.
-* `$door(pos, text)` - Open/Close a door at position "pos". Example: `$door("123,7,-1200", "close")`. Hint: Use the Tubelib Programmer to easily determine the door position.
+* `$door(pos, text)` - Open/Close a door at position "pos". 
+  Example: `$door("123,7,-1200", "close")`. Hint: Use the Tubelib Programmer to easily determine the door position.
 
 All available commands to control other nodes are also documented in game (controller menu).
