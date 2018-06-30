@@ -12,7 +12,7 @@ _Arrays_ are lists of elements, which can be addressed by means of an index. An 
  - size()            - return the number of _array_ elements
  - memsize()         - return the needed _array_ memory space
  - next()            - for loop iterator function, returning `idx,val`
- - sort(reverse)     - sort the array elements in place. If _reverse_ is `true`, sort in descending order.
+ - sort(reverse)     - sort the _array_ elements in place. If _reverse_ is `true`, sort in descending order.
 
 
 Example:
@@ -39,7 +39,7 @@ The _store_ has the following methods:
  - size()   - return the number of _store_ elements
  - memsize() - return the needed _store_ memory space
  - next()    - for loop iterator function, returning `key,val`
- - keys(order) - return an array with the keys. If order is `"up"` or `"down"`, return the keys as sorted array, in order of the store values.
+ - keys(order) - return an _array_ with the keys. If order is `"up"` or `"down"`, return the keys as sorted _array_, in order of the _store_ values.
 
 Example:
 
