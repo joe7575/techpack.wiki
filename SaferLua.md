@@ -9,7 +9,8 @@ SaferLua [safer_lua] is a programming mod/library with a subset of the language 
 All these limits should prevent any server damage or crashes and thus allow Lua sandboxes for ingame Lua computers and robots, like the [[SaferLua Controller]].
 
 SaferLua follows the standard Lua syntax with the following restrictions:
- - no loops (for, while, repeat)
+ - no `while` and `repeat` loops
+ - `for` loops only for [[data structure|Data Structures]] elements
  - no functions (at the moment)
  - no table constructor {..}, see [[Data Structures]] for comfortable alternatives
  - limited runtime environment
