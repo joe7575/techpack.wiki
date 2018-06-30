@@ -7,6 +7,7 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$print(text, text, text)` - Output a text string on the 'outp' tab of the controller menu. The function accepts up to three text arguments. E.g.: `$print("Hello ", name, " !")`
 * `$loopcycle(seconds)` - This function allows to change the call frequency of the controllers loop() function, witch is per default one second. For more info, see [[Loops and Events]].
 * `$events(bool)` - Enable/disable event handling. For more info, see [[Loops and Events]].
+* `$get_ms_time()` - Returns time with millisecond precision.
 
 ## Monitor and control Tubelib compatible nodes
 
