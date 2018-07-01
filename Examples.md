@@ -2,7 +2,7 @@
 
 * ![Simple Counter](#simple-counter)
 * ![Hello World](#hello-world)
-* ![Monitoring Chest & Furnace](#monitoring-chest-&-furnace)
+* [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
 * ![Stopwatch](#stopwatch)
 
 
