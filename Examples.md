@@ -73,7 +73,7 @@ You need the following nodes:
 - SmartLine Player Detector
 - SmartLine Button/Switch
 
-You have to configure the Button/Switch as "switch" and store the number of the SaferLua Controller.
+You have to configure the Button/Switch as "switch" and configure the number of the SaferLua Controller.
 
 ![Stopwatch](images/stopwatch.png)
 
