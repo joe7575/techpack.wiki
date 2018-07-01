@@ -39,7 +39,7 @@ The _store_ has the following methods:
  - size()   - return the number of _store_ elements
  - memsize() - return the needed _store_ memory space
  - next()    - `for` loop iterator function, returning `key,val`
- - keys(order) - return an _array_ with the keys. If order is `"up"` or `"down"`, return the keys as sorted _array_, in order of the _store_ values.
+ - keys(order) - return an _array_ with the keys. If _order_ is `"up"` or `"down"`, return the keys as sorted _array_, in order of the _store_ values.
 
 Example:
 
