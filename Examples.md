@@ -7,6 +7,8 @@
 
 
 ## Simple Counter
+Very simple example with output on the Controller menu.
+
 init() code:
 
     a = 1
@@ -19,7 +21,9 @@ loop() code:
 end
 
 ## Hello world
+"Hello world" example with output on the Display.
 ![Hello world](images/hello_world.png)
+
 init() code:
 
     a = Array("Hello", "world", "of", "Minetest")
@@ -31,6 +35,7 @@ init() code:
     end
 
 ## Monitoring chest & furnace
+More realistic example to output Pusher states on the Display
 
 init() code:
 
@@ -58,11 +63,18 @@ loop() code:
       if sts == "standby" then $display(DISPLAY, 4, "Furnace fuel") end
     end
 
-`$get_status("1034")` is the command to read the status string from a tubelib compatible node, like Pushers, Harvester, Quarry, and so on.
+## Stopwatch
+Stopwatch with highscore list, stored on the Server.
+You need the following nodes:
+- SaferLua Controller
+- SaferLua Battery
+- SaferLua Server
+- SmartLine Display
+- SmartLine Player Detector
+- SmartLine Button/Switch
 
-`$display("0665", 3, "Tree full")` is the command,to write the text line "Tree full" in row 3 of the display with number "0665".
+You have to configure the Button/Switch as "switch" and store the number of the SaferLua Controller.
 
-## Stopwatch with highscore list
 ![Stopwatch](images/stopwatch.png)
 
 init() code:
