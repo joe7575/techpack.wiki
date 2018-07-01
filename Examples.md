@@ -44,3 +44,45 @@ loop() code:
 
 `$display("0665", 3, "Tree full")` is the command,to write the text line "Tree full" in row 3 of the display with number "0665".
 
+## Stopwatch with highscore list
+![Stopwatch](images/stopwatch.png)
+
+init() code:
+    -- node numbers
+    DISPLAY = "0669"
+    SWITCH = "0670"
+    DETECTOR = "0671"
+    SERVER = "0674"
+
+    $events(true)
+    $loopcycle(0)
+    $clear_screen(DISPLAY)
+
+    -- read highscore data from Server, if available
+    -- otherwise generate a new 'Store'
+    highscore = $server_read(SERVER, "highscore") or Store()
+
+loop() code:
+
+    if event then
+        if $get_input(SWITCH) == "on" then
+            time = $get_ms_time()
+            name = $playerdetector(DETECTOR)
+            $display(DISPLAY, 1, "running")
+        elseif $get_input(SWITCH) == "off" then
+            $display(DISPLAY, 1, "stopped")
+            time = $get_ms_time()  - time
+            $display(DISPLAY, 2, "Time: ", time)
+            -- store the best (smallest) time only
+            time = math.min(highscore.get(name) or 999999, time)
+            highscore.set(name, time)
+            keys = highscore.keys("up")
+            -- output the top three with name and time
+            for i, name in keys.next() do
+                if i == 4 then break end
+                $display(DISPLAY, i+3, name, ": ", highscore.get(name) / 1000.0)
+            end
+            -- store results on the Server
+            $server_write(SERVER, "highscore", highscore)
+        end
+    end
