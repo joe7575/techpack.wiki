@@ -26,6 +26,6 @@ The controller will be restarted (init() is called) every time the Minetest serv
 To store data non-volatile, a Server node is available.   
 [[/images/server.png|SaferLua Server]]   
 The Server node can be placed everywhere. It can also be used for communication purposes between several Controllers.
-For special Server commands, see [[SL Controller Commands]].
+For special Server commands, see  [Server Commands](SL-Controller-Commands#server-commands).
 
 
