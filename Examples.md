@@ -1,7 +1,9 @@
 # THIS IS WORK IN PROGRESS
 
-* [[#Simple-Counter]]
-* [[#Hello-world]]
+* [[#simple-counter]]
+* [[#hello-world]]
+* [[#monitoring-chest-&-furnace]]
+* [[#stopwatch]]
 
 
 ## Simple Counter
@@ -28,7 +30,7 @@ init() code:
         $display("0669", i+2, text)
     end
 
-## Real example: Monitoring chest & furnace
+## Monitoring chest & furnace
 
 init() code:
 
