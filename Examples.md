@@ -1,5 +1,9 @@
 # THIS IS WORK IN PROGRESS
 
+* [[#Simple-Counter]]
+* [[#Hello-world]]
+
+
 ## Simple Counter
 init() code:
 
@@ -11,6 +15,18 @@ loop() code:
     $print("a = ", a)
 
 end
+
+## Hello world
+![Hello world](images/hello_world.png)
+init() code:
+
+    a = Array("Hello", "world", "of", "Minetest")
+
+    $clear_screen("0669")
+
+    for i,text in a.next() do
+        $display("0669", i+2, text)
+    end
 
 ## Real example: Monitoring chest & furnace
 
