@@ -15,7 +15,7 @@ All commands, requests and responses are send as text strings.
 | --------------------- | ---------------------------- | -------------------------------------------- | ----------- |
 | Tubelib Black Hole    | [[/images/black_hole.png]]   | Req: "state" >> number of disappeared items | pushed in items disappear|
 | Tubelib Button/Switch | [[/images/button.png]]       | Tx: "on", "off" | |
-| Tubelib Distributor   | [[/images/distributor.png]]  | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby"|
+| Tubelib Distributor   | [[/images/distributor.png]]  | Rx: "on", "off" <br> Rx: "filter" slot, val <br> Req: "state" >>  state| Tube support (push/pull)<br> States: "running", "stopped", "standby"<br> Slot: "red", "green", "blue", "yellow"<br>Val: "on", "off"|
 | Tubelib Lamp          | [[/images/lamp.png]]         | Rx: "on", "off" |  |
 | Tubelib Pusher        | [[/images/pusher.png]]       | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped", "standby", "blocked" |
 | default Chest         | [[/images/chest.png]]        | - | Tube support (push/pull) |
