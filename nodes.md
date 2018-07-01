@@ -48,6 +48,6 @@ All commands, requests and responses are send as text strings.
 | SmartLine Signal Tower | [[/images/signal_tower.png]] | Rx: "green", "amber", "red", "off" <br> Req: "state" >>  state | States: "green", "amber", "red", "off" |
 | SmartLine Timer       | [[/images/sl_timer.png]]     | Tx: "on", "off" | |
 | SaferLua Controller   | [[/images/lua_controller.png]] |  Req: "state" >>  state | States: "running", "stopped" |
-| SaferLua Server       | [[/images/server.png]]         |  | for commands see [[SL-Controller-Commands]] |
+| SaferLua Server       | [[/images/server.png]]         |  | for commands see [[SL-Controller-Commands#server-commands]] |
 | SaferLua Battery      | [[/images/battery.png]]        |  | Needed by the SaferLua Controller |
 
