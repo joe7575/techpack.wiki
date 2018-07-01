@@ -1,9 +1,9 @@
 # THIS IS WORK IN PROGRESS
 
-* [[Examples#simple-counter]]
-* [[Examples#hello-world]]
-* [[Examples#monitoring-chest-&-furnace]]
-* [[Examples#stopwatch]]
+* ![Simple Counter](Examples#simple-counter)
+* ![Hello World](Examples#hello-world)
+* ![Monitoring Chest & Furnace](Examples#monitoring-chest-&-furnace)
+* ![Stopwatch](Examples#stopwatch)
 
 
 ## Simple Counter
@@ -20,7 +20,7 @@ loop() code:
 
 end
 
-## Hello world
+## Hello World
 "Hello world" example with output on the Display.
 ![Hello world](images/hello_world.png)
 
@@ -34,7 +34,7 @@ init() code:
         $display("0669", i+2, text)
     end
 
-## Monitoring chest & furnace
+## Monitoring Chest & Furnace
 More realistic example to output Pusher states on the Display
 
 init() code:
