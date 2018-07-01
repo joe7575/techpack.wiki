@@ -48,6 +48,7 @@ loop() code:
 ![Stopwatch](images/stopwatch.png)
 
 init() code:
+
     -- node numbers
     DISPLAY = "0669"
     SWITCH = "0670"
