@@ -18,6 +18,7 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$time_as_num()` - Read the time of day (ingame) als integer number in 24h format, like 1845.
 * `$playerdetector(num)` - Read the name status from a Player Detector with the number _num_. If no player is nearby, the nodes returns an empty string `""`.
 * `$send_cmnd(num, text)` - Send a command to another node. _num_ is the number of the remote node, like "1234". _text_ is the command string like "on". See [nodes]] for supported node commands.
+* `set_filter(num, slot, val)` - Enable/disable a Distributor filter slot.  _num_ is the number of the Distributor node. _slot_ is the color of the to be switched Distributor sides: "red", "green", "blue", and "yellow". _val_ is one of: "on", "off".
 * `$display(num, row, text,...)` Send a text string to the display with number _num_. _row_ is the display row, a value from 1 to 9. _text_ is the string to be displayed. This function allows up to 3 text strings.
 * `$clear_screen(num)` Clear the screen of the display with number _num_.
 
