@@ -11,7 +11,7 @@ _Arrays_ are lists of elements, which can be addressed by means of an index. An 
  - insert(idx, val)  - insert a new element at index `idx` (the array becomes one element longer)
  - size()            - return the number of _array_ elements
  - memsize()         - return the needed _array_ memory space
- - next()            - for loop iterator function, returning `idx,val`
+ - next()            - `for` loop iterator function, returning `idx,val`
  - sort(reverse)     - sort the _array_ elements in place. If _reverse_ is `true`, sort in descending order.
 
 
@@ -38,7 +38,7 @@ The _store_ has the following methods:
  - del(key) - delete a value
  - size()   - return the number of _store_ elements
  - memsize() - return the needed _store_ memory space
- - next()    - for loop iterator function, returning `key,val`
+ - next()    - `for` loop iterator function, returning `key,val`
  - keys(order) - return an _array_ with the keys. If order is `"up"` or `"down"`, return the keys as sorted _array_, in order of the _store_ values.
 
 Example:
@@ -72,7 +72,7 @@ The _set_ has the following methods:
  - has(val) - test if value is stored in the _set_
  - size()  - return the number of _set_ elements
  - memsize() - return the needed _set_ memory space
- - next()    - for loop iterator function, returning `idx,val`
+ - next()    - `for` loop iterator function, returning `idx,val`
 
 Example:
 
