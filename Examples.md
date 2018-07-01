@@ -1,9 +1,9 @@
 # THIS IS WORK IN PROGRESS
 
-* ![Simple Counter](#simple-counter)
-* ![Hello World](#hello-world)
+* [[Simple Counter|Examples#simple-counter]]
+* [[Hello World|Examples#hello-world]]
 * [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
-* ![Stopwatch](#stopwatch)
+* [[Stopwatch|Examples#stopwatch]]
 
 
 ## Simple Counter
