@@ -15,12 +15,17 @@ The controller has a menu form with the following tabs:
  - the `notes` tab for your code snippets or other notes (like a clipboard)
  - the `help` tab with informmatiomns to the evalable commands (see [[SL Controller Commands]])
 
-The controller needs battery power to work. The battery pack has to be placed near the controller (1 node distance).
+
+The controller needs battery power to work. 
+[[/images/battery.png|SaferLua Battery]]
+The battery pack has to be placed near the controller (1 node distance).
 The needed battery power is directly dependent on the CPU time the controller consumes.
 Because of that, it is important to optimize the execution time of the code (which helps the admin to keep server lags down :)) See [[Loops and Events]] or [[Examples]]
 
 The controller will be restarted (init() is called) every time the Minetest server starts again.
-To store data non-volatile, a Server node is available. The Server node can be placed everywhere. It can also be used for communication purposes between several Controllers.
+To store data non-volatile, a Server node is available. 
+[[/images/server.png|SaferLua Server]]
+The Server node can be placed everywhere. It can also be used for communication purposes between several Controllers.
 For special Server commands, see [[SL Controller Commands]].
 
 
