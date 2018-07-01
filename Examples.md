@@ -73,7 +73,9 @@ You need the following nodes:
 - SmartLine Player Detector
 - SmartLine Button/Switch
 
-You have to configure the Button/Switch as "switch" and configure the number of the SaferLua Controller.
+You have to configure the Button/Switch as "switch" and configure the number of the SaferLua Controller to "connect" the switch with the Controller.
+When you turn on the switch, the time and the player name are taken. When you turn off the switch again,
+the time is calculated and the times of the best three players are shown on the Display.
 
 ![Stopwatch](images/stopwatch.png)
 
