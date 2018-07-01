@@ -71,6 +71,6 @@ Examples for actions are:
  - set timer variables 
  - set/reset flag variables
 
-(see [[Controller|Controller]])
+(see [[Controller|SmartLine Controller]])
 
 
