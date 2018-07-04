@@ -8,6 +8,8 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$loopcycle(seconds)` - This function allows to change the call frequency of the controllers loop() function, witch is per default one second. For more info, see [[Loops and Events]].
 * `$events(bool)` - Enable/disable event handling. For more info, see [[Loops and Events]].
 * `$get_ms_time()` - Returns time with millisecond precision.
+* `$time_as_str()` - Read the time of day (ingame) als text string in 24h format, like "18:45".
+* `$time_as_num()` - Read the time of day (ingame) als integer number in 24h format, like 1845.
 * `$get_input(num)` - Read one input value provided by an external node with the given number _num_. The node has to be configured with the number of the controller to be able to send status messages (on/off commands) to the controller.  _num_ is the number of the remote node, like "1234".
 
     ### Example
@@ -22,8 +24,6 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 
 * `$get_status(num)` - Read the status from an external node with the given number _num_. Standard nodes return a status string like: 'running', 'stopped', 'blocked', 'standby', or 'fault'. See [[nodes]] for further information to other tubelib compatible nodes, like Pushers, Harvester, Quarry.
 * `$get_fuel_status(num)` - Read the fuel status from a fuel consuming node like Harvester and Quarry. The node returns "full" or "empty". _num_ is the number of the remote node, like "1234".
-* `$time_as_str()` - Read the time of day (ingame) als text string in 24h format, like "18:45".
-* `$time_as_num()` - Read the time of day (ingame) als integer number in 24h format, like 1845.
 * `$playerdetector(num)` - Read the name status from a Player Detector with the number _num_. If no player is nearby, the nodes returns an empty string `""`.
 * `$send_cmnd(num, text)` - Send a command to another node. _num_ is the number of the remote node, like "1234". _text_ is the command string like "on". See [nodes]] for supported node commands.
 * `set_filter(num, slot, val)` - Enable/disable a Distributor filter slot.  _num_ is the number of the Distributor node. _slot_ is a color and is used to select one of the Distributor sides: "red", "green", "blue", and "yellow". _val_ is either "on" (enable filter) or "off" (disable filter).
