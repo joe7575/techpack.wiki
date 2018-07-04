@@ -15,7 +15,7 @@ Beside internal functions see [[SaferLua]] the controller supports the following
     ### Input Example
     - a Player Detector with number "0001" is configured to send on/off commands to a node with number "0002".
     - The SaferLua Controller with number "0002" will receive these commands as input messages.
-    - The program on the SaferLua Controller can read the last input message from node with number "0001" by means of:
+    - The program on the SaferLua Controller can always read the last input message from node with number "0001" by means of:
 
     `sts = $get_input("0001")`
   
