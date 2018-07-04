@@ -10,12 +10,12 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$get_ms_time()` - Returns time with millisecond precision.
 * `$get_input(num)` - Read one input value provided by an external node with the given number _num_. The node has to be configured with the number of the controller to be able to send status messages (on/off commands) to the controller.  _num_ is the number of the remote node, like "1234".
 
-### Example
-- a Player Detector with number "0001" is configured to send on/off commands to a node with number "0002".
-- The SaferLua Controller with number "0002" will receive these commands as input messages.
-- The program on the SaferLua Controller can read the last input message from node with number "0001" by means of:
+    ### Example
+    - a Player Detector with number "0001" is configured to send on/off commands to a node with number "0002".
+    - The SaferLua Controller with number "0002" will receive these commands as input messages.
+    - The program on the SaferLua Controller can read the last input message from node with number "0001" by means of:
 
-`sts = $get_input("0001")`
+    `sts = $get_input("0001")`
 
 ## Monitor and control Tubelib compatible nodes
 
