@@ -1,5 +1,3 @@
-# THIS IS WORK IN PROGRESS
-
 The SaferLua Controller is a small computer, programmable in Lua to control [[TechPack nodes|nodes]].
 In contrast to the [[SmartLine Controller]] this controller allows to implement larger and smarter control and monitoring tasks.
 
