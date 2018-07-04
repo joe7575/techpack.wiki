@@ -1,5 +1,3 @@
-# THIS IS WORK IN PROGRESS
-
 Beside internal functions see [[SaferLua]] the controller supports the following commands to control and monitor other nodes:
 
 ## Controller local commands
