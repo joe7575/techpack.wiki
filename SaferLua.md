@@ -1,5 +1,3 @@
-# THIS IS WORK IN PROGRESS
-
 SaferLua [safer_lua] is a programming mod/library with a subset of the language  [Lua](https://www.lua.org/manual/5.1/) for safe and secure Lua sandboxes with:
  - limited code length
  - limited execution time
