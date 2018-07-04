@@ -8,10 +8,17 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `$loopcycle(seconds)` - This function allows to change the call frequency of the controllers loop() function, witch is per default one second. For more info, see [[Loops and Events]].
 * `$events(bool)` - Enable/disable event handling. For more info, see [[Loops and Events]].
 * `$get_ms_time()` - Returns time with millisecond precision.
+* `$get_input(num)` - Read one input value provided by an external node with the given number _num_. The node has to be configured with the number of the controller to be able to send status messages (on/off commands) to the controller.  _num_ is the number of the remote node, like "1234".
+
+### Example
+- a Player Detector with number "0001" is configured to send on/off commands to a node with number "0002".
+- The SaferLua Controller with number "0002" will receive these commands as input messages.
+- The program on the SaferLua Controller can read the last input message from node with number "0001" by means of:
+
+`sts = $get_input("0001")`
 
 ## Monitor and control Tubelib compatible nodes
 
-* `$get_input(num)` - Read on input value provided by an external node with the given number _num_. The node has to be connected with the controller to be able to send status messages (on/off commands) to the controller. _num_ is the number of the remote node, like "1234".
 * `$get_status(num)` - Read the status from an external node with the given number _num_. Standard nodes return a status string like: 'running', 'stopped', 'blocked', 'standby', or 'fault'. See [[nodes]] for further information to other tubelib compatible nodes, like Pushers, Harvester, Quarry.
 * `$get_fuel_status(num)` - Read the fuel status from a fuel consuming node like Harvester and Quarry. The node returns "full" or "empty". _num_ is the number of the remote node, like "1234".
 * `$time_as_str()` - Read the time of day (ingame) als text string in 24h format, like "18:45".
