@@ -16,7 +16,8 @@ Beside internal functions see [[SaferLua]] the controller supports the following
     - The program on the SaferLua Controller can read the last input message from node with number "0001" by means of:
 
     `sts = $get_input("0001")`
-
+  
+  
 ## Monitor and control Tubelib compatible nodes
 
 * `$get_status(num)` - Read the status from an external node with the given number _num_. Standard nodes return a status string like: 'running', 'stopped', 'blocked', 'standby', or 'fault'. See [[nodes]] for further information to other tubelib compatible nodes, like Pushers, Harvester, Quarry.
