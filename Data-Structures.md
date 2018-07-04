@@ -1,5 +1,3 @@
-# THIS IS WORK IN PROGRESS
-
 It is not possible to easily control the memory usage of a Lua table at runtime. Therefore, Lua tables can't be used for [[SaferLua Controller]] programs. Because of this, there are the following alternatives, which are secure shells over the Lua table type:
 
 ## Arrays
