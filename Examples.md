@@ -1,5 +1,3 @@
-# THIS IS WORK IN PROGRESS
-
 * [[Simple Counter|Examples#simple-counter]]
 * [[Hello World|Examples#hello-world]]
 * [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
