@@ -49,13 +49,13 @@ The following table shows all TechPack supported nodes with item exchange and th
 
 ## Commands Overview
 
-| Command   | command topic | command payload | response                                           | Controller function               | Description         |
-| ----------| ------------- | --------------- | -------------------------------------------------- | --------------------------------- | ------------------- |
-| control   | "on" / "off"  | nil             | nil                                                | `$send_cmnd(num, text)`           | turn on node on/off |
-| state     | "state"       | nil             | response is node specific (see above)              | `$get_status(num)`                | read node state |
-| counter   | "counter"     | nil             | counter val or for Distributor something like <br>`{red=1, green=0, blue=8, yellow=0}` | `get_counter(num)` | request the item counter |
-| cl_count  | "clear_counter" | nil           | nil                                                | `clear_counter(num)`              | set counter(s) to zero |
-| fuel      | "fuel"        | nil             | "full", "loaded", or "empty"                       | `$get_fuel_status(num)`           | read fuel state |
-| filter    | "filter"      | {slot=slot, val=val} | nil                                           | `set_filter(num, slot, val)`      | enable/disable distributor slots |
-| display   | "row"         | {row = row, str = text} | nil                                        | `$display(num, row, text,...)`    | output text to the display |
-| cl_screen | "clear"       | nil             | nil                                                | `$clear_screen(num)`              | clear the display |
+| Command   | command payload | response                                           | Controller function               | Description         |
+| ----------| --------------- | -------------------------------------------------- | --------------------------------- | ------------------- |
+| control   | nil             | nil                                                | `$send_cmnd(num, text)`           | turn on node on/off |
+| state     | nil             | response is node specific (see above)              | `$get_status(num)`                | read node state |
+| counter   | nil             | counter val or for Distributor something like <br>`{red=1, green=0, blue=8, yellow=0}` | `get_counter(num)` | request the item counter |
+| cl_count  | nil           | nil                                                | `clear_counter(num)`              | set counter(s) to zero |
+| fuel      | nil             | "full", "loaded", or "empty"                       | `$get_fuel_status(num)`           | read fuel state |
+| filter    | {slot=slot, val=val} | nil                                           | `set_filter(num, slot, val)`      | enable/disable distributor slots |
+| display   | {row = row, str = text} | nil                                        | `$display(num, row, text,...)`    | output text to the display |
+| cl_screen | nil             | nil                                                | `$clear_screen(num)`              | clear the display |
