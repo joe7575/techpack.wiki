@@ -1,53 +1,61 @@
 # Overview over all supported Nodes
 
-The following table shows all TechPack supported nodes with item exchange and/or command interface.
-  
-Req:.......request/response messages the node supports  
-Tx:..  ......commands the node sends to other nodes  
-Rx:.. ......commands from other nodes, the node supports  
-  
-All commands, requests and responses are send as text strings.
+The following table shows all TechPack supported nodes with item exchange and the supported tubelib commands.
   
   
   
 
-| Node                  | Img                          | Command Interface                            | Description |
+| Node                  | Img                          | Supported commands                           | Description |
 | --------------------- | ---------------------------- | -------------------------------------------- | ----------- |
-| Tubelib Black Hole    | [[/images/black_hole.png]]   | Req: "state" >> number of disappeared items | pushed in items disappear|
-| Tubelib Button/Switch | [[/images/button.png]]       | Tx: "on", "off" | |
-| Tubelib Distributor   | [[/images/distributor.png]]  | Rx: "on", "off" <br> Rx: "filter" slot, val <br> Req: "state" >>  state| Tube support (push/pull)<br> States: "running", "stopped", "standby"<br> Slot: "red", "green", "blue", "yellow"<br>Val: "on", "off"|
-| Tubelib Lamp          | [[/images/lamp.png]]         | Rx: "on", "off" |  |
-| Tubelib Pusher        | [[/images/pusher.png]]       | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped", "standby", "blocked" |
-| default Chest         | [[/images/chest.png]]        | - | Tube support (push/pull) |
-| default Locked Chest  | [[/images/chest.png]]        | - | Tube support (push/pull) |
-| Tubelib Protected Chest  | [[/images/chest.png]]        | - | Tube support (push/pull) |
-| default Furnace       | [[/images/furnace.png]]      | - | Tube support (push/pull), "burnable" items are used as fuel |
-| Tubelib Autocrafter   | [[/images/autocrafter.png]]  | - | Tube support (push/pull) |
-| Tubelib Fermenter     | [[/images/fermenter.png]]    | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" |
-| Tubelib Funnel        | [[/images/funnel.png]]       | - | Tube support (push/pull) |
-| Tubelib Grinder       | [[/images/grinder.png]]      | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" |
-| Tubelib Harvester     | [[/images/harvester.png]]    | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" <br> Fuel states: "full", "loaded", "empty"  |
-| Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped", "standby", "blocked" |
-| Tubelib Quarry        | [[/images/quarry.png]]       | Rx: "on", "off" <br> Req: "state" >>  state <br> Req: "fuel" >> fuel state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" <br> Fuel states: "full", "loaded", "empty"  |
-| Tubelib Reformer      | [[/images/reformer.png]]     | Rx: "on", "off" <br> Req: "state" >>  state | Tube support (push/pull)<br> States: "running", "stopped", "standby", "fault" |
-| Tubelib Access Lock   | [[/images/access_lock.png]]  | Tx: "on", "off" | |
-| Tubelib Color Lamp    | [[/images/color_lamp.png]]   | Rx: "on", "off" | The color has to be selected by means of the node form |
-| Tubelib Door Block    | [[/images/door.png]]         | Rx: "on", "off" | The texture has to be selected by means of the node form |
-| Tubelib Gate Block    | [[/images/gate.png]]         | Rx: "on", "off" | The texture has to be selected by means of the node form |
-| Tubelib Mesecons Converter | [[/images/mesecon_converter.png]] | Tx/Rx: "on", "off" | Converter between Mesecons and Tubelib commands with Programmer support |
-| Tubelib Repeater      | [[/images/repeater.png]]     | Forwards all commands | With Programmer support |
-| Tubelib Sequencer     | [[/images/sequencer.png]]    | Rx: "on", "off", Tx: "on", "off" | |
-| Tubelib Timer         | [[/images/timer.png]]        | Tx: "on", "off" | |
-| Automatic Gravel Sieve | [[/images/gravel_sieve.png]] | - | Tube support (push/pull) |
-| SmartLine Button/Switch | [[/images/sl_button.png]]       | Tx: "on", "off" | |
-| SmartLine Controller  | [[/images/controller.png]]   | Rx: "on", "off" <br> Req: "state" >>  state | States: "running", "stopped" |
-| SmartLine Display     | [[/images/display.png]]      | Rx: "text", "row", "clear" | see SmartLine Controller documentation |
-| SmartLine Player Detector | [[/images/detector.png]] | Tx: "on", "off" | With Programmer support |
-| SmartLine Repeater    | [[/images/sl_repeater.png]]  | Forwards all commands | With Programmer support |
-| SmartLine Sequencer   | [[/images/sl_sequencer.png]] | Rx: "on", "off", Tx: "on", "off" | |
-| SmartLine Signal Tower | [[/images/signal_tower.png]] | Rx: "green", "amber", "red", "off" <br> Req: "state" >>  state | States: "green", "amber", "red", "off" |
-| SmartLine Timer       | [[/images/sl_timer.png]]     | Tx: "on", "off" | |
-| SaferLua Controller   | [[/images/lua_controller.png]] |  Req: "state" >>  state | States: "running", "stopped" |
+| Tubelib Black Hole    | [[/images/black_hole.png]]   | state >> number of disappeared items         | pushed in items disappear|
+| Tubelib Button/Switch | [[/images/button.png]]       | control                                      |             |
+| Tubelib Distributor   | [[/images/distributor.png]]  | control, state, counter, cl_count, filter    | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
+| Tubelib Lamp          | [[/images/lamp.png]]         | control                                      |             |
+| Tubelib Pusher        | [[/images/pusher.png]]       | control, state                               | States are: "running", "stopped", "standby", "blocked" |
+| default Chest         | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
+| default Locked Chest  | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
+| Tubelib Protected Chest  | [[/images/chest.png]]     | -                                            | Tube support (push/pull) |
+| default Furnace       | [[/images/furnace.png]]      | -                                            | Tube support (push/pull), "burnable" items are used as fuel |
+| Tubelib Autocrafter   | [[/images/autocrafter.png]]  | control, state, counter, cl_count            | Tube support (push/pull) |
+| Tubelib Fermenter     | [[/images/fermenter.png]]    | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Funnel        | [[/images/funnel.png]]       | -                                            | Tube support (push/pull) |
+| Tubelib Grinder       | [[/images/grinder.png]]      | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Harvester     | [[/images/harvester.png]]    | control, state, fuel                         | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | control, state                               | States are: "running", "stopped", "standby", "blocked" |
+| Tubelib Quarry        | [[/images/quarry.png]]       | control, state, fuel                         | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Reformer      | [[/images/reformer.png]]     | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Access Lock   | [[/images/access_lock.png]]  | Tx: "on", "off"                              | |
+| Tubelib Color Lamp    | [[/images/color_lamp.png]]   | control                                      | The color has to be selected by means of the node form |
+| Tubelib Door Block    | [[/images/door.png]]         | control                                      | The texture has to be selected by means of the node form |
+| Tubelib Gate Block    | [[/images/gate.png]]         | control                                      | The texture has to be selected by means of the node form |
+| Tubelib Mesecons Converter | [[/images/mesecon_converter.png]] | Tx/Rx: "on", "off"                 | Converter between Mesecons and Tubelib commands with Programmer support |
+| Tubelib Repeater      | [[/images/repeater.png]]     | Forwards all commands                        | With Programmer support |
+| Tubelib Sequencer     | [[/images/sequencer.png]]    | control,<br> Tx: "on", "off"                 | |
+| Tubelib Timer         | [[/images/timer.png]]        | Tx: "on", "off"                              | |
+| Automatic Gravel Sieve | [[/images/gravel_sieve.png]] | -                                           | Tube support (push/pull) |
+| SmartLine Button/Switch | [[/images/sl_button.png]]  | Tx: "on", "off"                              | |
+| SmartLine Controller  | [[/images/controller.png]]   | control, state,<br> Tx: all commands         | States are: "running", "stopped" |
+| SmartLine Display     | [[/images/display.png]]      | display, cl_screen                           | see SmartLine Controller documentation |
+| SmartLine Player Detector | [[/images/detector.png]] | Tx: "on", "off"                              | With Programmer support |
+| SmartLine Repeater    | [[/images/sl_repeater.png]]  | Forwards all commands                        | With Programmer support |
+| SmartLine Sequencer   | [[/images/sl_sequencer.png]] | control,<br> Tx: "on", "off"                 | |
+| SmartLine Signal Tower | [[/images/signal_tower.png]] | control, state                              | States/commands are: "green", "amber", "red", "off" |
+| SmartLine Timer       | [[/images/sl_timer.png]]     | Tx: "on", "off"                              | |
+| SaferLua Controller   | [[/images/lua_controller.png]] |  state                                     | States: "running", "stopped" |
 | SaferLua Server       | [[/images/server.png]]         |  | for commands see [here](SL-Controller-Commands#server-commands) |
 | SaferLua Battery      | [[/images/battery.png]]        |  | Needed by the SaferLua Controller |
 
+
+
+## Commands Overview
+
+| Command   | command topic | command payload | response                                           | Controller function               | Description         |
+| ----------| ------------- | --------------- | -------------------------------------------------- | --------------------------------- | ------------------- |
+| control   | "on" / "off"  | nil             | nil                                                | `$send_cmnd(num, text)`           | turn on node on/off |
+| state     | "state"       | nil             | response is node specific (see above)              | `$get_status(num)`                | read node state |
+| counter   | "counter"     | nil             | counter val or for Distributor something like <br>`{red=1, green=0, blue=8, yellow=0}` | `get_counter(num)` | request the item counter |
+| cl_count  | "clear_counter" | nil           | nil                                                | `clear_counter(num)`              | set counter(s) to zero |
+| fuel      | "fuel"        | nil             | "full", "loaded", or "empty"                       | `$get_fuel_status(num)`           | read fuel state |
+| filter    | "filter"      | {slot=slot, val=val} | nil                                           | `set_filter(num, slot, val)`      | enable/disable distributor slots |
+| display   | "row"         | {row = row, str = text} | nil                                        | `$display(num, row, text,...)`    | output text to the display |
+| cl_screen | "clear"       | nil             | nil                                                | `$clear_screen(num)`              | clear the display |
