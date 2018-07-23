@@ -128,7 +128,7 @@ is full of wood but has no steel.
 
 To prevent inventory overloads, the following "flow control" example can be used.  
 It reads the counters of the input Pushers to control the item flow ratio, which
-has to be 2:6  
+in this case has to be 2:6  
 
 
 init() code:
