@@ -131,8 +131,6 @@ It reads the counters of the input Pushers to control the item flow ratio, which
 has to be 2:6  
 
 
-![Display](images/flow_control.png)
-
 init() code:
 
     -- tubelib numbers
