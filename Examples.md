@@ -123,90 +123,46 @@ loop() code:
 ## Flow Control
 The Autocrafter need one or more items depending on the recipe to craft the output.
 For example the rail recipe need 2 wood and 6 steel items to generate 18 rail items.
-This disproportion of items could lead to the situation that the Autocrafter inventory
+This unequal ratio of items could lead to the situation that the Autocrafter inventory
 is full of wood but has no steel.
 
 To prevent inventory overloads, the following "flow control" example can be used.  
-It reads the item counters of the Pushers to control the item flow.
+It reads the counters of the input Pushers to control the item flow ratio, which
+has to be 2:6  
 
-Before it goes into operation, the Autocrafter are flushed and all counters are reset.
 
 ![Display](images/flow_control.png)
 
 init() code:
 
-    --------------------------------------------------------------------------------
-    -- Item flow control to prevent autostarter overloads
-    -- 2018-07-22 - v1.0 - first draft
-    --------------------------------------------------------------------------------
-
     -- tubelib numbers
     IN_STEEL = "0761"
     IN_WOOD = "0762"
-    OUT_RAIL = "0763"
-    AUTOCRAFTER = "0760"
-    DISPLAY = "0765"
 
-    -- states
-    FLUSHING = 0
-    RUNNING = 1
+    -- Recipe: 6 steel + 2 wood gives 18 rails
+    NUM_STEEL = 6
+    NUM_WOOD = 2
+    MAX_DIFF = 10
+
     $loopcycle(10)
 
-    -- flush autocrafter
-    state = FLUSHING
-    $send_cmnd(IN_STEEL, "off")
-    $send_cmnd(IN_WOOD, "off")
-    $send_cmnd(OUT_RAIL, "on")
-    $send_cmnd(AUTOCRAFTER, "on")
-    $clear_screen(DISPLAY)
-
+    -- Reset counter
+    $clear_counter(IN_STEEL)
+    $clear_counter(IN_WOOD)
 
 loop() code:
 
-    -- wait until autocrafter goes standby
-    if state == FLUSHING then
-        $display(DISPLAY, 1, "flushing...")
-        sts = $get_status(AUTOCRAFTER)
-        if sts == "standby" then
-            -- start the flow control
-            state = RUNNING
-            $send_cmnd(IN_STEEL, "on")
-            $send_cmnd(IN_WOOD, "on")
-            $clear_counter(IN_STEEL)
-            $clear_counter(IN_WOOD)
-            $clear_counter(OUT_RAIL)
-            $display(DISPLAY, 1, "running...")
-        end
+    -- read counters
+    cnt_steel = $get_counter(IN_STEEL)
+    cnt_wood = $get_counter(IN_WOOD)
+    $print("steel "..cnt_steel..", wood "..cnt_wood)
+
+    -- control ratio
+    if cnt_steel/NUM_STEEL > cnt_wood/NUM_WOOD + MAX_DIFF then
+        $send_cmnd(IN_STEEL, "off")
+    elseif cnt_wood/NUM_WOOD > cnt_steel/NUM_STEEL + MAX_DIFF then
+        $send_cmnd(IN_WOOD, "off")
+    else
+        $send_cmnd(IN_STEEL, "on")
+        $send_cmnd(IN_WOOD, "on")
     end
-
-    -- monitor IN/OUT pushers
-    if state == RUNNING then
-        cnt_steel = $get_counter(IN_STEEL)
-        cnt_wood = $get_counter(IN_WOOD)
-        cnt_rail = $get_counter(OUT_RAIL)
-
-        $display(DISPLAY, 2, "steel: ", cnt_steel)
-        $display(DISPLAY, 3, "wood: ", cnt_wood)
-        $display(DISPLAY, 4, "rails: ", cnt_rail)
-
-        -- add some offset for rails + material in the autocrafter
-        cnt_rail = cnt_rail + 50
-
-        -- 6 steel + 2 wood gives 18 rails
-        if cnt_steel/6 > cnt_rail/18 then
-            $send_cmnd(IN_STEEL, "off")
-            $display(DISPLAY, 6, "steel: ", "off")
-        else
-            $send_cmnd(IN_STEEL, "on")
-            $display(DISPLAY, 6, "steel: ", "on")
-        end
-
-        if cnt_wood/2 > cnt_rail/18 then
-            $send_cmnd(IN_WOOD, "off")
-            $display(DISPLAY, 7, "wood: ", "off")
-        else
-            $send_cmnd(IN_WOOD, "on")
-            $display(DISPLAY, 7, "wood: ", "on")
-        end
-    end
-
