@@ -52,7 +52,7 @@ Command description are below.
 
 | Command   | command payload | response                                           | Controller function               | Description         |
 | ----------| --------------- | -------------------------------------------------- | --------------------------------- | ------------------- |
-| control   | nil             | nil                                                | `$send_cmnd(num, text)`           | turn on node on/off |
+| control   | nil             | nil                                                | `$send_cmnd(num, text)`           | turn node on/off |
 | state     | nil             | response is node specific (see above)              | `$get_status(num)`                | read node state |
 | counter   | nil             | counter val or for Distributor something like <br>`{red=1, green=0, blue=8, yellow=0}` | `get_counter(num)` | request the item counter |
 | cl_count  | nil           | nil                                                | `clear_counter(num)`              | set counter(s) to zero |
