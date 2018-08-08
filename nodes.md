@@ -48,7 +48,7 @@ Command description are below.
 | HighPerf Pusher       | [[/images/hp_pusher.png]]      | control, state                               | States are: "running", "stopped", "standby", "blocked" |
 | HighPerf Chest        | [[/images/hp_chest.png]]     | -                                            | Tube support (push/pull) |
 | HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
-| HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | -                                      | Tube support (push/pull) |
+| HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | state                                  | Tube support (push/pull)<br> States are: "empty", "loaded", "full", "blocked" |
 
 
 
