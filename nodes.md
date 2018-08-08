@@ -45,6 +45,10 @@ Command description are below.
 | SaferLua Controller   | [[/images/lua_controller.png]] |  state                                     | States: "running", "stopped" |
 | SaferLua Server       | [[/images/server.png]]         |  | for commands see [here](SL-Controller-Commands#server-commands) |
 | SaferLua Battery      | [[/images/battery.png]]        |  | Needed by the SaferLua Controller |
+| HighPerf Pusher       | [[/images/hp_pusher.png]]      | control, state                               | States are: "running", "stopped", "standby", "blocked" |
+| HighPerf Chest        | [[/images/hp_chest.png]]     | -                                            | Tube support (push/pull) |
+| HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
+| HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | -                                      | Tube support (push/pull) |
 
 
 
