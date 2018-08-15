@@ -2,6 +2,7 @@
 
 This extensions provides the following nodes which are able to pull/push ItemStacks instead of single items.
 Thus the tubelib throughput is dramatically increased.
+But it also includes a teleporter node for item exchange between two paired teleporter nodes.
 
 ## HighPerf Chest 
 
@@ -43,3 +44,10 @@ The nodes has the following readable states:
 * "loaded" -- the "main" inventory is partly loaded
 * "full" -- the "main" inventory is full
 * "blocked" -- an item from the "shift" inventory can't be pushed to the next node
+
+## Teleporter
+
+[[/images/teleporter.png]]  
+Teleporters are tubes like nodes that move items to other Teleporter nodes, regardless of the distance between them.
+For the pairing of two Teleporters, enter the same channel string in both node forms.
+Only Teleporter with the same channel name will be linked together.

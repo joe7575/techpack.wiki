@@ -1,6 +1,6 @@
-# Quarry, Grinder, Harvester, Fermenter, Reformer
+# Quarry, Grinder, Harvester, Fermenter, Reformer, ...
 
-Quarry, Grinder, Harvester, Fermenter, and Reformer are nodes of the Tubelib extension [tubelib_addons1]
+Quarry, Grinder, Harvester, Fermenter, Reformer, and others are nodes of the Tubelib extension [tubelib_addons1]
 
 Quarry and Harvester allow the automated mining and farming. Both nodes need "Bio Fuel" to work, which
 can be produces by means of Fermenter and Reformer.
@@ -79,4 +79,9 @@ The Protected Chest is useful in protected areas (by means of any protection mod
 interaction rights on that position can take/move item from/to the chest.
 
 
+## Detector
+
+[[/images/detector.gif]]
+
+The Detector is a special kind of tube node that outputs an "on" command when an item passes through, followed by an "off" command one second later.
 
