@@ -48,6 +48,6 @@ The nodes has the following readable states:
 ## Teleporter
 
 [[/images/teleporter.png]]  
-Teleporters are tubes like nodes that move items to other Teleporter nodes, regardless of the distance between them.
+Teleporters are tube like nodes that move items to other Teleporter nodes, regardless of the distance between them.
 For the pairing of two Teleporters, enter the same channel string in both node forms.
 Only Teleporter with the same channel name will be linked together.

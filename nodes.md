@@ -25,7 +25,7 @@ Command description are below.
 | Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | control, state                               | States are: "running", "stopped", "standby", "blocked" |
 | Tubelib Quarry        | [[/images/quarry.png]]       | control, state, fuel                         | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
 | Tubelib Reformer      | [[/images/reformer.png]]     | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
-| Tubelib Detector      | [[/images/addons3_detector.png]]  | Tx: "on", "off"                         | Tube like node. Sends a command when items path through |
+| Tubelib Detector      | [[/images/addons1_detector.png]]  | Tx: "on", "off"                         | Tube like node. Sends a command when items path through |
 | Tubelib Teleporter    | [[/images/teleporter.png]]   | -                                            | Tube like node |
 | Tubelib Access Lock   | [[/images/access_lock.png]]  | Tx: "on", "off"                              | |
 | Tubelib Color Lamp    | [[/images/color_lamp.png]]   | control                                      | The color has to be selected by means of the node form |
