@@ -75,3 +75,7 @@ If unifieddyes is installed, the node color can be changed according to the foll
 - Place a color block on the ground.
 - Wield some dye and punch the block to change its color.
 
+## Invisible Lamp
+
+Standard lamps are not bright enough, to illuminate large rooms. By means of the
+invisible helper lamp to be placed on different positions, the illuminated space can be enlarged.
