@@ -36,7 +36,7 @@ The node has two inventories:
 
 [[/images/hp_pushing_chest_inv2.png]]
 
-Received items for which the same item type is not yet available in the "main" inventory are stored in the "shift" inventory and forwarded with the next cycle (yellow wool).  
+Received items for which the same item type is not yet available in the "main" inventory are stored in the "shift" inventory and forwarded with the next cycle (yellow wool). In this case, the node works as Pusher.  
 Received items for which the same item type is already available in the "main" inventory are also stored in the "main" inventory (blue wool).  
 That means to configure the HighPerf Pushing Chest, you simply have to put the dedicated items into the "main" inventory.
 
