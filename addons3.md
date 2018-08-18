@@ -47,7 +47,7 @@ An example for a backbone ring of HighPerf Pushing Chests plus a HighPerf Pusher
 Each chest can be used to push items into the ring or pull items out.
 
 
-The nodes has the following readable states:
+The HighPerf Pushing Chests has the following readable states:
 * "empty" -- the "main" inventory is empty
 * "loaded" -- the "main" inventory is partly loaded
 * "full" -- the "main" inventory is full
