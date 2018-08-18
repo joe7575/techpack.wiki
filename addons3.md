@@ -29,15 +29,23 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
 The HighPerf Pushing Chest is a combination of a sorting and pushing node with inventory.
 
 The node has two inventories:  
-[[/images/hp_pushing_chest_inv.png]]  
+[[/images/hp_pushing_chest_inv.png]]
 
-* "shift", the upper inventory (with the yellow wool) which is used for the push/pull mode
-* "main", the lower inventory (with the blue wool)
+* "shift", the upper inventory (with the yellow wool) which is used as pass-through register
+* "main", the lower inventory (with the blue wool) as standard chest inventory
 
-Unknown items in the "shift" inventory (item not in the "main" inventory) are pushed through.
-Known items in the "shift" inventory (one or more items already in the "main" inventory) are moved to the "main" inventory.
+[[/images/hp_pushing_chest_inv2.png]]
+
+Received items for which the same item type is not yet available in the "main" inventory are stored in the "shift" inventory and forwarded with the next cycle.  
+Received items for which the same item type is already available in the "main" inventory are also stored in the "main" inventory.  
+That means to configure the HighPerf Pushing Chest, you simply have to put the dedicated items into the "main" inventory.
 
 This node is for large sorting warehouses but also to build a high performance ring as tubelib backbone.
+
+[[/images/backbone.png]]  
+A ring of HighPerf Pushing Chest plus a HighPerf Pusher and HighPerf Chest to increase the ring storage capacity.
+Each chest can be used to push items into the ring or pull items out.
+
 
 The nodes has the following readable states:
 * "empty" -- the "main" inventory is empty
