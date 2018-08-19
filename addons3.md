@@ -20,7 +20,12 @@ This Pusher moves one item stack every 2 seconds form a HighPerf Chest to any ot
 ## HighPerf Distributor
 
 [[/images/hp_distributor.png]]  
-The Distributor works as filter and pusher. It allows to divide and distribute incoming items into 4 tube channels. The channels can be switched on/off and individually configured with up to 6 items. The filter passes the configured items and restrains all others. This Distributor pushes items stacks instead of single items.
+The Distributor works as filter and pusher. It allows to divide and distribute incoming items into the 4 output ports.
+The channels can be switched on/off and individually configured with up to 6 items.
+The filter passes the configured items and restrains all others.
+This Distributor tries to push one item stack per channel every 2 seconds.
+Unconfigured but activated filters are used for items which do not fit to all other filters.
+It one configured output port is blocked, unconfigured ports are used instead if available.
 
 
 ## HighPerf Pushing Chest
