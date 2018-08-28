@@ -11,7 +11,7 @@ The controller has a menu form with the following tabs:
  - the `loop` tab for the main code block (see [[Loops and Events]])
  - the `outp` tab for debugging outputs via `$print()`
  - the `notes` tab for your code snippets or other notes (like a clipboard)
- - the `help` tab with informmatiomns to the evalable commands (see [[SL Controller Commands]])
+ - the `help` tab with information to the available commands (see [[SL Controller Commands]])
 
 
 The controller needs battery power to work.   

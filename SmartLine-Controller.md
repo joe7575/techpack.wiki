@@ -39,10 +39,12 @@ The commands work according to the following examples:
 - 'c 1 2'  copy row 1 to 2
 - 'd 3'    delete row 3
 
- - the `loop` tab for the main code block (see [[Loops and Events]])
- - the `outp` tab for debugging outputs via `$print()`
- - the `notes` tab for your code snippets or other notes (like a clipboard)
- - the `help` tab with informmatiomns to the evalable commands (see [[SL Controller Commands]])
+The node form has the following Tabs:
+
+ - the `rules` tab for the rules
+ - the `outp` tab for debugging outputs via `print` action
+ - the `notes` tab for your notes
+ - the `help` tab with some further help
 
 
 The controller needs battery power to work.   
