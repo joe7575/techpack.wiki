@@ -39,7 +39,19 @@ The commands work according to the following examples:
 - 'c 1 2'  copy row 1 to 2
 - 'd 3'    delete row 3
 
+ - the `loop` tab for the main code block (see [[Loops and Events]])
+ - the `outp` tab for debugging outputs via `$print()`
+ - the `notes` tab for your code snippets or other notes (like a clipboard)
+ - the `help` tab with informmatiomns to the evalable commands (see [[SL Controller Commands]])
 
+
+The controller needs battery power to work.   
+[[/images/battery.png|SaferLua Battery]]  
+The battery pack has to be placed near the controller (1 node distance).
+The needed battery power is directly dependent on the CPU time the controller consumes.
+Because of that, it is important to reduce the cycle time of the rules as much as possible (which helps the admin to keep server lags down :))
+  
+  
 For an overview over all supported nodes, see [[nodes|nodes]].
 
 
