@@ -65,11 +65,9 @@ Examples for conditions are:
  - a timer is expired 
 
 Examples for actions are:
- - switch on/off tubelib nodes, like lamps, door blocks, machines
- - send mail/chat messages to the owner
+ - turn on/off tubelib nodes, like lamps, door blocks, machines
+ - send chat messages to the owner
  - output a text message to the display
- - set timer variables 
- - set/reset flag variables
 
 (see [[SmartLine Controller]])
 
