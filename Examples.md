@@ -1,8 +1,9 @@
 * [[Simple Counter|Examples#simple-counter]]
 * [[Hello World|Examples#hello-world]]
 * [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
+* [[Harvester Fuel Control|Examples##harvester-fuel-control]]
 * [[Stopwatch|Examples#stopwatch]]
-* [[Flow Control|Examples#flow-control]]
+* [[Balancer|Examples#balancer]]
 
 
 ## Simple Counter
@@ -62,6 +63,43 @@ loop() code:
       if sts == "standby" then $display(DISPLAY, 4, "Furnace fuel") end
     end
 
+
+## Harvester Fuel Control
+To pump only the necessary amount of fuel into the Harvester (or Quarry),
+the following script can be used:
+
+init() code:
+
+    PUSHR = "0899"
+    HARVR = "0897"
+    
+    -- to be on the safe side
+    $send_cmnd(PUSHR, "off")
+    pusher_on = false
+    
+loop() code:
+
+    - called every 30 second
+    if ticks % 30 == 0 then
+    
+        if pusher_on then
+            pusher_on = false
+            -- stop pusher
+            $send_cmnd(PUSHR, "off")
+            -- restart harvester
+            $send_cmnd(HARVR, "on")
+        end
+        
+        sts = $get_fuel_status(HARVR)
+        if sts == "empty" then
+          -- start pusher
+          $send_cmnd(PUSHR, "on")
+          pusher_on = true
+        end
+        
+    end
+
+
 ## Stopwatch
 Stopwatch with highscore list, stored on the Server.
 You need the following nodes:
@@ -120,13 +158,13 @@ loop() code:
     end
 
 
-## Flow Control
+## Balancer
 The Autocrafter need one or more items depending on the recipe to craft the output.
 For example the rail recipe need 2 wood and 6 steel items to generate 18 rail items.
 This unequal ratio of items could lead to the situation that the Autocrafter inventory
 is full of wood but has no steel.
 
-To prevent inventory overloads, the following "flow control" example can be used.  
+To prevent inventory overloads, the following "balancer" example can be used.  
 It reads the counters of the input Pushers to control the item flow ratio, which
 in this case has to be 2:6  
 
