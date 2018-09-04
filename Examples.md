@@ -1,7 +1,7 @@
 * [[Simple Counter|Examples#simple-counter]]
 * [[Hello World|Examples#hello-world]]
 * [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
-* [[Harvester Fuel Control|Examples##harvester-fuel-control]]
+* [[Harvester Fuel Control|Examples#harvester-fuel-control]]
 * [[Stopwatch|Examples#stopwatch]]
 * [[Balancer|Examples#balancer]]
 
