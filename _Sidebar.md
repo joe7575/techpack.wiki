@@ -4,9 +4,9 @@
 4. [[Timer, Sequencer, Repeater, Gate, Access Lock,...|addons2]] 
 5. [[High performance nodes,...|addons3]] **(NEW)**
 6. [[SmartLine Nodes|SmartLine]]
-7. [[SmartLine ITTT Controller|SmartLine Controller]]
+7. [[SmartLine ITTT Controller|SmartLine Controller]] **(Revised)**
     1. [[SmartLine Controller Examples|SmartLine-Controller-Examples]]
-8. [[SaferLua Controller]] **(NEW)**
+8. [[SaferLua Controller]]
     1. [[SaferLua]]
     2. [[Loops and Events]]
     3. [[Data Structures]]
