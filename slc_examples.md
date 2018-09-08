@@ -23,7 +23,7 @@ Both rules are executed only once ("Initial after start").
 
 [[/images/slc_ex2_form.png]]
 
-[[/images/slc_ex2_animation.gif]]
+[[/images/slc_ex2_animation.png]]
 
 
 ## Monitoring Chest & Furnace
@@ -34,7 +34,7 @@ output the retrieved state to the display, referenced via the '*' character.
 
 [[/images/slc_ex3_form.png]]
 
-[[/images/slc_ex3_animation.gif]]
+[[/images/slc_ex3_animation.png]]
 
 
 ## Harvester Fuel Control
@@ -46,7 +46,7 @@ The second rule will be executed if condition 1 was true (condition reference).
 
 [[/images/slc_ex4_form.png]]
 
-[[/images/slc_ex4_animation.gif]]
+[[/images/slc_ex4_animation.png]]
 
 
 ## Stopwatch
