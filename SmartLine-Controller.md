@@ -1,5 +1,3 @@
-# THIS IS WORK IN PROGRESS
-
 The SmartLine Controller allows to control other Tubelib compatible nodes by means of IF-THIS-THEN-THAT rules.
 These rules allow to execute actions based on conditions.
 Examples for conditions are:
@@ -71,7 +69,7 @@ The needed battery power is directly dependent on the CPU time the controller co
 Because of that, it is important to reduce the cycle time of the rules as much as possible (which helps the admin to keep server lags down :))
   
   
-For some controller examples, see [[slc_examples|SmartLine Controller examples]].  
+For some controller examples, see [[SmartLine Controller examples|slc_examples]].  
 For an overview over all supported nodes, see [[nodes|nodes]].
 
 
