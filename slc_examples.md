@@ -19,82 +19,34 @@ delay time ("after"), which leads to this flashing pattern.
 
 ## Hello World
 "Hello world" example with output on the Display.
-![Hello world](images/hello_world.png)
+Both rules are executed only once ("Initial after start").
 
-init() code:
+[[/images/slc_ex2_form.png]]
 
-    a = Array("Hello", "world", "of", "Minetest")
+[[/images/slc_ex2_animation.gif]]
 
-    $clear_screen("0669")
-
-    for i,text in a.next() do
-        $display("0669", i+2, text)
-    end
 
 ## Monitoring Chest & Furnace
-More realistic example to output Pusher states on the Display
+More realistic example to output Pusher states on the Display.
+If the Pusher state is not running, output the state to the display.
+The three rules request the Pusher states every 10 seconds and
+output the retrieved state to the display, referenced via the '*' character.
 
-init() code:
+[[/images/slc_ex3_form.png]]
 
-    DISPLAY = "1234"
-    min = 0
-    
-loop() code:
-
-    -- call code every 60 sec
-    if ticks % 60 == 0 then
-      -- output time in minutes
-      min = min + 1
-      $display(DISPLAY, 1, min, " min")
-    
-      -- Cactus chest overrun
-      sts = $get_status("1034") -- read pusher status
-      if sts == "blocked" then $display(DISPLAY, 2, "Cactus full") end
-    
-      -- Tree chest overrun
-      sts = $get_status("1089")  -- read pusher status
-      if sts == "blocked" then $display(DISPLAY, 3, "Tree full") end
-    
-      -- Furnace fuel empty
-      sts = $get_status("2895")  -- read pusher status
-      if sts == "standby" then $display(DISPLAY, 4, "Furnace fuel") end
-    end
+[[/images/slc_ex3_animation.gif]]
 
 
 ## Harvester Fuel Control
 To pump only the necessary amount of fuel into the Harvester (or Quarry),
-the following script can be used:
+the following example can be used.
+It uses two rules, executed every 30 seconds.
+One rule turns the fuel Pusher on, the other rule turns the Pusher off after 28 seconds.
+The second rule will be executed if condition 1 was true (condition reference).
 
-init() code:
+[[/images/slc_ex4_form.png]]
 
-    PUSHR = "0899"
-    HARVR = "0897"
-    
-    -- to be on the safe side
-    $send_cmnd(PUSHR, "off")
-    pusher_on = false
-    
-loop() code:
-
-    - called every 30 second
-    if ticks % 30 == 0 then
-    
-        if pusher_on then
-            pusher_on = false
-            -- stop pusher
-            $send_cmnd(PUSHR, "off")
-            -- restart harvester
-            $send_cmnd(HARVR, "on")
-        end
-        
-        sts = $get_fuel_status(HARVR)
-        if sts == "empty" then
-          -- start pusher
-          $send_cmnd(PUSHR, "on")
-          pusher_on = true
-        end
-        
-    end
+[[/images/slc_ex4_animation.gif]]
 
 
 ## Stopwatch
