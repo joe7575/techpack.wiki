@@ -14,10 +14,15 @@ Actions are:
  - open/close doors
  - debug outputs via print command
 
+Symbolic examples:
+
+- IF a chest becomes empty THEN output a warning on the display
+- IF a chest becomes full THEN stop the production of items
+
 
 ## Rules Window
  
-[[/images/tutorial23.png|controller form]]
+[[/images/slc_ex4_form.png|controller form]]
 
 You can configure up to 8 rules per Controller, one per row.
 Each rule consists of:
@@ -25,11 +30,21 @@ Each rule consists of:
 - a condition and a action. If the condition becomes true, the action is executed
 - a "after" timer to execute actions delayed (in seconds)
 
-Symbolic examples:
+The controller executes all rules cyclically. The cycle time for each rule is configurable (1..1000 sec).
+The value 0 is used for an event driven execution of the rule. 
+This rule is called only if the controller has received a command from another node, such as buttons.
 
-- IF a chest becomes empty THEN output a warning on the display
-- IF a chest becomes full THEN stop the production of items
+Actions can be delayed. Therefore, the 'after' value can be set (0..1000 sec).
 
+Each Tubelib compatible node has a command interface and a unique node number.
+The node number is shown as node infotext. 
+This number is used as node reference for the controller rules.
+
+The image above shows two rules, interacting with the nodes "0921" and "0923".
+The second action is a delayed action, it is executed 28 seconds after the condition becomes true.
+
+Keep in mind that the cycle time always has to be higher than the "after" value. 
+Otherwise the cycle frequency can't be fulfilled.
 
 ## Edit commands
 
@@ -39,10 +54,12 @@ The commands work according to the following examples:
 - 'c 1 2'  copy row 1 to 2
 - 'd 3'    delete row 3
 
+## Form Tabs
+
 The node form has the following Tabs:
 
  - the `rules` tab for the rules
- - the `outp` tab for debugging outputs via `print` action
+ - the `outp` tab for debugging outputs via `print` action and for rule listings
  - the `notes` tab for your notes
  - the `help` tab with some further help
 
@@ -54,6 +71,7 @@ The needed battery power is directly dependent on the CPU time the controller co
 Because of that, it is important to reduce the cycle time of the rules as much as possible (which helps the admin to keep server lags down :))
   
   
+For some controller examples, see [[slc_examples|SmartLine Controller examples]].  
 For an overview over all supported nodes, see [[nodes|nodes]].
 
 
