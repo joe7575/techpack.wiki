@@ -25,8 +25,12 @@ Symbolic examples:
 You can configure up to 8 rules per Controller, one per row.
 Each rule consists of:
 - a cycle time (how often the condition shall be checked in seconds)
-- a condition and a action. If the condition becomes true, the action is executed
-- a "after" timer to execute actions delayed (in seconds)
+- a condition and an action. If the condition becomes true, the action is executed
+- an "after" timer to execute actions delayed (in seconds)
+
+For condition and action a submenu is used:
+
+[[/images/tutorial23.png|controller submenu]]
 
 The controller executes all rules cyclically. The cycle time for each rule is configurable (1..1000 sec).
 The value 0 is used for an event driven execution of the rule. 
