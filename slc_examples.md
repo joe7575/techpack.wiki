@@ -11,10 +11,11 @@ A simple example with 4 rules to generate a flashing Signal Tower.
 The rules are executed every 4 seconds, each rule with a different
 delay time ("after"), which leads to this flashing pattern.
 
-![Rules](images/slc_ex1_form.png)
+[[/images/slc_ex1_form.png]]
+
+[[/images/slc_ex1_animation.gif]]
 
 
-![Animation](images/slc_ex1_animation.png)
 
 ## Hello World
 "Hello world" example with output on the Display.
