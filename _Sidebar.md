@@ -5,7 +5,7 @@
 5. [[High performance nodes,...|addons3]] **(NEW)**
 6. [[SmartLine Nodes|SmartLine]]
 7. [[SmartLine ITTT Controller|SmartLine Controller]]
-    1. [[SmartLine Controller examples|slc_examples]]
+    1. [[SmartLine Controller Examples|SmartLine-Controller-Examples]]
 8. [[SaferLua Controller]] **(NEW)**
     1. [[SaferLua]]
     2. [[Loops and Events]]

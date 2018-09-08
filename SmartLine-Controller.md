@@ -73,7 +73,7 @@ The needed battery power is directly dependent on the CPU time the controller co
 Because of that, it is important to reduce the cycle time of the rules as much as possible (which helps the admin to keep server lags down :))
   
   
-For some controller examples, see [[SmartLine Controller examples|slc_examples]].  
+For some controller examples, see [[SmartLine Controller examples|SmartLine-Controller-Examples]].  
 For an overview over all supported nodes, see [[nodes|nodes]].
 
 
