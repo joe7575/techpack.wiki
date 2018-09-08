@@ -35,7 +35,7 @@ The Sequencer can run endless or only once and can be switches on/off by other n
 ### Player Detector
 [[/images/detector.png]]  
 The Player Detector sends a "on" command to all connected nodes, when a player is nearby (4 nodes radius).
-The player name can be requested by means of a "name" request command (see [[Controller|Controller]]).
+The player name can be requested by means of a "name" request command (see [[[SmartLine Controller]]).
 The Player Detector can be programmed with player names (with blanks in between). In this case only the "known"
 players trigger the command.
 
@@ -45,7 +45,7 @@ A Signal Tower is used to indicate machine or controller states optically. The S
 has green, amber, and red lamps, which can be switched on by means of the 
 corresponding commands "green", "amber", "red", and "off".
 In addition the Signal Tower supports to request the node state, which is "green", "amber", "red", or "off".
-(To control the Signal Tower, see [[Controller|Controller]]).
+(To control the Signal Tower, see [[[SmartLine Controller]]).
 
 ### Display
 [[/images/display.png]]  
