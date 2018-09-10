@@ -13,9 +13,9 @@ Command description are below.
 | Tubelib Distributor   | [[/images/distributor.png]]  | control, state, counter, cl_count, filter    | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
 | Tubelib Lamp          | [[/images/lamp.png]]         | control                                      |             |
 | Tubelib Pusher        | [[/images/pusher.png]]       | control, state                               | States are: "running", "stopped", "standby", "blocked" |
-| default Chest         | [[/images/chest.png]]        | state                                        | Tube support (push/pull)<br> States are: "empty", "loaded" |
+| default Chest         | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
 | default Locked Chest  | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
-| Tubelib Protected Chest  | [[/images/chest.png]]     | -                                            | Tube support (push/pull) |
+| Tubelib Protected Chest  | [[/images/chest.png]]     | state                                        | Tube support (push/pull)<br> States are: "empty", "loaded" |
 | default Furnace       | [[/images/furnace.png]]      | -                                            | Tube support (push/pull), "burnable" items are used as fuel |
 | Tubelib Autocrafter   | [[/images/autocrafter.png]]  | control, state, counter, cl_count            | Tube support (push/pull) |
 | Tubelib Fermenter     | [[/images/fermenter.png]]    | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
