@@ -21,7 +21,7 @@ Command description are below.
 | Tubelib Fermenter     | [[/images/fermenter.png]]    | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
 | Tubelib Funnel        | [[/images/funnel.png]]       | -                                            | Tube support (push/pull) |
 | Tubelib Grinder       | [[/images/grinder.png]]      | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
-| Tubelib Harvester     | [[/images/harvester.png]]    | control, state, fuel                         | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Harvester     | [[/images/harvester.png]]    | control, state, fuel                         | Tube & HighPerf Pusher support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
 | Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | control, state                               | States are: "running", "stopped", "standby", "blocked" |
 | Tubelib Quarry        | [[/images/quarry.png]]       | control, state, fuel                         | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
 | Tubelib Reformer      | [[/images/reformer.png]]     | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |

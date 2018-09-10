@@ -14,18 +14,20 @@ A large chest with more capacity and the possibility to pull item stacks (togeth
 
 [[/images/hp_pusher.png]]  
 The Pusher is a pulling/pushing node, moving items from one inventory node to another (e.g. chests).
-This Pusher moves one item stack every 2 seconds form a HighPerf Chest to any other inventory node.
+This Pusher moves one item stack every 2 seconds form a HighPerf Chest or from the Harvester 
+to any other inventory node.
 
 
 ## HighPerf Distributor
 
 [[/images/hp_distributor.png]]  
 The Distributor works as filter and pusher. It allows to divide and distribute incoming items into the 4 output ports.
-The channels can be switched on/off and individually configured with up to 6 items.
+The channels can be switched on/off and individually configured with up to 6 item types.
 The filter passes the configured items and restrains all others.
 This Distributor tries to push one item stack every 2 seconds.
-Unconfigured but activated filters are used for items which do not fit to all other filters.
-It one configured output port is blocked, unconfigured ports are used instead if available.
+Unconfigured but activated filters are used for items, which do not fit to all other filters.
+If the Distributor can’t push an item into a node with an inventory (such as a chest) because that inventory is full, 
+but there is one open and unconfigured output, it will use this output port.
 
 
 ## HighPerf Pushing Chest
