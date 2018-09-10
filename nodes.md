@@ -13,7 +13,7 @@ Command description are below.
 | Tubelib Distributor   | [[/images/distributor.png]]  | control, state, counter, cl_count, filter    | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
 | Tubelib Lamp          | [[/images/lamp.png]]         | control                                      |             |
 | Tubelib Pusher        | [[/images/pusher.png]]       | control, state                               | States are: "running", "stopped", "standby", "blocked" |
-| default Chest         | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
+| default Chest         | [[/images/chest.png]]        | state                                        | Tube support (push/pull)<br> States are: "empty", "loaded" |
 | default Locked Chest  | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
 | Tubelib Protected Chest  | [[/images/chest.png]]     | -                                            | Tube support (push/pull) |
 | default Furnace       | [[/images/furnace.png]]      | -                                            | Tube support (push/pull), "burnable" items are used as fuel |
@@ -48,7 +48,7 @@ Command description are below.
 | SaferLua Server       | [[/images/server.png]]         |  | for commands see [here](SL-Controller-Commands#server-commands) |
 | SaferLua Battery      | [[/images/battery.png]]        |  | Needed by the SaferLua Controller |
 | HighPerf Pusher       | [[/images/hp_pusher.png]]      | control, state                               | States are: "running", "stopped", "standby", "blocked" |
-| HighPerf Chest        | [[/images/hp_chest.png]]     | -                                            | Tube support (push/pull) |
+| HighPerf Chest        | [[/images/hp_chest.png]]     | state                                         | Tube support (push/pull)<br> States are: "empty", "loaded" |
 | HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
 | HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | state                                  | Tube support (push/pull)<br> States are: "empty", "loaded", "full", "blocked" |
 
