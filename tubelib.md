@@ -26,11 +26,6 @@ For sorting tasks Distributors are used.
 [[/images/tutorial03.png|pusher with distributor]]
 
 The Distributor works as filter and pusher. It allows to divide and distribute incoming items into 4 tube channels. The channels can be switched on/off and individually configured with up to 20 items per channel. The filter passes the configured items and restrains all others. 
-Unconfigured but activated filters are used for items, which do not fit to all other filters.
-If the Distributor can’t push an item into a node with an inventory (such as a chest) because that inventory is full, 
-but there is one open and unconfigured output, it will use this output port.
-
-
 
 
 [[/images/tutorial04.png|distributor1]]
@@ -38,7 +33,11 @@ but there is one open and unconfigured output, it will use this output port.
 Here 3 ports for red, blue and green wool are used. The color of the port correspond to the color of the output sides.
 Unused output sided (here green), top and bottom sides can be used as inputs.
 
-To increase the throughput, one item can be added several times (blue wool) to a filter. But also different items can be used to configure one filter (yellow). An unconfigured but activated filter (red) allows to pass up to 6 unconfigured/remaining items.
+To increase the throughput, one item can be added several times (blue wool) to a filter. But also different items can be used to configure one filter (yellow). 
+Unconfigured but activated filters are used for items, which do not fit to all other filters.
+If the Distributor can’t push an item into a node with an inventory (such as a chest) because that inventory is full, 
+but there is one open and unconfigured output, it will use this output port.
+
 
 [[/images/tutorial05.png|distributor2]]
 
