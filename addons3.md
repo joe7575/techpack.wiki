@@ -11,9 +11,9 @@ A large chest with more capacity and the possibility to pull item stacks (togeth
 The Chest supports commands to read the last player action (player-name, take/put, item-name)
 and the chest state ("empty", "loaded", "full").  
 The chest returns "loaded" when it is not empty and not "full",  
-"full" is returned, when no empty stack is available.
+"full" is returned, when no empty stack is available.  
 If the chest is programmed with a node number by means of the Tubelib Programmer, the chest
-send a "on" command after each player interaction, followed by a "off" command one second later.
+sends an "on" command after each player interaction, followed by an "off" command one second later.
 
 
 ## HighPerf Pusher 
