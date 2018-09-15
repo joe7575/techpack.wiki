@@ -8,6 +8,12 @@ But it also includes a teleporter node for item exchange between two paired tele
 
 [[/images/hp_chest.png]]  
 A large chest with more capacity and the possibility to pull item stacks (together with the high performance pusher).
+The Chest supports commands to read the last player action (player-name, take/put, item-name)
+and the chest state ("empty", "loaded", "full").  
+The chest returns "loaded" when it is not empty and not "full",  
+"full" is returned, when no empty stack is available.
+If the chest is programmed with a node number by means of the Tubelib Programmer, the chest
+send a "on" command after each player interaction, followed by a "off" command one second later.
 
 
 ## HighPerf Pusher 
@@ -53,12 +59,12 @@ This node is for large sorting warehouses but also to build a high performance r
 An example for a backbone ring of HighPerf Pushing Chests plus a HighPerf Pusher and HighPerf Chest to increase the ring storage capacity.
 Each chest can be used to push items into the ring or pull items out.
 
-
 The HighPerf Pushing Chests has the following readable states:
 * "empty" -- the "main" inventory is empty
 * "loaded" -- the "main" inventory is partly loaded
 * "full" -- the "main" inventory is full
 * "blocked" -- an item from the "shift" inventory can't be pushed to the next node
+
 
 ## Teleporter
 

@@ -73,11 +73,16 @@ The Fast Pusher is similar to the standard Pusher, but it works with double spee
 
 ## Protected Chest
 
-[[/images/chest.png]] 
+[[/images/tl_chest.png]] 
 
 The Protected Chest is useful in protected areas (by means of any protection mod). Only players with
 interaction rights on that position can take/move item from/to the chest.
-
+The Chest supports commands to read the last player action (player-name, take/put, item-name)
+and the chest state ("empty", "loaded", "full").  
+The chest returns "loaded" when it is not empty and not "full",  
+"full" is returned, when no empty stack is available.
+If the chest is programmed with a node number by means of the Tubelib Programmer, the chest
+send a "on" command after each player interaction, followed by a "off" command one second later.
 
 ## Detector
 

@@ -15,7 +15,7 @@ Command description are below.
 | Tubelib Pusher        | [[/images/pusher.png]]       | control, state                               | States are: "running", "stopped", "standby", "blocked" |
 | default Chest         | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
 | default Locked Chest  | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
-| Tubelib Protected Chest  | [[/images/tl_chest.png]]  | state                                        | Tube support (push/pull)<br> States are: "empty", "loaded" |
+| Tubelib Protected Chest  | [[/images/tl_chest.png]]  | state, player_action                         | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
 | default Furnace       | [[/images/furnace.png]]      | -                                            | Tube support (push/pull), "burnable" items are used as fuel |
 | Tubelib Autocrafter   | [[/images/autocrafter.png]]  | control, state, counter, cl_count            | Tube support (push/pull) |
 | Tubelib Fermenter     | [[/images/fermenter.png]]    | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
@@ -48,7 +48,7 @@ Command description are below.
 | SaferLua Server       | [[/images/server.png]]         |  | for commands see [here](SL-Controller-Commands#server-commands) |
 | SaferLua Battery      | [[/images/battery.png]]        |  | Needed by the SaferLua Controller |
 | HighPerf Pusher       | [[/images/hp_pusher.png]]      | control, state                               | States are: "running", "stopped", "standby", "blocked" |
-| HighPerf Chest        | [[/images/hp_chest.png]]     | state                                         | Tube support (push/pull)<br> States are: "empty", "loaded" |
+| HighPerf Chest        | [[/images/hp_chest.png]]     | state, player_action                         | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
 | HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
 | HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | state                                  | Tube support (push/pull)<br> States are: "empty", "loaded", "full", "blocked" |
 
@@ -66,3 +66,5 @@ Command description are below.
 | filter    | {slot=slot, val=val} | nil                                           | `set_filter(num, slot, val)`      | enable/disable distributor slots |
 | display   | {row = row, str = text} | nil                                        | `$display(num, row, text,...)`    | output text to the display |
 | cl_screen | nil             | nil                                                | `$clear_screen(num)`              | clear the display |
+| player_action | nil         | {player-name, action, item-name}                   | `$get_player_action(num)`         | actions are "take" and "put" |
+
