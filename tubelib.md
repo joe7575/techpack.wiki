@@ -19,7 +19,7 @@ For larger distances Tubes are used.
 [[/images/tutorial02.png|pusher with tubes]]
 
 Tubes allow the connection of two nodes. Tube forks are not possible. You have to use chests or other inventory nodes as hubs to build more complex structures. Tubes for itself are passive. But Tubes can be used in both direction at the same time. The maximum tube length is limited to 100 nodes.  
-**"Straight ahead tubes" can be placed with the help of the "sneak" button.**    
+**"Straight ahead tubes" can be placed with the help of the "sneak" button.**  
 This is required to pass through chests or other nodes without being contacted.
 
 
