@@ -35,6 +35,7 @@ Command description are below.
 | Tubelib Repeater      | [[/images/repeater.png]]     | Forwards all commands                        | With Programmer support |
 | Tubelib Sequencer     | [[/images/sequencer.png]]    | control,<br> Tx: "on", "off"                 | |
 | Tubelib Timer         | [[/images/timer.png]]        | Tx: "on", "off"                              | |
+| Tubelib Liquid Sampler | [[/images/watersampler.png]] | control, state                              | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
 | Automatic Gravel Sieve | [[/images/gravel_sieve.png]] | -                                           | Tube support (push/pull) |
 | SmartLine Button/Switch | [[/images/sl_button.png]]  | Tx: "on", "off"                              | |
 | SmartLine Controller  | [[/images/controller.png]]   | control, state,<br> Tx: all commands         | States are: "running", "stopped" |

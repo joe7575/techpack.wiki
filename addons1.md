@@ -90,3 +90,10 @@ sends an "on" command after each player interaction, followed by an "off" comman
 
 The Detector is a special kind of tube node that outputs an "on" command when an item passes through, followed by an "off" command one second later.
 
+## Liquid Sampler
+
+[[/images/watersampler.png]]
+
+The Liquid Sampler is used to collect water or other bucket registered liquids.
+The Liquid Sampler has to be placed into water/liquids and need empty buckets to operate.
+The Liquid Sampler takes one bucket water every 8 seconds.
