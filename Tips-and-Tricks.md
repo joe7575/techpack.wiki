@@ -11,5 +11,7 @@ The Quarry has to be configured like:
 
 And the Sequencer has to be configured like:  
 [[/images/cobblegen_sequencer.png]]  
+The used number has to be the number of the Quarry, which in this case is turned on/off every 5 seconds.
+If you have a laggy server, you have to increase the second offset value.  
 
 Together with Grinder and Automatic Gravel Sieve you can mine endless ores. 
