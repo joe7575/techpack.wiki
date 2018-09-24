@@ -17,7 +17,7 @@ The Tutorial is divided into the following chapters.
     4. [[Commands|SL Controller Commands]]
     5. [[Examples]]
 9. [[Overview over all supported Nodes|nodes]]
-10: [[Tips and Tricks]]
+10. [[Tips and Tricks]]
 
 ## TechPack provides following APIs (for Mod programmers)
 

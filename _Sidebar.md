@@ -13,6 +13,7 @@
     4. [[Commands|SL Controller Commands]]
     5. [[Examples]]
 9. [[Overview over all supported Nodes|nodes]]
+10. [[Tips and Tricks]]
 
-10. [[Tubelib API|https://github.com/joe7575/techpack/blob/master/tubelib/api.md]]
-11. [[SmartLine Controller API|https://github.com/joe7575/techpack/blob/master/smartline/api.md]]
+11. [[Tubelib API|https://github.com/joe7575/techpack/blob/master/tubelib/api.md]]
+12. [[SmartLine Controller API|https://github.com/joe7575/techpack/blob/master/smartline/api.md]]

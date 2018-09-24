@@ -1,4 +1,4 @@
-* [[How to make a Cobblestone Generator]]
+* [[How to make a Cobblestone Generator|#how-to-make-a-cobblestone-generator]]
 
 
 ## How to make a Cobblestone Generator
