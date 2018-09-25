@@ -20,7 +20,7 @@ Together with Grinder and Automatic Gravel Sieve you can mine endless ores.
 
 ## How to make an Item Collector
   
-[[/images/collector.gif]]
+[[/images/collector.png]]
 
 To collect all items from a couple of furnaces or machines a funnel can be used.
 In addition it shows the activity/throughput of the machines.
