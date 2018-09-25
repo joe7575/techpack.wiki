@@ -19,7 +19,7 @@ Command description are below.
 | default Furnace       | [[/images/furnace.png]]      | -                                            | Tube support (push/pull), "burnable" items are used as fuel |
 | Tubelib Autocrafter   | [[/images/autocrafter.png]]  | control, state, counter, cl_count            | Tube support (push/pull) |
 | Tubelib Fermenter     | [[/images/fermenter.png]]    | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
-| Tubelib Funnel        | [[/images/funnel.png]]       | -                                            | Tube support (push/pull) |
+| Tubelib Funnel        | [[/images/funnel.png]]       | state                                        | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
 | Tubelib Grinder       | [[/images/grinder.png]]      | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
 | Tubelib Harvester     | [[/images/harvester.png]]    | control, state, fuel                         | Tube & HighPerf Pusher support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
 | Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | control, state                               | States are: "running", "stopped", "standby", "blocked" |
