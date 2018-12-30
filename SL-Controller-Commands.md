@@ -20,7 +20,7 @@ Beside internal functions see [[SaferLua]] the controller supports the following
   
 ## Monitor and control Tubelib compatible nodes
 
-* `$get_status(num)` - Read the status from an external node with the given number _num_. Standard nodes return a status string like: 'running', 'stopped', 'blocked', 'standby', or 'fault'. See [[nodes]] for further information to other tubelib compatible nodes, like Pushers, Harvester, Quarry.
+* `$get_status(num)` - Read the status from an external node with the given number _num_. Standard nodes return a status string like: 'running', 'stopped', 'blocked', 'standby', 'fault', or "defect". See [[nodes]] for further information to other tubelib compatible nodes, like Pushers, Harvester, Quarry.
 * `$get_player_action(num)` - Read the player action status from a Tubelib compatible chest with the given number _num_. The function returns tree values: player-name, action, item-name.
 * `$get_counter(num)` - Read the item counter of a Pusher/Distributor node with the given number _num_. The counter is incremented with each pushed item. The Pusher returns the value as number, the Distributor returns a table with a number for each slot, like: `{red=1, green=0, blue=8, yellow=0}` An example is [[here|Examples#flow-control]] available.
 * `$clear_counter(num)` - Set the counter(s) from Pusher/Distributor to zero. An example is [[here|Examples#flow-control]] available.

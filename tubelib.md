@@ -68,3 +68,11 @@ The Lamp can be switched on/off by means of the right-clicks or by means of mess
 [[/images/tutorial09.png|lamp]]
 
 [[back|Home]]
+
+
+## Tubelib Forceload Block
+The Forceload Block keeps the corresponding area loaded and the machines operational as far as the player is logged in. If the player leaves the game, all areas will be unloaded.
+The maximum number of Forceload Blocks per player is configurable (default 12).
+The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
+
+

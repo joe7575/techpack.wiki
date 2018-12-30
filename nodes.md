@@ -10,21 +10,21 @@ Command description are below.
 | --------------------- | ---------------------------- | -------------------------------------------- | ----------- |
 | Tubelib Black Hole    | [[/images/black_hole.png]]   | state >> number of disappeared items         | pushed in items disappear|
 | Tubelib Button/Switch | [[/images/button.png]]       | control                                      |             |
-| Tubelib Distributor   | [[/images/distributor.png]]  | control, state, counter, cl_count, filter    | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
+| Tubelib Distributor   | [[/images/distributor.png]]  | control, state, counter, cl_count, filter    | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked", "defect" |
 | Tubelib Lamp          | [[/images/lamp.png]]         | control                                      |             |
-| Tubelib Pusher        | [[/images/pusher.png]]       | control, state                               | States are: "running", "stopped", "standby", "blocked" |
+| Tubelib Pusher        | [[/images/pusher.png]]       | control, state                               | States are: "running", "stopped", "standby", "blocked", "defect" |
 | default Chest         | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
 | default Locked Chest  | [[/images/chest.png]]        | -                                            | Tube support (push/pull) |
 | Tubelib Protected Chest  | [[/images/tl_chest.png]]  | state, player_action                         | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
 | default Furnace       | [[/images/furnace.png]]      | -                                            | Tube support (push/pull), "burnable" items are used as fuel |
 | Tubelib Autocrafter   | [[/images/autocrafter.png]]  | control, state, counter, cl_count            | Tube support (push/pull) |
-| Tubelib Fermenter     | [[/images/fermenter.png]]    | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Fermenter     | [[/images/fermenter.png]]    | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault", "blocked", "defect" |
 | Tubelib Funnel        | [[/images/funnel.png]]       | state                                        | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
-| Tubelib Grinder       | [[/images/grinder.png]]      | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
-| Tubelib Harvester     | [[/images/harvester.png]]    | control, state, fuel                         | Tube & HighPerf Pusher support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Grinder       | [[/images/grinder.png]]      | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault", "blocked", "defect" |
+| Tubelib Harvester     | [[/images/harvester.png]]    | control, state, fuel                         | Tube & HighPerf Pusher support (push/pull)<br> States are: "running", "stopped", "standby", "fault", "blocked", "defect" |
 | Tubelib Fast Pusher   | [[/images/fast_pusher.png]]  | control, state                               | States are: "running", "stopped", "standby", "blocked" |
-| Tubelib Quarry        | [[/images/quarry.png]]       | control, state, fuel                         | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
-| Tubelib Reformer      | [[/images/reformer.png]]     | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Quarry        | [[/images/quarry.png]]       | control, state, fuel                         | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault", "blocked", "defect" |
+| Tubelib Reformer      | [[/images/reformer.png]]     | control, state                               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault", "blocked", "defect" |
 | Tubelib Detector      | [[/images/addons1_detector.png]]  | Tx: "on", "off"                         | Tube like node. Sends a command when items path through |
 | Tubelib Teleporter    | [[/images/teleporter.png]]   | -                                            | Tube like node |
 | Tubelib Access Lock   | [[/images/access_lock.png]]  | Tx: "on", "off"                              | |
@@ -35,7 +35,7 @@ Command description are below.
 | Tubelib Repeater      | [[/images/repeater.png]]     | Forwards all commands                        | With Programmer support |
 | Tubelib Sequencer     | [[/images/sequencer.png]]    | control,<br> Tx: "on", "off"                 | |
 | Tubelib Timer         | [[/images/timer.png]]        | Tx: "on", "off"                              | |
-| Tubelib Liquid Sampler | [[/images/watersampler.png]] | control, state                              | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault" |
+| Tubelib Liquid Sampler | [[/images/watersampler.png]] | control, state                              | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "fault", "defect" |
 | Automatic Gravel Sieve | [[/images/gravel_sieve.png]] | -                                           | Tube support (push/pull) |
 | SmartLine Button/Switch | [[/images/sl_button.png]]  | Tx: "on", "off"                              | |
 | SmartLine Controller  | [[/images/controller.png]]   | control, state,<br> Tx: all commands         | States are: "running", "stopped" |
@@ -48,10 +48,10 @@ Command description are below.
 | SaferLua Controller   | [[/images/lua_controller.png]] |  state                                     | States: "running", "stopped" |
 | SaferLua Server       | [[/images/server.png]]         |  | for commands see [here](SL-Controller-Commands#server-commands) |
 | SaferLua Battery      | [[/images/battery.png]]        |  | Needed by the SaferLua Controller |
-| HighPerf Pusher       | [[/images/hp_pusher.png]]      | control, state                               | States are: "running", "stopped", "standby", "blocked" |
+| HighPerf Pusher       | [[/images/hp_pusher.png]]      | control, state                               | States are: "running", "stopped", "standby", "blocked", "defect" |
 | HighPerf Chest        | [[/images/hp_chest.png]]     | state, player_action                         | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
-| HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked" |
-| HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | state                                  | Tube support (push/pull)<br> States are: "empty", "loaded", "full", "blocked" |
+| HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked", "defect" |
+| HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | state                                  | Tube support (push/pull)<br> States are: "empty", "loaded", "full", "blocked", "defect" |
 
 
 

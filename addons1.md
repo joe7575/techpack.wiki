@@ -8,7 +8,7 @@ can be produces by means of Fermenter and Reformer.
 
 ## Quarry
 
-The Quarry digs a hole with 5x5 nodes large and up to 25 nodes deep. It starts with the node in front of it (here the blue block).
+The Quarry digs a hole with 5x5 nodes large and up to 100 nodes deep. It starts with the node in front of it (here the blue block).
 
 [[/images/tutorial10.png|quarry]]
 
@@ -22,12 +22,12 @@ The Quarry digs one node every 4 seconds.	It requires one item Bio Fuel per 16 n
 
 ## Grinder
 
-The Grinder grinds all kinds of cobblestone to gravel, gravel to sand, and sand to clay.
+The Grinder grinds all kinds of cobblestone to gravel, gravel to sand, and sand to clay, and more.
 
 
 ## Harvester
 
-The Harvester is used to farm crops and trees.  The machine is able to harvest an square area of up to 41x41 nodes (radius = 20).
+The Harvester is used to farm crops and trees.  The machine is able to harvest an square area of up to 33x33 nodes (radius = 16).
 The Harvester has to be placed in the middle of the harvesting area.
 The Harvester processes one ground node every 4 seconds. 
 It requires one item Bio Fuel per 20 nodes.

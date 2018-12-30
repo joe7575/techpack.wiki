@@ -7,6 +7,7 @@
   
 [[/images/cobblegen.gif]]
 
+(Works only if Cobblestone generation is enabled, ask your admin)
 For the Cobblestone Generator you need a Quarry and a Sequencer.  
 The Quarry has to be configured like:  
 [[/images/cobblegen_quarry.png]]  

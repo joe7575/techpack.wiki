@@ -64,6 +64,7 @@ The HighPerf Pushing Chests has the following readable states:
 * "loaded" -- the "main" inventory is partly loaded
 * "full" -- the "main" inventory is full
 * "blocked" -- an item from the "shift" inventory can't be pushed to the next node
+* "defect" -- the Pushing Chests is broken and has to be repaired
 
 
 ## Teleporter
