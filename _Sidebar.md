@@ -2,9 +2,9 @@
 2. [[Pusher, Distributor, Tubes|tubelib]]
 3. [[Quarry, Grinder, Harvester, Fermenter, Reformer,...|addons1]]
 4. [[Timer, Sequencer, Repeater, Gate, Access Lock,...|addons2]] 
-5. [[High performance nodes,...|addons3]] **(NEW)**
+5. [[High performance nodes,...|addons3]]
 6. [[SmartLine Nodes|SmartLine]]
-7. [[SmartLine ITTT Controller|SmartLine Controller]] **(Revised)**
+7. [[SmartLine ITTT Controller|SmartLine Controller]]
     1. [[Examples|SmartLine-Controller-Examples]]
 8. [[SaferLua Controller]]
     1. [[SaferLua]]
