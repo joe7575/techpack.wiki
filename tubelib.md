@@ -80,3 +80,18 @@ The loaded area per block is a cube with 16 m side length (according to a Minete
 
 [[/images/forceload_area.png|forceload]]
 
+
+## Repair Kit
+This tool is used to repair defect machines.
+
+[[/images/repair_kit.png|repair_kit]]
+
+
+## Tubelib End Wrench
+Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench (for Controller program testing purposes).
+
+[[/images/end_wreng.png|end_wreng]]
+
+* left-click (use) read machine state information
+* right-click (place) set aging counter to 999999. Machine goes defect with the next operating cycle.
+
