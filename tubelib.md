@@ -90,7 +90,7 @@ This tool is used to repair defect machines.
 ## Tubelib End Wrench
 Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench (for Controller program testing purposes).
 
-[[/images/end_wreng.png|end_wreng]]
+[[/images/end_wrench.png|end_wrench]]
 
 * left-click (use) read machine state information
 * right-click (place) set aging counter to 999999. Machine goes defect with the next operating cycle.
