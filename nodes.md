@@ -52,6 +52,7 @@ Command description are below.
 | HighPerf Chest        | [[/images/hp_chest.png]]     | state, player_action                         | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
 | HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked", "defect" |
 | HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | state                                  | Tube support (push/pull)<br> States are: "empty", "loaded", "full", "blocked", "defect" |
+| Warehouse Boxes       | [[/images/techpack_warehouse_copper.png]]  | state                          | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "blocked", "defect" |
 
 
 
