@@ -30,6 +30,7 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 * `set_filter(num, slot, val)` - Enable/disable a Distributor filter slot.  _num_ is the number of the Distributor node. _slot_ is a color and is used to select one of the Distributor sides: "red", "green", "blue", and "yellow". _val_ is either "on" (enable filter) or "off" (disable filter).
 * `$display(num, row, text,...)` Send a text string to the display with number _num_. _row_ is the display row, a value from 1 to 9. _text_ is the string to be displayed. This function allows up to 3 text strings.
 * `$clear_screen(num)` Clear the screen of the display with number _num_.
+* `$position(num)` Returns the position '(x,y,z)' of the device with the given _num_.
 
 ## Server commands
 The Server is used to store data permanently/non-volatile. It can also be used to share data between several Controllers.
