@@ -8,6 +8,7 @@ The controller can be programmed in [[SaferLua]], a subset of Lua for safe and s
 The controller has a menu form with the following tabs:
 [[/images/lua_controller_form.png|Controller form]]
  - the `init` tab for the initialization code block (see [[Loops and Events]])
+ - the `func` tab for the Lua functions
  - the `loop` tab for the main code block (see [[Loops and Events]])
  - the `outp` tab for debugging outputs via `$print()`
  - the `notes` tab for your code snippets or other notes (like a clipboard)

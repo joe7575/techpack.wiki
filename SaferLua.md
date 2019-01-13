@@ -9,7 +9,6 @@ All these limits should prevent any server damage or crashes and thus allow Lua 
 SaferLua follows the standard Lua syntax with the following restrictions:
  - no `while` and `repeat` loops
  - `for` loops only for [[data structure|Data Structures]] elements
- - no functions (at the moment)
  - no table constructor {..}, see [[Data Structures]] for comfortable alternatives
  - limited runtime environment
 
@@ -27,6 +26,8 @@ Each SaferLua program has access to the following system variables:
 - ticks - a counter increment for each call of `loop()`. See [[Examples]].
 - elapsed - the amount of seconds since the last call of `loop()` 
 - event - a boolean flag (true/false) to signal the execution of `loop()` based on an event. See [[Loops and Events]].
+
+SaferLua allows to write and call Lua functions.
 
 Further functions and commands may be available by the mod using SaferLua.
 _Commands_ are functions to control the game environment like for [[TechPack nodes|nodes]].
