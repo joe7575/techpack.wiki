@@ -12,6 +12,13 @@ During the initialization phase the function `init()` is executed once. The `ini
     $clear_screen("0123")      -- "0123" is the number of the display
     $send_cmnd("2345", "off")  -- turn off the node with the number "2345"
 
+## Functions
+This tab is used to define Lua functions, cyclically called from the `loop()` function:
+
+    function foo(a, b)
+        return a + b
+    end
+
 ## Loops
 During the continuous operational phase the `loop()` function is typically called every second.
 Code witch should be executed cyclically has to be placed here.
