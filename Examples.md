@@ -101,6 +101,54 @@ loop() code:
     end
 
 
+## Idle Function
+This example shall shows, how Lua functions can be used.
+The function 'idle()' checks if a Pusher counter has changed
+since the last call. If not (Pusher is idle) the function
+returns true.
+
+init() code:
+
+    -- every 60 sec
+    $loopcycle(60)
+
+    DISPLAY = "0299"
+    
+    -- define stores for the 3 pusher idle functions
+    s1 = Store()
+    s2 = Store()
+    s3 = Store()
+
+function section:
+
+    -- 'number' is the Pusher number
+    -- 's' is a Store for the function variables
+    function idle(number, s)
+        cnt = $get_counter(number)
+        if cnt ~= s.get("cnt") then
+            -- store new counter value
+            s.set("cnt", cnt)
+            return false -- not idle
+        end
+        return true -- pusher is idle
+    end
+
+loop() code:
+
+    -- clear row
+    $display(DISPLAY, 1, "")
+    
+    if idle("0280", s1) then
+        $display(DISPLAY, 1, "Harv 1 is dle")
+    end
+    if idle("0285", s2) then
+        $display(DISPLAY, 1, "Harv 2 is idle")
+    end
+    if idle("0286", s3) then
+        $display(DISPLAY, 1, "Harv 3 is idle")
+    end
+    
+
 ## Stopwatch
 Stopwatch with highscore list, stored on the Server.
 You need the following nodes:
@@ -204,50 +252,3 @@ loop() code:
         $send_cmnd(IN_WOOD, "on")
     end
 
-## Idle Function
-This example shall shows, how Lua functions can be used.
-The function 'idle()' checks if a Pusher counter has changed
-since the last call. If not (Pusher is idle) the function
-returns true.
-
-init() code:
-
-    -- every 60 sec
-    $loopcycle(60)
-
-    DISPLAY = "0299"
-    
-    -- define stores for the 3 pusher idle functions
-    s1 = Store()
-    s2 = Store()
-    s3 = Store()
-
-function section:
-
-    -- 'number' is the Pusher number
-    -- 's' is a Store for the function variables
-    function idle(number, s)
-        cnt = $get_counter(number)
-        if cnt ~= s.get("cnt") then
-            -- store new counter value
-            s.set("cnt", cnt)
-            return false -- not idle
-        end
-        return true -- pusher is idle
-    end
-
-loop() code:
-
-    -- clear row
-    $display(DISPLAY, 1, "")
-    
-    if idle("0280", s1) then
-        $display(DISPLAY, 1, "Harv 1 is dle")
-    end
-    if idle("0285", s2) then
-        $display(DISPLAY, 1, "Harv 2 is idle")
-    end
-    if idle("0286", s3) then
-        $display(DISPLAY, 1, "Harv 3 is idle")
-    end
-    
