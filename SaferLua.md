@@ -27,7 +27,7 @@ Each SaferLua program has access to the following system variables:
 - elapsed - the amount of seconds since the last call of `loop()` 
 - event - a boolean flag (true/false) to signal the execution of `loop()` based on an event. See [[Loops and Events]].
 
-SaferLua allows to write and call Lua functions.
+SaferLua allows to write and call Lua functions. See [[Examples#idle-function]].
 
 Further functions and commands may be available by the mod using SaferLua.
 _Commands_ are functions to control the game environment like for [[TechPack nodes|nodes]].

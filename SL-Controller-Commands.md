@@ -22,8 +22,8 @@ Beside internal functions see [[SaferLua]] the controller supports the following
 
 * `$get_status(num)` - Read the status from an external node with the given number _num_. Standard nodes return a status string like: 'running', 'stopped', 'blocked', 'standby', 'fault', or "defect". See [[nodes]] for further information to other tubelib compatible nodes, like Pushers, Harvester, Quarry.
 * `$get_player_action(num)` - Read the player action status from a Tubelib compatible chest with the given number _num_. The function returns tree values: player-name, action, item-name.
-* `$get_counter(num)` - Read the item counter of a Pusher/Distributor node with the given number _num_. The counter is incremented with each pushed item. The Pusher returns the value as number, the Distributor returns a table with a number for each slot, like: `{red=1, green=0, blue=8, yellow=0}` An example is [[here|Examples#flow-control]] available.
-* `$clear_counter(num)` - Set the counter(s) from Pusher/Distributor to zero. An example is [[here|Examples#flow-control]] available.
+* `$get_counter(num)` - Read the item counter of a Pusher/Distributor node with the given number _num_. The counter is incremented with each pushed item. The Pusher returns the value as number, the Distributor returns a table with a number for each slot, like: `{red=1, green=0, blue=8, yellow=0}` An example is [[here|Examples#idle-function]] available.
+* `$clear_counter(num)` - Set the counter(s) from Pusher/Distributor to zero. An example is [[here|Examples#balancer]] available.
 * `$get_fuel_status(num)` - Read the fuel status from a fuel consuming node like Harvester and Quarry. The node returns "full" or "empty". _num_ is the number of the remote node, like "1234".
 * `$playerdetector(num)` - Read the name status from a Player Detector with the number _num_. If no player is nearby, the nodes returns an empty string `""`.
 * `$send_cmnd(num, text)` - Send a command to another node. _num_ is the number of the remote node, like "1234". _text_ is the command string like "on". See [nodes]] for supported node commands.
