@@ -52,7 +52,7 @@ Command description are below.
 | HighPerf Chest        | [[/images/hp_chest.png]]     | state, player_action                         | Tube support (push/pull)<br> States are: "empty", "loaded", "full" |
 | HighPerf Distributor  | [[/images/hp_distributor.png]]  | control, state, counter, cl_count, filter | Tube support (push)<br> States are: "running", "stopped", "standby", "blocked", "defect" |
 | HighPerf Pushing Chest | [[/images/hp_pushing_chest.png]]  | state                                  | Tube support (push/pull)<br> States are: "empty", "loaded", "full", "blocked", "defect" |
-| Warehouse Boxes       | [[/images/techpack_warehouse_copper.png]]  | state                          | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "blocked", "defect" |
+| Warehouse Boxes       | [[/images/techpack_warehouse_copper.png]]  | state, num_items               | Tube support (push/pull)<br> States are: "running", "stopped", "standby", "blocked", "defect" |
 
 
 
@@ -69,4 +69,5 @@ Command description are below.
 | display   | {row = row, str = text} | nil                                        | `$display(num, row, text,...)`    | output text to the display |
 | cl_screen | nil             | nil                                                | `$clear_screen(num)`              | clear the display |
 | player_action | nil         | {player-name, action, item-name}                   | `$get_player_action(num)`         | actions are "take" and "put" |
+| num_items | index           | number of stored items in the requested slot       | `$get_num_items(num, idx)`        | slot index = 1..8 |
 
