@@ -124,7 +124,7 @@ init() code:
     SWITCH = "0670"
     DETECTOR = "0671"
     SERVER = "0674"
-
+    
     $events(true)
     $loopcycle(0)
     $clear_screen(DISPLAY)
@@ -132,7 +132,7 @@ init() code:
     -- read highscore data from Server, if available
     -- otherwise generate a new 'Store'
     highscore = $server_read(SERVER, "highscore") or Store()
-
+    
 loop() code:
 
     if event then
@@ -216,13 +216,14 @@ init() code:
     $loopcycle(60)
 
     DISPLAY = "0299"
-
+    
     -- define stores for the 3 pusher idle functions
     s1 = Store()
     s2 = Store()
     s3 = Store()
 
 function section:
+
     -- 'number' is the Pusher number
     -- 's' is a Store for the function variables
     function idle(number, s)
