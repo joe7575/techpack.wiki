@@ -41,13 +41,13 @@ The _store_ has the following methods:
 
 Example:
 
-    s = Store()            --> {}
-    s.set("val", 12)       --> {val = 12}
-    s.get("val")           --> returns 12
-    s.set(0, "hello")      --> {val = 12, [0] = "hello"}
-    s.del("val")           --> {[0] = "hello"}
-    s.size()               --> function returns 1
-    s.memsize()            --> function returns 6
+    s = Store("a", 4, "b", 5)  --> {a = 4, b = 5}
+    s.set("val", 12)           --> {a = 4, b = 5, val = 12}
+    s.get("val")               --> returns 12
+    s.set(0, "hello")          --> {a = 4, b = 5, val = 12, [0] = "hello"}
+    s.del("val")               --> {a = 4, b = 5, [0] = "hello"}
+    s.size()                   --> function returns 3
+    s.memsize()                --> function returns 9
     for key,val in s.next() do
         ...
     end
