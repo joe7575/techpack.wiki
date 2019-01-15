@@ -102,10 +102,11 @@ loop() code:
 
 
 ## Idle Function
-This example shall shows, how Lua functions can be used.
+This example shows, how Lua functions can be used.
 The function 'idle()' checks if a Pusher counter has changed
 since the last call. If not (Pusher is idle) the function
-returns true.
+returns true. This is normaly an indication for any fault in the TechPack plant.
+
 
 init() code:
 
@@ -114,7 +115,7 @@ init() code:
 
     DISPLAY = "0299"
     
-    -- define stores for the 3 pusher idle functions
+    -- define variable stores for the 3 pusher idle functions
     s1 = Store()
     s2 = Store()
     s3 = Store()
