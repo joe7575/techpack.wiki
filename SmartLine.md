@@ -51,6 +51,7 @@ In addition the Signal Tower supports to request the node state, which is "green
 [[/images/display.png]]  
 The Display is used for text outputs from the Controller.
 Is supports commands to clear the screen, position related output and scroll mode. 
+The display has 9 text rows (1..9). If you output to row 0, the display 'infotext' is written instead.
 (To control the Display, see [[SmartLine Controller]]).  
 
 ### Controller
