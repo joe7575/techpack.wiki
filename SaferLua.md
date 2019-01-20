@@ -8,7 +8,7 @@ All these limits should prevent any server damage or crashes and thus allow Lua 
 
 SaferLua follows the standard Lua syntax with the following restrictions:
  - no `while` and `repeat` loops
- - `for` loops only for [[Data Structures|data structure]] elements or via `range(from, to)` [[Examples|Examples#for-loop-with-rangefrom-to]]
+ - `for` loops only for [[Data Structures]] elements or via `range(from, to)` [[Examples|Examples#for-loop-with-rangefrom-to]]
  - no table constructor {..}, see [[Data Structures]] for comfortable alternatives
  - limited runtime environment
 
