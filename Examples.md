@@ -1,6 +1,6 @@
 * [[Simple Counter|Examples#simple-counter]]
 * [[Hello World|Examples#hello-world]]
-* [[For Loop with range(from, to)|Examples#for-loop-with-range-from--to-]]
+* [[For Loop with range(from, to)|Examples#for-loop-with-rangefrom-to]]
 * [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
 * [[Harvester Fuel Control|Examples#harvester-fuel-control]]
 * [[Idle Function|Examples#idle-function]]
