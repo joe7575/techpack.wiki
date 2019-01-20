@@ -8,7 +8,7 @@ All these limits should prevent any server damage or crashes and thus allow Lua 
 
 SaferLua follows the standard Lua syntax with the following restrictions:
  - no `while` and `repeat` loops
- - `for` loops only for [[data structure|Data Structures]] elements
+ - `for` loops only for [[data structure|Data Structures]] elements or via `range(from, to)` [[Examples#idle-function]]
  - no table constructor {..}, see [[Data Structures]] for comfortable alternatives
  - limited runtime environment
 
@@ -21,6 +21,18 @@ SaferLua directly supports the following standard functions:
  - tonumber
  - tostring
  - type
+ - string.byte
+ - string.char
+ - string.find
+ - string.format
+ - string.gmatch
+ - string.gsub
+ - string.len
+ - string.lower
+ - string.match
+ - string.rep
+ - string.sub
+ - string.upper
 
 Each SaferLua program has access to the following system variables:
 - ticks - a counter increment for each call of `loop()`. See [[Examples]].

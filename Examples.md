@@ -1,5 +1,6 @@
 * [[Simple Counter|Examples#simple-counter]]
 * [[Hello World|Examples#hello-world]]
+* [[For Loop with range(from, to)|Examples#for-loop-with-range-from--to-]]
 * [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
 * [[Harvester Fuel Control|Examples#harvester-fuel-control]]
 * [[Idle Function|Examples#idle-function]]
@@ -32,6 +33,21 @@ init() code:
     $clear_screen("0669")
 
     for i,text in a.next() do
+        $display("0669", i+2, text)
+    end
+
+## For Loop with range(from, to)
+Second "Hello world" example with output on the Display,
+implemented by means of a for/range loop.
+
+init() code:
+
+    a = Array("Hello", "world", "of", "Minetest")
+
+    $clear_screen("0669")
+
+    for i in range(1, 4) do
+        text = a.get(i)
         $display("0669", i+2, text)
     end
 
