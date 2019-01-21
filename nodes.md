@@ -42,7 +42,7 @@ Command description are below.
 | SmartLine Display     | [[/images/display.png]]      | display, cl_screen                           | see SmartLine Controller documentation |
 | SmartLine Player Detector | [[/images/detector.png]] | Tx: "on", "off"                              | With Programmer support |
 | SmartLine Repeater    | [[/images/sl_repeater.png]]  | Forwards all commands                        | With Programmer support |
-| SmartLine Collector   | [[/images/sl_collector.png]]  | state, Tx: "on", "off"                      | States are: "running", "stopped", "standby", "fault", "defect".<br>With Programmer support. |
+| SmartLine Collector   | [[/images/sl_collector.png]]  | state, Tx: "on", "off"                      | Provided states are: "running", "stopped", "standby", "blocked", "fault", "defect".<br>With Programmer support. |
 | SmartLine Sequencer   | [[/images/sl_sequencer.png]] | control,<br> Tx: "on", "off"                 | |
 | SmartLine Signal Tower | [[/images/signal_tower.png]] | control, state                              | States/commands are: "green", "amber", "red", "off" |
 | SmartLine Timer       | [[/images/sl_timer.png]]     | Tx: "on", "off"                              | |
