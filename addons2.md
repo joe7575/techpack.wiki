@@ -31,8 +31,8 @@ This is especially useful if you want to switch on/off many node at the same tim
 
 [[/images/tutorial20.png|repeater]]
 
-The Repeater is a concentrator node to distribute received commands to all connected nodes.
-The list of destination node numbers can easily programmed by means of the Programmer.
+The Repeater is a multiplier node, sending received commands to all connected nodes. 
+The list of destination node numbers has to be configured, but can easily programmed by means of the Programmer.
 
 
 ## Timer
