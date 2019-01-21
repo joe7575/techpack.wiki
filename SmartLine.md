@@ -13,8 +13,17 @@ You can control several nodes by means of one button. In this case all numbers w
 
 ### Repeater
 [[/images/sl_repeater.png]]  
-The Repeater is a concentrator node to distribute received commands to all connected nodes.
-The list of destination node numbers can easily programmed by means of the Programmer.
+The Repeater is a multiplier node, sending received commands to all connected nodes.
+The list of destination node numbers has to be configured, but can easily programmed by means of the Programmer.
+
+### Collector
+[[/images/sl_collector.png]]  
+In contrast to the Repeater, the Collector is a node collecting states from other nodes.
+The list of node numbers has to be configured, but can easily programmed by means of the Programmer.
+The Collector reads one node state each second. After reading all states, the result will be used
+as own state and can be read by means of a Controller.
+In addition, a state severity level can be configured. If this level is reached or exceeded,
+the Collector sends an "on" event to a configured node (e.g. a Controller).
 
 ### Timer
 [[/images/sl_timer.png]]  
@@ -29,8 +38,6 @@ The Sequencer node allows to define sequences of on/off commands with time delay
 For this purpose, a sequence of up to 8 steps can be programmed, each with
 destination node numbers, on/off command, and time gap to the next step in seconds.
 The Sequencer can run endless or only once and can be switches on/off by other nodes.
-
-## New SmartLine Nodes
 
 ### Player Detector
 [[/images/detector.png]]  
