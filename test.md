@@ -29,6 +29,7 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">switch<br />state</td> </tr> 
    <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$send_cmnd(num, text)<br />$get_status(num)</td> </tr> 
 </table>
+
 * Features:
   * Programmer Support
 * Event "": $event_descr
