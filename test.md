@@ -104,7 +104,7 @@ You can control several blocks by means of one button. In this case all numbers 
    <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
    <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <td></td> <td><i>SmartLine</i></td> <td><i>SaferLua</i></td> <td><i>Description</i></td></tr> 
-   <tr> <td>Events (sent):</td>  <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td>inputs</td> <td>$get_input(num)</td> <td>send "on"/"off" events</td> </tr> 
    <tr> <td>Commands (rec):</td> <td></td> <td></td> <td></td> </tr> 
 </table>
 
