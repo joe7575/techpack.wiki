@@ -105,11 +105,35 @@ You can control several blocks by means of one button. In this case all numbers 
 [[/images/tutorial08.png|button]]
 
 
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/button.png" alt="Tubelib Button/Switch" width="50%" height="50%"/></th> <th>Tubelib Button/Switch</th> <th>tubelib:button</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
+</table>
+<table> 
+   <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
+   <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
+</table>
+
+
+## Tubelib Lamp
+
 The Lamp can be turned on/off by means of the right-clicks or by means of messages commands from a Button/Switch or any other command sending block.
 
 [[/images/tutorial09.png|lamp]]
 
-[[back|Home]]
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/lamp.png" alt="Tubelib Lamp" width="50%" height="50%"/></th> <th>Tubelib Lamp</th> <th>tubelib:lamp</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
+</table>
+<table> 
+   <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
+   <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
+</table>
 
 
 ## Tubelib Forceload Block
@@ -131,6 +155,22 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
 
 [[/images/forceload_area.png|forceload]]
+
+
+## Tubelib Black Hole
+The Tubelib Black Hole Block let items disappear. If your machine produces to much or unneeded items, push them into the Black Hole.
+
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/black_hole.png" alt="Tubelib Black Hole" width="50%" height="50%"/></th> <th>Tubelib Black Hole</th> <th>tubelib:blackhole</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">number of disappeared items</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
+</table>
+<table> 
+   <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
+   <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
+</table>
 
 
 ## Tubelib Repair Kit
