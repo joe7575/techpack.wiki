@@ -18,8 +18,8 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/pusher.png" alt="Tubelib Pusher" width="50%" height="50%"/></th> <th>Tubelib Pusher</th> <th>tubelib:pusher</th> </tr> 
-   <tr> <td>States:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2"></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
 </table>
 <table> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
@@ -29,8 +29,8 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/fast_pusher.png" alt="Fast Pusher" width="50%" height="50%"/></th> <th>Fast Pusher</th> <th>tubelib_addons1:pusher_fast</th> </tr> 
-   <tr> <td>States:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2"></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
 </table>
 <table> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
@@ -59,8 +59,8 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/distributor.png" alt="Tubelib Distributor" width="50%" height="50%"/></th> <th>Tubelib Distributor</th> <th>tubelib:distributor</th> </tr> 
-   <tr> <td>States:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2"></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
 </table>
 <table> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
@@ -119,8 +119,8 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/forceload.png" alt="Tubelib Forceload Block" width="50%" height="50%"/></th> <th>Tubelib Forceload Block</th> <th>tubelib:forceload</th> </tr> 
-   <tr> <td>States:</td>   <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2"></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
 </table>
 <table> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
@@ -136,13 +136,11 @@ The loaded area per block is a cube with 16 m side length (according to a Minete
 ## Tubelib Repair Kit
 This tool is used to repair defect machines.
 
-[[/images/repair_kit.png|repair_kit]]
-
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/repair_kit.png" alt="Tubelib Repair Kit" width="50%" height="50%"/></th> <th>Tubelib Repair Kit</th> <th>tubelib:repairkit</th> </tr> 
-   <tr> <td>States:</td>   <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2"></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
 </table>
 <table> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
@@ -154,16 +152,14 @@ This tool is used to repair defect machines.
 ## Tubelib End Wrench
 Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench (for Controller program testing purposes).
 
-[[/images/end_wrench.png|end_wrench]]
-
 * left-click (use) read machine state information
 * right-click (place) set aging counter to 999999. Machine goes defect with the next operating cycle.
 
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/end_wrench.png" alt="Tubelib End Wrench" width="50%" height="50%"/></th> <th>Tubelib End Wrench</th> <th>tubelib:end_wrench</th> </tr> 
-   <tr> <td>States:</td>   <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2"></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
 </table>
 <table> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
