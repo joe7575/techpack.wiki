@@ -29,6 +29,14 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">switch<br />state</td> </tr> 
    <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$send_cmnd(num, text)<br />$get_status(num)</td> </tr> 
 </table>
+* Features:
+  * Programmer Support
+* Event "": $event_descr
+  * SmartLine Controller: $smart_cmnd
+  * SaferLua Controller: `$lua_cmnd`
+* Command "":
+  * SmartLine Controller: $smart_cmnd
+  * SaferLua Controller: `$lua_cmnd`
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/fast_pusher.png" alt="Fast Pusher" width="50%" height="50%"/></th> <th>Fast Pusher</th> <th colspan="2">tubelib_addons1:pusher_fast</th> </tr> 
