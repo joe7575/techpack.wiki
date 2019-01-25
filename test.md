@@ -22,13 +22,13 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-#### Supported Commands
+#### Supported Commands:
 * "**control**": turn the device/block "on" or "off"
-  * SmartLine Controller: 'switch'
-  * SaferLua Controller: `$send_cmnd(num, text)`
+  * via SmartLine Controller: 'switch'
+  * via SaferLua Controller: `$send_cmnd(num, text)`
 * "**state**": read the state of the block
-  * SmartLine Controller: 'state'
-  * SaferLua Controller: `$get_status(num)`
+  * via SmartLine Controller: 'state'
+  * via SaferLua Controller: `$get_status(num)`
 
 
 
@@ -38,13 +38,13 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-#### Supported Commands
+#### Supported Commands:
 * "**control**": turn the device/block "on" or "off"
-  * SmartLine Controller: 'switch'
-  * SaferLua Controller: `$send_cmnd(num, text)`
+  * via SmartLine Controller: 'switch'
+  * via SaferLua Controller: `$send_cmnd(num, text)`
 * "**state**": read the state of the block
-  * SmartLine Controller: 'state'
-  * SaferLua Controller: `$get_status(num)`
+  * via SmartLine Controller: 'state'
+  * via SaferLua Controller: `$get_status(num)`
 
 
 
@@ -73,20 +73,20 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-#### Supported Commands
+#### Supported Commands:
 * "**control**": turn the device/block "on" or "off"
-  * SmartLine Controller: 'switch'
-  * SaferLua Controller: `$send_cmnd(num, text)`
+  * via SmartLine Controller: 'switch'
+  * via SaferLua Controller: `$send_cmnd(num, text)`
 * "**state**": read the state of the block
-  * SmartLine Controller: 'state'
-  * SaferLua Controller: `$get_status(num)`
+  * via SmartLine Controller: 'state'
+  * via SaferLua Controller: `$get_status(num)`
 * "**filter**": enable/disable one of the four filters ("red"/"green"/"blue"/"yellow")
-  * SmartLine Controller: 'set_filter'
-  * SaferLua Controller: `$send_cmnd(num, text)`
+  * via SmartLine Controller: 'set_filter'
+  * via SaferLua Controller: `$send_cmnd(num, text)`
 * "**counter**": read the counter value of already processed items
-  * SaferLua Controller: `$get_counter(num)`
+  * via SaferLua Controller: `$get_counter(num)`
 * "**clear**": clear the item counter (set to 0)
-  * SaferLua Controller: `$clear_counter(num)`
+  * via SaferLua Controller: `$clear_counter(num)`
 
 
 
@@ -133,7 +133,8 @@ You can control several blocks by means of one button. In this case all numbers 
    <tr> <td>Features:</td> <td colspan="2">sends "on"/"off" events</td> </tr> 
 </table>
 
-* Command: -
+#### Supported Commands:
+* -
 
 
 
@@ -151,13 +152,13 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-#### Supported Commands
+#### Supported Commands:
 * "**control**": turn the device/block "on" or "off"
-  * SmartLine Controller: 'switch'
-  * SaferLua Controller: `$send_cmnd(num, text)`
+  * via SmartLine Controller: 'switch'
+  * via SaferLua Controller: `$send_cmnd(num, text)`
 * "**state**": read the state of the block
-  * SmartLine Controller: 'state'
-  * SaferLua Controller: `$get_status(num)`
+  * via SmartLine Controller: 'state'
+  * via SaferLua Controller: `$get_status(num)`
 
 
 
@@ -173,7 +174,8 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command: -
+#### Supported Commands:
+* -
 
 
 
@@ -192,10 +194,10 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-#### Supported Commands
+#### Supported Commands:
 * "**state**": read the state of the block
-  * SmartLine Controller: 'state'
-  * SaferLua Controller: `$get_status(num)`
+  * via SmartLine Controller: 'state'
+  * via SaferLua Controller: `$get_status(num)`
 
 
 
@@ -210,7 +212,8 @@ This tool is used to repair defect machines.
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command: -
+#### Supported Commands:
+* -
 
 
 
@@ -228,7 +231,8 @@ Each machine supporting the "defect" state can now be set to "defect" by means o
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command: -
+#### Supported Commands:
+* -
 
 
 
