@@ -22,7 +22,7 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
    <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state</td> <td>$send_cmnd(num, text)<br />$get_status(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
 </table>
 
 <table> 
@@ -31,7 +31,7 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
    <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state</td> <td>$send_cmnd(num, text)<br />$get_status(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
 </table>
 
 
@@ -59,7 +59,7 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
    <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
    <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state<br />set_filter</td> <td>$send_cmnd(num, text)<br />$get_status(num)<br />$send_cmnd(num, text)<br />$get_counter(num)<br />$clear_counter(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"<br />enables/disables one of the four filters ("red"/"green"/"blue"/"yellow")<br />counter value of already processed items<br />clears the item counter value (set to 0)</td> </tr> 
 </table>
 
 
@@ -104,7 +104,7 @@ You can control several blocks by means of one button. In this case all numbers 
    <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
    <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td>inputs</td> <td>$get_input(num)</td> <td>send "on"/"off" events</td> </tr> 
+   <tr> <td><i><b>Events (sent):</b></i></td>  <td>input</td> <td>$get_input(num)</td> <td>sends "on"/"off" events</td> </tr> 
    <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
 </table>
 
@@ -122,7 +122,7 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
    <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
    <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state</td> <td>$send_cmnd(num, text)<br />$get_status(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
 </table>
 
 
@@ -155,7 +155,7 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
    <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
    <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td><i><b>Commands (rec):</b></i></td> <td>state</td> <td>$get_status(num)</td> <td>number of disappeared items</td> </tr> 
 </table>
 
 
