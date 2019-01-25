@@ -17,22 +17,18 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/pusher.png" alt="Tubelib Pusher" width="50%" height="50%"/></th> <th>Tubelib Pusher</th> <th>tubelib:pusher</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/pusher.png" alt="Tubelib Pusher" width="50%" height="50%"/></th> <th>Tubelib Pusher</th> <th colspan="2">tubelib:pusher</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
 </table>
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/fast_pusher.png" alt="Fast Pusher" width="50%" height="50%"/></th> <th>Fast Pusher</th> <th>tubelib_addons1:pusher_fast</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/fast_pusher.png" alt="Fast Pusher" width="50%" height="50%"/></th> <th>Fast Pusher</th> <th colspan="2">tubelib_addons1:pusher_fast</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
@@ -58,11 +54,9 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/distributor.png" alt="Tubelib Distributor" width="50%" height="50%"/></th> <th>Tubelib Distributor</th> <th>tubelib:distributor</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/distributor.png" alt="Tubelib Distributor" width="50%" height="50%"/></th> <th>Tubelib Distributor</th> <th colspan="2">tubelib:distributor</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
@@ -106,11 +100,9 @@ You can control several blocks by means of one button. In this case all numbers 
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/button.png" alt="Tubelib Button/Switch" width="50%" height="50%"/></th> <th>Tubelib Button/Switch</th> <th>tubelib:button</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/button.png" alt="Tubelib Button/Switch" width="50%" height="50%"/></th> <th>Tubelib Button/Switch</th> <th colspan="2">tubelib:button</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
@@ -125,11 +117,9 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/lamp.png" alt="Tubelib Lamp" width="50%" height="50%"/></th> <th>Tubelib Lamp</th> <th>tubelib:lamp</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/lamp.png" alt="Tubelib Lamp" width="50%" height="50%"/></th> <th>Tubelib Lamp</th> <th colspan="2">tubelib:lamp</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
@@ -142,11 +132,9 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/forceload.png" alt="Tubelib Forceload Block" width="50%" height="50%"/></th> <th>Tubelib Forceload Block</th> <th>tubelib:forceload</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/forceload.png" alt="Tubelib Forceload Block" width="50%" height="50%"/></th> <th>Tubelib Forceload Block</th> <th colspan="2">tubelib:forceload</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
@@ -162,11 +150,9 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/black_hole.png" alt="Tubelib Black Hole" width="50%" height="50%"/></th> <th>Tubelib Black Hole</th> <th>tubelib:blackhole</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">number of disappeared items</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/black_hole.png" alt="Tubelib Black Hole" width="50%" height="50%"/></th> <th>Tubelib Black Hole</th> <th colspan="2">tubelib:blackhole</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">number of disappeared items</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
@@ -178,11 +164,9 @@ This tool is used to repair defect machines.
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/repair_kit.png" alt="Tubelib Repair Kit" width="50%" height="50%"/></th> <th>Tubelib Repair Kit</th> <th>tubelib:repairkit</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/repair_kit.png" alt="Tubelib Repair Kit" width="50%" height="50%"/></th> <th>Tubelib Repair Kit</th> <th colspan="2">tubelib:repairkit</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
@@ -197,11 +181,9 @@ Each machine supporting the "defect" state can now be set to "defect" by means o
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/end_wrench.png" alt="Tubelib End Wrench" width="50%" height="50%"/></th> <th>Tubelib End Wrench</th> <th>tubelib:end_wrench</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="2"></td> </tr> 
-</table>
-<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/end_wrench.png" alt="Tubelib End Wrench" width="50%" height="50%"/></th> <th>Tubelib End Wrench</th> <th colspan="2">tubelib:end_wrench</th> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
    <tr> <th>Controller:</th> <th>SmartLine</th> <th>SaferLua</th> <th>Description</th></tr> 
    <tr> <td>Events:</td>   <td></td> <td></td> <td></td> </tr> 
    <tr> <td>Commands:</td> <td></td> <td></td> <td></td> </tr> 
