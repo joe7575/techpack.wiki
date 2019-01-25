@@ -18,20 +18,30 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/pusher.png" alt="Tubelib Pusher" width="50%" height="50%"/></th> <th>Tubelib Pusher</th> <th colspan="2">tubelib:pusher</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state</td> <td>$send_cmnd(num, text)<br />$get_status(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2">turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">switch<br />state</td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$send_cmnd(num, text)<br />$get_status(num)</td> </tr> 
 </table>
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/fast_pusher.png" alt="Fast Pusher" width="50%" height="50%"/></th> <th>Fast Pusher</th> <th colspan="2">tubelib_addons1:pusher_fast</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state</td> <td>$send_cmnd(num, text)<br />$get_status(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2">turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">switch<br />state</td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$send_cmnd(num, text)<br />$get_status(num)</td> </tr> 
 </table>
 
 
@@ -55,11 +65,16 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/distributor.png" alt="Tubelib Distributor" width="50%" height="50%"/></th> <th>Tubelib Distributor</th> <th colspan="2">tubelib:distributor</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state<br />set_filter</td> <td>$send_cmnd(num, text)<br />$get_status(num)<br />$send_cmnd(num, text)<br />$get_counter(num)<br />$clear_counter(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"<br />enables/disables one of the four filters ("red"/"green"/"blue"/"yellow")<br />counter value of already processed items<br />clears the item counter value (set to 0)</td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2">turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"<br />enables/disables one of the four filters ("red"/"green"/"blue"/"yellow")<br />counter value of already processed items<br />clears the item counter value (set to 0)</td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">switch<br />state<br />set_filter</td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$send_cmnd(num, text)<br />$get_status(num)<br />$send_cmnd(num, text)<br />$get_counter(num)<br />$clear_counter(num)</td> </tr> 
 </table>
 
 
@@ -101,11 +116,16 @@ You can control several blocks by means of one button. In this case all numbers 
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/button.png" alt="Tubelib Button/Switch" width="50%" height="50%"/></th> <th>Tubelib Button/Switch</th> <th colspan="2">tubelib:button</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td>input</td> <td>$get_input(num)</td> <td>sends "on"/"off" events</td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2">sends "on"/"off" events</td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">input</td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$get_input(num)</td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
 </table>
 
 
@@ -118,11 +138,16 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/lamp.png" alt="Tubelib Lamp" width="50%" height="50%"/></th> <th>Tubelib Lamp</th> <th colspan="2">tubelib:lamp</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td>switch<br />state</td> <td>$send_cmnd(num, text)<br />$get_status(num)</td> <td>turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2">turns the device/block "on" or "off"<br />"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">switch<br />state</td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$send_cmnd(num, text)<br />$get_status(num)</td> </tr> 
 </table>
 
 
@@ -133,11 +158,16 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/forceload.png" alt="Tubelib Forceload Block" width="50%" height="50%"/></th> <th>Tubelib Forceload Block</th> <th colspan="2">tubelib:forceload</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
 </table>
 
 The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
@@ -151,11 +181,16 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/black_hole.png" alt="Tubelib Black Hole" width="50%" height="50%"/></th> <th>Tubelib Black Hole</th> <th colspan="2">tubelib:blackhole</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">number of disappeared items</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td>state</td> <td>$get_status(num)</td> <td>number of disappeared items</td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">number of disappeared items</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2">number of disappeared items</td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2">state</td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2">$get_status(num)</td> </tr> 
 </table>
 
 
@@ -165,11 +200,16 @@ This tool is used to repair defect machines.
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/repair_kit.png" alt="Tubelib Repair Kit" width="50%" height="50%"/></th> <th>Tubelib Repair Kit</th> <th colspan="2">tubelib:repairkit</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
 </table>
 
 
@@ -182,10 +222,15 @@ Each machine supporting the "defect" state can now be set to "defect" by means o
 
 <table> 
    <tr> <th><img src="/joe7575/techpack/wiki/images/end_wrench.png" alt="Tubelib End Wrench" width="50%" height="50%"/></th> <th>Tubelib End Wrench</th> <th colspan="2">tubelib:end_wrench</th> </tr> 
-   <tr> <td>Supported states:</td>   <td colspan="3">-</td> </tr> 
-   <tr> <td>Addition features:</td> <td colspan="3"></td> </tr> 
-   <tr> <td></td> <td><i><b>SmartLine cmnd</b></i></td> <td><i><b>SaferLua cmnd</b></i></td> <td><i><b>Description</b></i></td></tr> 
-   <tr> <td><i><b>Events (sent):</b></i></td>  <td></td> <td></td> <td></td> </tr> 
-   <tr> <td><i><b>Commands (rec):</b></i></td> <td></td> <td></td> <td></td> </tr> 
+   <tr> <td>Supported states:</td>   <td colspan="2">-</td> </tr> 
+   <tr> <td>Addition features:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Events (sent):</td> <td colspan="2">-</td> </tr> 
+   <tr> <td colspan="3"><i><b>SmartLine Controller</b></i></td> </tr> 
+   <tr> <td>Events (sent):</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>Commands (rec):</td> <td colspan="2"></td> </tr> 
+   <tr> <td>SmartLine Ctrl.:</td>  <td colspan="2"></td> </tr> 
+   <tr> <td>SaferLua Ctrl.:</td>  <td colspan="2"></td> </tr> 
 </table>
 
