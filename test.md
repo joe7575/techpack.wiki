@@ -22,10 +22,11 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command **"control"**: turn the device/block "on" or "off"
+#### Supported Commands
+* "**control**": turn the device/block "on" or "off"
   * SmartLine Controller: 'switch'
   * SaferLua Controller: `$send_cmnd(num, text)`
-* Command **"state"**: read the state of the block
+* "**state**": read the state of the block
   * SmartLine Controller: 'state'
   * SaferLua Controller: `$get_status(num)`
 
@@ -37,10 +38,11 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command **"control"**: turn the device/block "on" or "off"
+#### Supported Commands
+* "**control**": turn the device/block "on" or "off"
   * SmartLine Controller: 'switch'
   * SaferLua Controller: `$send_cmnd(num, text)`
-* Command **"state"**: read the state of the block
+* "**state**": read the state of the block
   * SmartLine Controller: 'state'
   * SaferLua Controller: `$get_status(num)`
 
@@ -71,18 +73,19 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command **"control"**: turn the device/block "on" or "off"
+#### Supported Commands
+* "**control**": turn the device/block "on" or "off"
   * SmartLine Controller: 'switch'
   * SaferLua Controller: `$send_cmnd(num, text)`
-* Command **"state"**: read the state of the block
+* "**state**": read the state of the block
   * SmartLine Controller: 'state'
   * SaferLua Controller: `$get_status(num)`
-* Command **"filter"**: enable/disable one of the four filters ("red"/"green"/"blue"/"yellow")
+* "**filter**": enable/disable one of the four filters ("red"/"green"/"blue"/"yellow")
   * SmartLine Controller: 'set_filter'
   * SaferLua Controller: `$send_cmnd(num, text)`
-* Command **"counter"**: read the counter value of already processed items
+* "**counter**": read the counter value of already processed items
   * SaferLua Controller: `$get_counter(num)`
-* Command **"clear"**: clear the item counter (set to 0)
+* "**clear**": clear the item counter (set to 0)
   * SaferLua Controller: `$clear_counter(num)`
 
 
@@ -148,10 +151,11 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command **"control"**: turn the device/block "on" or "off"
+#### Supported Commands
+* "**control**": turn the device/block "on" or "off"
   * SmartLine Controller: 'switch'
   * SaferLua Controller: `$send_cmnd(num, text)`
-* Command **"state"**: read the state of the block
+* "**state**": read the state of the block
   * SmartLine Controller: 'state'
   * SaferLua Controller: `$get_status(num)`
 
@@ -188,7 +192,8 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-* Command **"state"**: read the state of the block
+#### Supported Commands
+* "**state**": read the state of the block
   * SmartLine Controller: 'state'
   * SaferLua Controller: `$get_status(num)`
 
