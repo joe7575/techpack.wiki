@@ -1,164 +1,28 @@
-# Tubelib_addons1: Blocks for Farming, Mining and Harvesting
+## Tubelib: Basic Blocks for Item Transport
 
+### Tubelib Pusher
 
-Quarry and Harvester allow the automated mining and farming. Both blocks need "Bio Fuel" to work, which
-can be produces by means of the Fermenter and Reformer.
+The Pusher is a pulling/pushing block, moving items from one inventory block to another (e.g. chests).
+The standard Pusher moves one item every 2 seconds. The fast Pusher moves one item every second.
 
+The simplest arrangement with a Pusher is:
 
-## Quarry
+[[/images/tutorial01.png|pusher with chest]]
 
-The Quarry digs a hole with 5x5 blocks large and up to 100 blocks deep. It starts with the block in front of it (here the blue block).
-
-[[/images/tutorial10.png|quarry]]
-
-The quarry depth and the start level can be configured. A level of 0 is the level of the Quarry itself. 
-A level of -1 corresponds to the blue block from the image above.
-The Quarry is able to dig different kinds of the following blocks: cobble, stone, dirt, sand, but also snow, ice, and corals.
-The Quarry digs one block every 4 seconds.	It requires one item Bio Fuel per 16 blocks.
-
-[[/images/tutorial11.png|quarry_form]]
+Start the Pusher with a right-click. It shows the state 'running' as infotext.
+The Pusher moves items from left to right (IN to OUT).
+If the source chest is empty, the Pusher goes into 'standby' state for some seconds. If the destination
+chest is full, the Pusher goes into 'blocked' state.
+All states can be read by means of the SmartLine and SaferLua Controllers (see following tables)
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/quarry.png" alt="Tubelib Quarry" width="50%" height="50%"/></th> <th>Tubelib Quarry</th> <th colspan="2">tubelib_addons1:quarry</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "fault", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
-
-#### Supported Commands:
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-* "**fuel**": read the fuel state of the block
-  * via SmartLine Controller: `fuel`
-  * via SaferLua Controller: `$get_fuel_status(num)`
-
-
-
-
-## Grinder
-
-The Grinder grinds all kinds of cobblestone to gravel, gravel to sand, and sand to clay, and more.
-
-
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/grinder.png" alt="Tubelib Grinder" width="50%" height="50%"/></th> <th>Tubelib Grinder</th> <th colspan="2">tubelib_addons1:grinder</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "fault", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
-
-#### Supported Commands:
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-
-
-
-
-## Harvester
-
-The Harvester is used to farm crops and trees.  The machine is able to harvest an square area of up to 33x33 blocks (radius = 16).
-The Harvester has to be placed in the middle of the harvesting area.
-The Harvester processes one ground block every 4 seconds. 
-It requires one item Bio Fuel per 20 blocks.
-
-[[/images/tutorial12.png|harvester]]
-
-The primary function of the Harvester is to dig trees to produce wood and leaves. The leaves are needed to produce Bio Fuel.
-
-
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/harvester.png" alt="Tubelib Harvester Base" width="50%" height="50%"/></th> <th>Tubelib Harvester Base</th> <th colspan="2">tubelib_addons1:harvester_base</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "fault", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
-
-#### Supported Commands:
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-* "**fuel**": read the fuel state of the block
-  * via SmartLine Controller: `fuel`
-  * via SaferLua Controller: `$get_fuel_status(num)`
-
-
-
-
-## Fermenter
-
-[[/images/tutorial13.png|fermenter]]
-
-The Fermenter is able to obtain Bio Gas from any leaves (provided by the Harvester).
-The Fermenter obtains one Bio Gas item every 4 seconds from 2 leave items.
-
-
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/fermenter.png" alt="Tubelib Fermenter" width="50%" height="50%"/></th> <th>Tubelib Fermenter</th> <th colspan="2">tubelib_addons1:fermenter</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "fault", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
-
-#### Supported Commands:
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-
-
-
-
-## Reformer
-
-[[/images/tutorial14.png|reformer]]
-
-The Reformer is able to generate one Bio Fuel item every 6 seconds from 4 Bio Gas items.
-This Bio Fuel is needed by Quarry and Harvester.
-
-
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/reformer.png" alt="Tubelib Reformer" width="50%" height="50%"/></th> <th>Tubelib Reformer</th> <th colspan="2">tubelib_addons1:reformer</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "fault", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
-
-#### Supported Commands:
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-
-
-
-
-## Autocrafter
-
-The Autocrafter allows the automated crafting of items based on configured recipes.
-It can craft one item every two seconds.
-
-[[/images/tutorial15.png|autocrafter]]
-
-[[/images/tutorial16.png|autocrafter_form]]
-
-
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/autocrafter.png" alt="Tubelib Autocrafter" width="50%" height="50%"/></th> <th>Tubelib Autocrafter</th> <th colspan="2">tubelib_addons1:autocrafter</th> </tr> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/pusher.png" alt="Tubelib Pusher" width="50%" height="50%"/></th> <th>Tubelib Pusher</th> <th colspan="2">tubelib:pusher</th> </tr> 
    <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
+<div style="border: 3px coral solid;">
 #### Supported Commands:
 * "**control**": turn the device/block "on" or "off"
   * via SmartLine Controller: `switch`
@@ -166,35 +30,8 @@ It can craft one item every two seconds.
 * "**state**": read the state of the block
   * via SmartLine Controller: `state`
   * via SaferLua Controller: `$get_status(num)`
+</div>
 
-
-
-
-## Funnel
-
-The Funnel collects dropped items and stores them in its inventory. 
-Items are sucked up when they are dropped on top of the funnel block.
-
-[[/images/tutorial17.png|funnel]]
-
-
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/funnel.png" alt="Tubelib Funnel" width="50%" height="50%"/></th> <th>Tubelib Funnel</th> <th colspan="2">tubelib_addons1:funnel</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"empty", "loaded", "full"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
-
-#### Supported Commands:
-* "**chest_state**": read the state of the chest
-  * via SmartLine Controller: `chest`
-  * via SaferLua Controller: `$get_status(num)`
-
-
-
-
-## Fast Pusher
-
-The Fast Pusher is similar to the standard Pusher, but it works with double speed (one item every second).
 
 
 <table> 
@@ -203,6 +40,7 @@ The Fast Pusher is similar to the standard Pusher, but it works with double spee
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
+<div style="border: 3px coral solid;">
 #### Supported Commands:
 * "**control**": turn the device/block "on" or "off"
   * via SmartLine Controller: `switch`
@@ -210,73 +48,36 @@ The Fast Pusher is similar to the standard Pusher, but it works with double spee
 * "**state**": read the state of the block
   * via SmartLine Controller: `state`
   * via SaferLua Controller: `$get_status(num)`
+</div>
 
 
 
 
-## Protected Chest
+For larger distances Tubes are used.
 
-[[/images/tl_chest.png]] 
+[[/images/tutorial02.png|pusher with tubes]]
 
-The Protected Chest is useful in protected areas (by means of any protection mod). Only players with
-interaction rights on that position can take/put item from/to the chest.
-The Chest supports commands to read the last player action (player-name, take/put, item-name)
-and the chest state ("empty", "loaded", "full").  
-The chest returns "loaded" when it is not empty and not "full",  
-"full" is returned, when no empty stack is available.  
-If the chest is programmed with a block number by means of the Tubelib Programmer, the chest
-sends an "on" command after each player interaction, followed by an "off" command one second later.
+Tubes allow the connection of two blocks. Tube forks are not possible. You have to use chests or other inventory blocks as hubs to build more complex structures. Tubes for itself are passive. But Tubes can be used in both direction at the same time. The maximum tube length is limited to 200 blocks.  
+**"Straight ahead tubes" can be placed with the help of the "sneak" button.**  
+This is required to pass through chests or other blocks without being contacted.
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/tl_chest.png" alt="Tubelib Protected Chest" width="50%" height="50%"/></th> <th>Tubelib Protected Chest</th> <th colspan="2">tubelib_addons1:chest</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"empty", "loaded", "full"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">sends an "on" event on each player interaction (take/put items), followed by an "off" event one second later<br />Programmer support (store node numbers)</td> </tr> 
-</table>
+### Tubelib Distributor
 
-#### Supported Commands:
-* "**chest_state**": read the state of the chest
-  * via SmartLine Controller: `chest`
-  * via SaferLua Controller: `$get_status(num)`
-* "**action**": read the action "take"/"put" and the name of the item
-  * via SaferLua Controller: `$get_player_action(num)`
+For sorting tasks Distributors are used.
 
+[[/images/tutorial03.png|pusher with distributor]]
 
-
-
-## Detector
-
-[[/images/detector.gif]]
-
-The Detector is a special kind of tube block that outputs an event when an item passes through.
+The Distributor works as filter and pusher. It allows to divide and distribute incoming items into 4 tube channels. The channels can be switched on/off and individually configured with up to 6 items per channel. The filter passes the configured items and restrains all others.
 
 
 <table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/addons1_detector.png" alt="Tubelib Detector" width="50%" height="50%"/></th> <th>Tubelib Detector</th> <th colspan="2">tubelib_addons1:detector</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">sends an "on" event every time an item goes through, followed by an "off" event one second later</td> </tr> 
-</table>
-
-#### Supported Commands: -
-
-
-
-
-## Liquid Sampler
-
-[[/images/watersampler.png]]
-
-The Liquid Sampler is used to collect water or other bucket registered liquids.
-The Liquid Sampler has to be placed into water/liquids and need empty buckets to operate.
-The Liquid Sampler takes one bucket water every 8 seconds.
-
-
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/watersampler.png" alt="Liquid Sampler" width="50%" height="50%"/></th> <th>Liquid Sampler</th> <th colspan="2">tubelib_addons1:liquidsampler</th> </tr> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/distributor.png" alt="Tubelib Distributor" width="50%" height="50%"/></th> <th>Tubelib Distributor</th> <th colspan="2">tubelib:distributor</th> </tr> 
    <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
+<div style="border: 3px coral solid;">
 #### Supported Commands:
 * "**control**": turn the device/block "on" or "off"
   * via SmartLine Controller: `switch`
@@ -284,6 +85,165 @@ The Liquid Sampler takes one bucket water every 8 seconds.
 * "**state**": read the state of the block
   * via SmartLine Controller: `state`
   * via SaferLua Controller: `$get_status(num)`
+* "**filter**": enable/disable one of the four filters ("red"/"green"/"blue"/"yellow")
+  * via SmartLine Controller: `set_filter`
+  * via SaferLua Controller: `$set_filter(num, slot, val)`
+* "**counter**": read the counter value of already processed items
+  * via SaferLua Controller: `$get_counter(num)`
+* "**clear**": clear the item counter (set to 0)
+  * via SaferLua Controller: `$clear_counter(num)`
+</div>
+
+
+
+
+[[/images/tutorial04.png|distributor1]]
+
+Here 3 ports for red, blue and green wool are used. The color of the port correspond to the color of the output sides.
+Unused output sided (here green), top and bottom sides can be used as inputs.
+
+To increase the throughput, one item can be added several times (blue wool) to a filter. But also different items can be used to configure one filter (yellow). 
+Unconfigured but activated filters are used for items, which do not fit to all other filters.
+If the Distributor can’t push an item into a block with an inventory (such as a chest) because that inventory is full, 
+but there is one open and unconfigured output, it will use this output port.
+
+
+[[/images/tutorial05.png|distributor2]]
+
+
+## Tubelib Numbers
+
+All Tubelib blocks, which can be controlled, obtain a unique number which is shown as node infotext.
+This number is used as destination address for commands and events.
+
+[[/images/tutorial06.png|infotext]]
+
+
+## Tubelib Button/Switch
+
+The Button/Switch is a simple communication block to turn on/off other blocks by means of commands.
+To turn the Pusher on/off, the number (here 0407) has to be entered into the Button formspec.
+(Don't forget the leading zeros!)
+
+[[/images/tutorial07.png|button]]
+
+This block can be configured as button or as switch. For the button configuration, times between 2 to 16 seconds are possible. 
+You can control several blocks by means of one button. In this case all numbers with blanks in between have to be entered.
+
+[[/images/tutorial08.png|button]]
+
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/button.png" alt="Tubelib Button/Switch" width="50%" height="50%"/></th> <th>Tubelib Button/Switch</th> <th colspan="2">tubelib:button</th> </tr> 
+   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Features:</td> <td colspan="2">sends "on"/"off" events</td> </tr> 
+</table>
+
+<div style="border: 3px coral solid;">
+#### Supported Commands: -
+</div>
+
+
+
+
+## Tubelib Lamp
+
+The Lamp can be turned on/off by means of the right-clicks or by means of messages commands from a Button/Switch or any other command sending block.
+
+[[/images/tutorial09.png|lamp]]
+
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/lamp.png" alt="Tubelib Lamp" width="50%" height="50%"/></th> <th>Tubelib Lamp</th> <th colspan="2">tubelib:lamp</th> </tr> 
+   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
+</table>
+
+<div style="border: 3px coral solid;">
+#### Supported Commands:
+* "**control**": turn the device/block "on" or "off"
+  * via SmartLine Controller: `switch`
+  * via SaferLua Controller: `$send_cmnd(num, text)`
+</div>
+
+
+
+
+## Tubelib Forceload Block
+The Forceload Block keeps the corresponding area loaded and the machines operational as far as the player is logged in. If the player leaves the game, all areas will be unloaded.
+The maximum number of Forceload Blocks per player is configurable (default 12).
+
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/forceload.png" alt="Tubelib Forceload Block" width="50%" height="50%"/></th> <th>Tubelib Forceload Block</th> <th colspan="2">tubelib:forceload</th> </tr> 
+   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
+</table>
+
+<div style="border: 3px coral solid;">
+#### Supported Commands: -
+</div>
+
+
+
+The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
+
+[[/images/forceload_area.png|forceload]]
+
+
+## Tubelib Black Hole
+The Tubelib Black Hole Block let items disappear. If your machine produces to much or unneeded items, push them into the Black Hole.
+
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/black_hole.png" alt="Tubelib Black Hole" width="50%" height="50%"/></th> <th>Tubelib Black Hole</th> <th colspan="2">tubelib:blackhole</th> </tr> 
+   <tr> <td>States:</td> <td colspan="2">number of disappeared items</td> </tr> 
+   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
+</table>
+
+<div style="border: 3px coral solid;">
+#### Supported Commands:
+* "**state**": read the state of the block
+  * via SmartLine Controller: `state`
+  * via SaferLua Controller: `$get_status(num)`
+</div>
+
+
+
+
+## Tubelib Repair Kit
+This tool is used to repair defect machines.
+
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/repair_kit.png" alt="Tubelib Repair Kit" width="50%" height="50%"/></th> <th>Tubelib Repair Kit</th> <th colspan="2">tubelib:repairkit</th> </tr> 
+   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
+</table>
+
+<div style="border: 3px coral solid;">
+#### Supported Commands: -
+</div>
+
+
+
+
+## Tubelib End Wrench
+Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench (for Controller program testing purposes).
+
+* left-click (use) read machine state information
+* right-click (place) set aging counter to 999999. Machine goes defect with the next operating cycle.
+
+
+<table> 
+   <tr> <th><img src="/joe7575/techpack/wiki/images/end_wrench.png" alt="Tubelib End Wrench" width="50%" height="50%"/></th> <th>Tubelib End Wrench</th> <th colspan="2">tubelib:end_wrench</th> </tr> 
+   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
+   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
+</table>
+
+<div style="border: 3px coral solid;">
+#### Supported Commands: -
+</div>
 
 
 
