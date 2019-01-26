@@ -19,6 +19,8 @@ A copper box with 8 x 1200 items
 A gold box with 8 x 3600 items
 
 
+#### Description
+
 This boxes are chests with sorting and pushing features. Configured items are stored in the chest. Unconfigured items are passed through. 
 
 [[/images/techpack_warehouse_fs.png|techpack_warehouse]]

@@ -6,7 +6,7 @@
 6. [[Gravel Sieve|gravelsieve]]
 7. [[Warehouse Boxes|warehouse]]
 8. [[Stairways, Bridges, Ladders|stairway]]
-9. [[SmartLine Nodes|SmartLine]]
+9. [[SmartLine Blocks|SmartLine]]
 10. [[SmartLine ITTT Controller|SmartLine Controller]]
     1. [[Examples|SmartLine-Controller-Examples]]
 11. [[SaferLua Controller]]
