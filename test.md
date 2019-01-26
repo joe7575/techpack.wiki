@@ -1,261 +1,108 @@
-## Tubelib: Basic Blocks for Item Transport
-
-### Tubelib Pusher
-
-The Pusher is a pulling/pushing block, moving items from one inventory block to another (e.g. chests).
-The standard Pusher moves one item every 2 seconds. The fast Pusher moves one item every second.
-
-The simplest arrangement with a Pusher is:
-
-[[/images/tutorial01.png|pusher with chest]]
-
-Start the Pusher with a right-click. It shows the state 'running' as infotext.
-The Pusher moves items from left to right (IN to OUT).
-If the source chest is empty, the Pusher goes into 'standby' state for some seconds. If the destination
-chest is full, the Pusher goes into 'blocked' state.
-All states can be read by means of the SmartLine and SaferLua Controllers (see following tables)
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Pusher [tubelib:pusher]
-
-> **States:**
->   * "running", "stopped", "standby", "blocked", "defect"
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
-> * "**control**": turn the device/block "on" or "off"
->   * via SmartLine Controller: `switch`
->   * via SaferLua Controller: `$send_cmnd(num, text)`
-> * "**state**": read the state of the block
->   * via SmartLine Controller: `state`
->   * via SaferLua Controller: `$get_status(num)`
-
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Fast Pusher [tubelib_addons1:pusher_fast]
-
-> **States:**
->   * "running", "stopped", "standby", "blocked", "defect"
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
-> * "**control**": turn the device/block "on" or "off"
->   * via SmartLine Controller: `switch`
->   * via SaferLua Controller: `$send_cmnd(num, text)`
-> * "**state**": read the state of the block
->   * via SmartLine Controller: `state`
->   * via SaferLua Controller: `$get_status(num)`
-
-
-
-
-For larger distances Tubes are used.
-
-[[/images/tutorial02.png|pusher with tubes]]
-
-Tubes allow the connection of two blocks. Tube forks are not possible. You have to use chests or other inventory blocks as hubs to build more complex structures. Tubes for itself are passive. But Tubes can be used in both direction at the same time. The maximum tube length is limited to 200 blocks.  
-**"Straight ahead tubes" can be placed with the help of the "sneak" button.**  
-This is required to pass through chests or other blocks without being contacted.
-
-
-### Tubelib Distributor
-
-For sorting tasks Distributors are used.
-
-[[/images/tutorial03.png|pusher with distributor]]
-
-The Distributor works as filter and pusher. It allows to divide and distribute incoming items into 4 tube channels. The channels can be switched on/off and individually configured with up to 6 items per channel. The filter passes the configured items and restrains all others.
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Distributor [tubelib:distributor]
-
-> **States:**
->   * "running", "stopped", "standby", "blocked", "defect"
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
-> * "**control**": turn the device/block "on" or "off"
->   * via SmartLine Controller: `switch`
->   * via SaferLua Controller: `$send_cmnd(num, text)`
-> * "**state**": read the state of the block
->   * via SmartLine Controller: `state`
->   * via SaferLua Controller: `$get_status(num)`
-> * "**filter**": enable/disable one of the four filters ("red"/"green"/"blue"/"yellow")
->   * via SmartLine Controller: `set_filter`
->   * via SaferLua Controller: `$set_filter(num, slot, val)`
-> * "**counter**": read the counter value of already processed items
->   * via SaferLua Controller: `$get_counter(num)`
-> * "**clear**": clear the item counter (set to 0)
->   * via SaferLua Controller: `$clear_counter(num)`
-
-
-
-
-[[/images/tutorial04.png|distributor1]]
-
-Here 3 ports for red, blue and green wool are used. The color of the port correspond to the color of the output sides.
-Unused output sided (here green), top and bottom sides can be used as inputs.
-
-To increase the throughput, one item can be added several times (blue wool) to a filter. But also different items can be used to configure one filter (yellow). 
-Unconfigured but activated filters are used for items, which do not fit to all other filters.
-If the Distributor can’t push an item into a block with an inventory (such as a chest) because that inventory is full, 
-but there is one open and unconfigured output, it will use this output port.
-
-
-[[/images/tutorial05.png|distributor2]]
-
-
-## Tubelib Numbers
-
-All Tubelib blocks, which can be controlled, obtain a unique number which is shown as node infotext.
-This number is used as destination address for commands and events.
-
-[[/images/tutorial06.png|infotext]]
-
-
-## Tubelib Button/Switch
-
-The Button/Switch is a simple communication block to turn on/off other blocks by means of commands.
-To turn the Pusher on/off, the number (here 0407) has to be entered into the Button formspec.
-(Don't forget the leading zeros!)
-
-[[/images/tutorial07.png|button]]
-
-This block can be configured as button or as switch. For the button configuration, times between 2 to 16 seconds are possible. 
-You can control several blocks by means of one button. In this case all numbers with blanks in between have to be entered.
-
-[[/images/tutorial08.png|button]]
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Button/Switch [tubelib:button]
-
-> **States:**
->   * *none*
->
-> **Features:**
-> sends "on"/"off" events
->
-> **Supported Commands:**
->   * *none*
-
-
-
-
-## Tubelib Lamp
-
-The Lamp can be turned on/off by means of the right-clicks or by means of messages commands from a Button/Switch or any other command sending block.
-
-[[/images/tutorial09.png|lamp]]
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Lamp [tubelib:lamp]
-
-> **States:**
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
-> * "**control**": turn the device/block "on" or "off"
->   * via SmartLine Controller: `switch`
->   * via SaferLua Controller: `$send_cmnd(num, text)`
-
-
-
-
-## Tubelib Forceload Block
-The Forceload Block keeps the corresponding area loaded and the machines operational as far as the player is logged in. If the player leaves the game, all areas will be unloaded.
-The maximum number of Forceload Blocks per player is configurable (default 12).
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Forceload Block [tubelib:forceload]
-
-> **States:**
->   * *none*
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
->   * *none*
-
-
-
-The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
-
-[[/images/forceload_area.png|forceload]]
-
-
-## Tubelib Black Hole
-The Tubelib Black Hole Block let items disappear. If your machine produces to much or unneeded items, push them into the Black Hole.
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Black Hole [tubelib:blackhole]
-
-> **States:**
->   * number of disappeared items
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
-> * "**state**": read the state of the block
->   * via SmartLine Controller: `state`
->   * via SaferLua Controller: `$get_status(num)`
-
-
-
-
-## Tubelib Repair Kit
-This tool is used to repair defect machines.
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Repair Kit [tubelib:repairkit]
-
-> **States:**
->   * *none*
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
->   * *none*
-
-
-
-
-## Tubelib End Wrench
-Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench (for Controller program testing purposes).
-
-* left-click (use) read machine state information
-* right-click (place) set aging counter to 999999. Machine goes defect with the next operating cycle.
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib End Wrench [tubelib:end_wrench]
-
-> **States:**
->   * *none*
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
->   * *none*
-
-
-
+* <img src="/joe7575/techpack/wiki/images/battery.png" alt="Battery" width="5%" height="5%"/>
+    Battery [smartline:battery] [[see|SmartLine#Battery]]
+* <img src="/joe7575/techpack/wiki/images/server.png" alt="Central Server" width="5%" height="5%"/>
+    Central Server [sl_controller:server] [[see|SaferLua-Controller#Central Server]]
+* <img src="/joe7575/techpack/wiki/images/fast_pusher.png" alt="Fast Pusher" width="5%" height="5%"/>
+    Fast Pusher [tubelib_addons1:pusher_fast] [[see|addons1#Fast Pusher]]
+* <img src="/joe7575/techpack/wiki/images/lua_controller.png" alt="Gravel Sieve" width="5%" height="5%"/>
+    Gravel Sieve [gravelsieve:sieve] [[see|Gravel-Sieve#Gravel Sieve]]
+* <img src="/joe7575/techpack/wiki/images/hp_pusher.png" alt="HighPerf Chest" width="5%" height="5%"/>
+    HighPerf Chest [tubelib_addons3:chest] [[see|addons3#HighPerf Chest]]
+* <img src="/joe7575/techpack/wiki/images/hp_distributor.png" alt="HighPerf Distributor" width="5%" height="5%"/>
+    HighPerf Distributor [tubelib_addons3:distributor] [[see|addons3#HighPerf Distributor]]
+* <img src="/joe7575/techpack/wiki/images/hp_pusher.png" alt="HighPerf Pusher" width="5%" height="5%"/>
+    HighPerf Pusher [tubelib_addons3:pusher] [[see|addons3#HighPerf Pusher]]
+* <img src="/joe7575/techpack/wiki/images/hp_pushing_chest.png" alt="HighPerf Pushing Chest" width="5%" height="5%"/>
+    HighPerf Pushing Chest [tubelib_addons3:pushing_chest] [[see|addons3#HighPerf Pushing Chest]]
+* <img src="/joe7575/techpack/wiki/images/watersampler.png" alt="Liquid Sampler" width="5%" height="5%"/>
+    Liquid Sampler [tubelib_addons1:liquidsampler] [[see|addons1#Liquid Sampler]]
+* <img src="/joe7575/techpack/wiki/images/lua_controller.png" alt="SaferLua Controller" width="5%" height="5%"/>
+    SaferLua Controller [sl_controller:controller] [[see|SaferLua-Controller#SaferLua Controller]]
+* <img src="/joe7575/techpack/wiki/images/sl_button.png" alt="SmartLine Button/Switch" width="5%" height="5%"/>
+    SmartLine Button/Switch [smartline:button] [[see|SmartLine#SmartLine Button/Switch]]
+* <img src="/joe7575/techpack/wiki/images/controller.png" alt="SmartLine Controller" width="5%" height="5%"/>
+    SmartLine Controller [smartline:controller2] [[see|SmartLine#SmartLine Controller]]
+* <img src="/joe7575/techpack/wiki/images/display.png" alt="SmartLine Display" width="5%" height="5%"/>
+    SmartLine Display [smartline:display] [[see|SmartLine#SmartLine Display]]
+* <img src="/joe7575/techpack/wiki/images/detector.png" alt="SmartLine Player Detector" width="5%" height="5%"/>
+    SmartLine Player Detector [smartline:playerdetector] [[see|SmartLine#SmartLine Player Detector]]
+* <img src="/joe7575/techpack/wiki/images/sl_repeater.png" alt="SmartLine Repeater" width="5%" height="5%"/>
+    SmartLine Repeater [smartline:repeater] [[see|SmartLine#SmartLine Repeater]]
+* <img src="/joe7575/techpack/wiki/images/sl_sequencer.png" alt="SmartLine Sequencer" width="5%" height="5%"/>
+    SmartLine Sequencer [smartline:sequencer] [[see|SmartLine#SmartLine Sequencer]]
+* <img src="/joe7575/techpack/wiki/images/signal_tower.png" alt="SmartLine Signal Tower" width="5%" height="5%"/>
+    SmartLine Signal Tower [smartline:signaltower] [[see|SmartLine#SmartLine Signal Tower]]
+* <img src="/joe7575/techpack/wiki/images/sl_collector.png" alt="SmartLine State Collector" width="5%" height="5%"/>
+    SmartLine State Collector [smartline:collector] [[see|SmartLine#SmartLine State Collector]]
+* <img src="/joe7575/techpack/wiki/images/sl_timer.png" alt="SmartLine Timer" width="5%" height="5%"/>
+    SmartLine Timer [smartline:timer] [[see|SmartLine#SmartLine Timer]]
+* <img src="/joe7575/techpack/wiki/images/access_lock.png" alt="Tubelib Access Lock" width="5%" height="5%"/>
+    Tubelib Access Lock [tubelib_addons2:accesscontrol] [[see|addons2#Tubelib Access Lock]]
+* <img src="/joe7575/techpack/wiki/images/autocrafter.png" alt="Tubelib Autocrafter" width="5%" height="5%"/>
+    Tubelib Autocrafter [tubelib_addons1:autocrafter] [[see|addons1#Tubelib Autocrafter]]
+* <img src="/joe7575/techpack/wiki/images/black_hole.png" alt="Tubelib Black Hole" width="5%" height="5%"/>
+    Tubelib Black Hole [tubelib:blackhole] [[see|tubelib#Tubelib Black Hole]]
+* <img src="/joe7575/techpack/wiki/images/button.png" alt="Tubelib Button/Switch" width="5%" height="5%"/>
+    Tubelib Button/Switch [tubelib:button] [[see|tubelib#Tubelib Button/Switch]]
+* <img src="/joe7575/techpack/wiki/images/ceilinglamp.png" alt="Tubelib Ceiling Lamp" width="5%" height="5%"/>
+    Tubelib Ceiling Lamp [tubelib_addons2:ceilinglamp] [[see|addons2#Tubelib Ceiling Lamp]]
+* <img src="/joe7575/techpack/wiki/images/color_lamp.png" alt="Tubelib Color Lamp" width="5%" height="5%"/>
+    Tubelib Color Lamp [tubelib_addons2:lamp] [[see|addons2#Tubelib Color Lamp]]
+* <img src="/joe7575/techpack/wiki/images/addons1_detector.png" alt="Tubelib Detector" width="5%" height="5%"/>
+    Tubelib Detector [tubelib_addons1:detector] [[see|addons1#Tubelib Detector]]
+* <img src="/joe7575/techpack/wiki/images/distributor.png" alt="Tubelib Distributor" width="5%" height="5%"/>
+    Tubelib Distributor [tubelib:distributor] [[see|tubelib#Tubelib Distributor]]
+* <img src="/joe7575/techpack/wiki/images/door.png" alt="Tubelib Door Block" width="5%" height="5%"/>
+    Tubelib Door Block [tubelib_addons2:doorblock] [[see|addons2#Tubelib Door Block]]
+* <img src="/joe7575/techpack/wiki/images/end_wrench.png" alt="Tubelib End Wrench" width="5%" height="5%"/>
+    Tubelib End Wrench [tubelib:end_wrench] [[see|tubelib#Tubelib End Wrench]]
+* <img src="/joe7575/techpack/wiki/images/fermenter.png" alt="Tubelib Fermenter" width="5%" height="5%"/>
+    Tubelib Fermenter [tubelib_addons1:fermenter] [[see|addons1#Tubelib Fermenter]]
+* <img src="/joe7575/techpack/wiki/images/forceload.png" alt="Tubelib Forceload Block" width="5%" height="5%"/>
+    Tubelib Forceload Block [tubelib:forceload] [[see|tubelib#Tubelib Forceload Block]]
+* <img src="/joe7575/techpack/wiki/images/funnel.png" alt="Tubelib Funnel" width="5%" height="5%"/>
+    Tubelib Funnel [tubelib_addons1:funnel] [[see|addons1#Tubelib Funnel]]
+* <img src="/joe7575/techpack/wiki/images/gate.png" alt="Tubelib Gate Block" width="5%" height="5%"/>
+    Tubelib Gate Block [tubelib_addons2:gateblock] [[see|addons2#Tubelib Gate Block]]
+* <img src="/joe7575/techpack/wiki/images/grinder.png" alt="Tubelib Grinder" width="5%" height="5%"/>
+    Tubelib Grinder [tubelib_addons1:grinder] [[see|addons1#Tubelib Grinder]]
+* <img src="/joe7575/techpack/wiki/images/harvester.png" alt="Tubelib Harvester Base" width="5%" height="5%"/>
+    Tubelib Harvester Base [tubelib_addons1:harvester_base] [[see|addons1#Tubelib Harvester Base]]
+* <img src="/joe7575/techpack/wiki/images/tubelib_addons2_industriallamp_inv1.png" alt="Tubelib Industrial Lamp 1" width="5%" height="5%"/>
+    Tubelib Industrial Lamp 1 [tubelib_addons2:industriallamp1] [[see|addons2#Tubelib Industrial Lamp 1]]
+* <img src="/joe7575/techpack/wiki/images/tubelib_addons2_industriallamp_inv2.png" alt="Tubelib Industrial Lamp 2" width="5%" height="5%"/>
+    Tubelib Industrial Lamp 2 [tubelib_addons2:industriallamp2] [[see|addons2#Tubelib Industrial Lamp 2]]
+* <img src="/joe7575/techpack/wiki/images/tubelib_addons2_invisiblelamp_inventory.png" alt="Tubelib Invisible Lamp" width="5%" height="5%"/>
+    Tubelib Invisible Lamp [tubelib_addons2:invisiblelamp] [[see|addons2#Tubelib Invisible Lamp]]
+* <img src="/joe7575/techpack/wiki/images/lamp.png" alt="Tubelib Lamp" width="5%" height="5%"/>
+    Tubelib Lamp [tubelib:lamp] [[see|tubelib#Tubelib Lamp]]
+* <img src="/joe7575/techpack/wiki/images/mesecon_converter.png" alt="Tubelib Mesecons Converter" width="5%" height="5%"/>
+    Tubelib Mesecons Converter [tubelib_addons2:mesecons_converter] [[see|addons2#Tubelib Mesecons Converter]]
+* <img src="/joe7575/techpack/wiki/images/tubelib_addons2_programmer_wield.png" alt="Tubelib Programmer" width="5%" height="5%"/>
+    Tubelib Programmer [tubelib_addons2:programmer] [[see|addons2#Tubelib Programmer]]
+* <img src="/joe7575/techpack/wiki/images/tl_chest.png" alt="Tubelib Protected Chest" width="5%" height="5%"/>
+    Tubelib Protected Chest [tubelib_addons1:chest] [[see|addons1#Tubelib Protected Chest]]
+* <img src="/joe7575/techpack/wiki/images/pusher.png" alt="Tubelib Pusher" width="5%" height="5%"/>
+    Tubelib Pusher [tubelib:pusher] [[see|tubelib#Tubelib Pusher]]
+* <img src="/joe7575/techpack/wiki/images/quarry.png" alt="Tubelib Quarry" width="5%" height="5%"/>
+    Tubelib Quarry [tubelib_addons1:quarry] [[see|addons1#Tubelib Quarry]]
+* <img src="/joe7575/techpack/wiki/images/reformer.png" alt="Tubelib Reformer" width="5%" height="5%"/>
+    Tubelib Reformer [tubelib_addons1:reformer] [[see|addons1#Tubelib Reformer]]
+* <img src="/joe7575/techpack/wiki/images/repair_kit.png" alt="Tubelib Repair Kit" width="5%" height="5%"/>
+    Tubelib Repair Kit [tubelib:repairkit] [[see|tubelib#Tubelib Repair Kit]]
+* <img src="/joe7575/techpack/wiki/images/repeater.png" alt="Tubelib Repeater" width="5%" height="5%"/>
+    Tubelib Repeater [tubelib_addons2:repeater] [[see|addons2#Tubelib Repeater]]
+* <img src="/joe7575/techpack/wiki/images/sequencer.png" alt="Tubelib Sequencer" width="5%" height="5%"/>
+    Tubelib Sequencer [tubelib_addons2:sequencer] [[see|addons2#Tubelib Sequencer]]
+* <img src="/joe7575/techpack/wiki/images/streetlamp.png" alt="Tubelib Street Lamp" width="5%" height="5%"/>
+    Tubelib Street Lamp [tubelib_addons2:streetlamp] [[see|addons2#Tubelib Street Lamp]]
+* <img src="/joe7575/techpack/wiki/images/teleporter.png" alt="Tubelib Teleporter" width="5%" height="5%"/>
+    Tubelib Teleporter [tubelib_addons3:teleporter] [[see|addons3#Tubelib Teleporter]]
+* <img src="/joe7575/techpack/wiki/images/timer.png" alt="Tubelib Timer" width="5%" height="5%"/>
+    Tubelib Timer [tubelib_addons2:timer] [[see|addons2#Tubelib Timer]]
+* <img src="/joe7575/techpack/wiki/images/techpack_warehouse_copper.png" alt="Warehouse Box Copper" width="5%" height="5%"/>
+    Warehouse Box Copper [techpack_warehouse:box_copper] [[see|warehouse#Warehouse Box Copper]]
+* <img src="/joe7575/techpack/wiki/images/techpack_warehouse_copper.png" alt="Warehouse Box Gold" width="5%" height="5%"/>
+    Warehouse Box Gold [techpack_warehouse:box_gold] [[see|warehouse#Warehouse Box Gold]]
+* <img src="/joe7575/techpack/wiki/images/techpack_warehouse_copper.png" alt="Warehouse Box Steel" width="5%" height="5%"/>
+    Warehouse Box Steel [techpack_warehouse:box_steel] [[see|warehouse#Warehouse Box Steel]]
