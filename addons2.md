@@ -22,6 +22,7 @@ This extension provides Timer, Sequencer, Repeater, Gate, Door, Access Lock, Mes
 
 
 ### Tubelib Gate Block
+[[/images/gate.png|gate]]
 
 The Gate block can disappear by means of commands from a button or switch. The are used to build larger gates.
 All Gate blocks obtain a unique number which is shown as block infotext.
@@ -48,11 +49,10 @@ The texture of the Gate block can be configured after placement with the right m
 
 
 ### Tubelib Access Lock
+[[/images/access_lock.png|access_lock]]
 
 The Access Lock block is a combination lock to open/close gates and doors (active for 4 seconds).
 The 4 digit code of the Lock and the destination block numbers of door/gate blocks can be configured after placement.
-
-[[/images/access_lock.png|access_lock]]
 
 
 
@@ -72,6 +72,7 @@ The 4 digit code of the Lock and the destination block numbers of door/gate bloc
 
 
 ### Tubelib Door Block
+[[/images/gate.png|gate]]
 
 The Door block works in the same manner than the Gate block. Also the Door blocks obtain a unique number which is shown as block infotext. These numbers can be collected by means of the Programmer.
 
@@ -95,6 +96,7 @@ The Door block works in the same manner than the Gate block. Also the Door block
 
 
 ### Tubelib Programmer
+[[/images/tubelib_addons2_programmer_wield.png|tubelib_addons2_programmer_wield]]
 
 The Programmer is a tool to collect block numbers (right mouse button) from Door/Gate/Lamp or other blocks to program
 (left mouse button) Repeater blocks.
@@ -119,13 +121,12 @@ This is especially useful if you want to switch on/off many block at the same ti
 
 
 ### Tubelib Repeater
-
-[[/images/tutorial20.png|repeater]]
+[[/images/repeater.png|repeater]]
 
 The Repeater is a multiplier block, sending received commands to all connected blocks. 
 The list of destination block numbers has to be configured, but can easily programmed by means of the Programmer.
 
-[[/images/repeater.png|repeater]]
+[[/images/tutorial20.png|repeater]]
 
 
 
@@ -144,6 +145,8 @@ The list of destination block numbers has to be configured, but can easily progr
 
 
 ### Tubelib Timer
+[[/images/timer.png|timer]]
+
 The Timer (in combination with Repeater blocks) can be used to turn e.g. the street lights on/off.
 
 [[/images/tutorial21.png|timer]]
@@ -171,9 +174,9 @@ for commands.
 
 
 ### Tubelib Sequencer
-The Sequencer block allows to define sequences of on/off commands with time delays in between. 
-
 [[/images/sequencer.png|sequencer]]
+
+The Sequencer block allows to define sequences of on/off commands with time delays in between. 
 
 For this purpose, a sequence of up to 8 steps can be programmed, each with
 destination block numbers, on/off command, and time gap to the next step in seconds.
@@ -203,10 +206,10 @@ a delay of 1 sec is needed (to prevent overload situations).
 
 
 ### Tubelib Mesecons Converter
+[[/images/mesecon_converter.png|mesecon_converter]]
+
 Converter between Mesecons and Tubelib commands with Programmer support.
 Each mesecons signal will be translated into "on"/"off" commands and vice versa.
-
-[[/images/mesecon_converter.png|mesecon_converter]]
 
 
 
@@ -226,12 +229,15 @@ Each mesecons signal will be translated into "on"/"off" commands and vice versa.
 
 
 ### Tubelib Color Lamp
+[[/images/color_lamp.png|color_lamp]]
+
+The Color Lamp is available in two version, with and without unifieddyes support.
 
 [[/images/tutorial30.png|color_block]]
 
-The Color Lamp is available in two version, with and without unifieddyes support.
 If unifieddyes is not installed, the block color can be configured after block placement with 
 the right mouse button. In this case 12 different colors available.
+
 [[/images/tutorial31.png|color_block]]
 
 
@@ -252,11 +258,10 @@ the right mouse button. In this case 12 different colors available.
 
 
 ### Invisible Lamp
+[[/images/tubelib_addons2_invisiblelamp_inventory.png|tubelib_addons2_invisiblelamp_inventory]]
 
 Standard lamps are not bright enough, to illuminate large rooms. By means of the
 invisible helper lamp to be placed on different positions, the illuminated space can be enlarged.
-
-[[/images/tubelib_addons2_invisiblelamp_inventory.png|tubelib_addons2_invisiblelamp_inventory]]
 
 
 
@@ -276,10 +281,9 @@ invisible helper lamp to be placed on different positions, the illuminated space
 
 
 ### Tubelib Ceiling Lamp
+[[/images/ceilinglamp.png|ceilinglamp]]
 
 Ceiling lamp with tubelib support.
-
-[[/images/ceilinglamp.png|ceilinglamp]]
 
 
 
@@ -299,10 +303,9 @@ Ceiling lamp with tubelib support.
 
 
 ### Tubelib Street Lamp
+[[/images/streetlamp.png|streetlamp]]
 
 Street lamp with tubelib support.
-
-[[/images/streetlamp.png|streetlamp]]
 
 
 
@@ -322,10 +325,9 @@ Street lamp with tubelib support.
 
 
 ### Tubelib Industrial Lamp 1
+[[/images/tubelib_addons2_industriallamp_inv1.png|tubelib_addons2_industriallamp_inv1]]
 
 Industrial lamp with tubelib support.
-
-[[/images/tubelib_addons2_industriallamp_inv1.png|tubelib_addons2_industriallamp_inv1]]
 
 
 
@@ -345,10 +347,9 @@ Industrial lamp with tubelib support.
 
 
 ### Tubelib Industrial Lamp 2
+[[/images/tubelib_addons2_industriallamp_inv2.png|tubelib_addons2_industriallamp_inv2]]
 
 Industrial lamp with tubelib support.
-
-[[/images/tubelib_addons2_industriallamp_inv2.png|tubelib_addons2_industriallamp_inv2]]
 
 
 
