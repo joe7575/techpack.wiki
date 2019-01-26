@@ -213,6 +213,8 @@ The loaded area per block is a cube with 16 m side length (according to a Minete
 ### Tubelib Black Hole
 The Tubelib Black Hole Block let items disappear. If your machine produces to much or unneeded items, push them into the Black Hole.
 
+[[/images/black_hole.png|black_hole]]
+
 
 
 #### [[/images/prog_icon.png|Prog:]] Tubelib Black Hole [tubelib:blackhole]
@@ -234,6 +236,8 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
 ### Tubelib Repair Kit
 This tool is used to repair defect machines.
 
+[[/images/repair_kit.png|repair_kit]]
+
 
 
 #### [[/images/prog_icon.png|Prog:]] Tubelib Repair Kit [tubelib:repairkit]
@@ -252,6 +256,8 @@ This tool is used to repair defect machines.
 
 ### Tubelib End Wrench
 Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench (for Controller program testing purposes).
+
+[[/images/end_wrench.png|end_wrench]]
 
 * left-click (use) read machine state information
 * right-click (place) set aging counter to 999999. Machine goes defect with the next operating cycle.
