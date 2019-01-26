@@ -17,13 +17,13 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
 
 
 
-#### Tubelib Pusher [tubelib:pusher]
+#### [[/images/prog_icon.png|Prog:]] Tubelib Pusher [tubelib:pusher]
 
 > **States:**
 >   * "running", "stopped", "standby", "blocked", "defect"
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
 > * "**control**": turn the device/block "on" or "off"
@@ -36,13 +36,13 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
 
 
 
-#### Fast Pusher [tubelib_addons1:pusher_fast]
+#### [[/images/prog_icon.png|Prog:]] Fast Pusher [tubelib_addons1:pusher_fast]
 
 > **States:**
 >   * "running", "stopped", "standby", "blocked", "defect"
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
 > * "**control**": turn the device/block "on" or "off"
@@ -74,13 +74,13 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
 
 
 
-#### Tubelib Distributor [tubelib:distributor]
+#### [[/images/prog_icon.png|Prog:]] Tubelib Distributor [tubelib:distributor]
 
 > **States:**
 >   * "running", "stopped", "standby", "blocked", "defect"
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
 > * "**control**": turn the device/block "on" or "off"
@@ -137,16 +137,16 @@ You can control several blocks by means of one button. In this case all numbers 
 
 
 
-#### Tubelib Button/Switch [tubelib:button]
+#### [[/images/prog_icon.png|Prog:]] Tubelib Button/Switch [tubelib:button]
 
 > **States:**
->   * -
+>   * *none*
 >
 > **Features:**
 > sends "on"/"off" events
 >
 > **Supported Commands:**
->   * -
+>   * *none*
 
 
 
@@ -159,12 +159,12 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
 
 
 
-#### Tubelib Lamp [tubelib:lamp]
+#### [[/images/prog_icon.png|Prog:]] Tubelib Lamp [tubelib:lamp]
 
 > **States:**
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
 > * "**control**": turn the device/block "on" or "off"
@@ -180,16 +180,16 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 
 
 
-#### Tubelib Forceload Block [tubelib:forceload]
+#### [[/images/prog_icon.png|Prog:]] Tubelib Forceload Block [tubelib:forceload]
 
 > **States:**
->   * -
+>   * *none*
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
->   * -
+>   * *none*
 
 
 
@@ -203,13 +203,13 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
 
 
 
-#### Tubelib Black Hole [tubelib:blackhole]
+#### [[/images/prog_icon.png|Prog:]] Tubelib Black Hole [tubelib:blackhole]
 
 > **States:**
 >   * number of disappeared items
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
 > * "**state**": read the state of the block
@@ -224,16 +224,16 @@ This tool is used to repair defect machines.
 
 
 
-#### Tubelib Repair Kit [tubelib:repairkit]
+#### [[/images/prog_icon.png|Prog:]] Tubelib Repair Kit [tubelib:repairkit]
 
 > **States:**
->   * -
+>   * *none*
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
->   * -
+>   * *none*
 
 
 
@@ -246,16 +246,16 @@ Each machine supporting the "defect" state can now be set to "defect" by means o
 
 
 
-#### Tubelib End Wrench [tubelib:end_wrench]
+#### [[/images/prog_icon.png|Prog:]] Tubelib End Wrench [tubelib:end_wrench]
 
 > **States:**
->   * -
+>   * *none*
 >
 > **Features:**
->   * -
+>   * *none*
 >
 > **Supported Commands:**
->   * -
+>   * *none*
 
 
 
