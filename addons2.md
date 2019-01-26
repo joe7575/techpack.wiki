@@ -1,43 +1,150 @@
-# Timer, Sequencer, Repeater, Gate, Access Lock,...
-
-This extension provides Timer, Sequencer, Repeater, Gate, Door, Access Lock, Mesecons Converter and Color Lamp nodes, all with tubelib communication support.
+## Tubelib_addons2: Lamps and blocks to control and monitor your machinery
 
 
-## Gate node, Access Lock
+**Table of Contents**
+* [[Tubelib Gate Block|addons2#tubelib-gate-block]]
+* [[Tubelib Access Lock|addons2#tubelib-access-lock]]
+* [[Tubelib Door Block|addons2#tubelib-door-block]]
+* [[Tubelib Programmer|addons2#tubelib-programmer]]
+* [[Tubelib Repeater|addons2#tubelib-repeater]]
+* [[Tubelib Timer|addons2#tubelib-timer]]
+* [[Tubelib Sequencer|addons2#tubelib-sequencer]]
+* [[Tubelib Mesecons Converter|addons2#tubelib-mesecons-converter]]
+* [[Tubelib Color Lamp|addons2#tubelib-color-lamp]]
+* [[Invisible Lamp|addons2#invisible-lamp]]
+* [[Tubelib Ceiling Lamp|addons2#tubelib-ceiling-lamp]]
+* [[Tubelib Street Lamp|addons2#tubelib-street-lamp]]
+* [[Tubelib Industrial Lamp 1|addons2#tubelib-industrial-lamp-1]]
+* [[Tubelib Industrial Lamp 2|addons2#tubelib-industrial-lamp-2]]
 
-The Gate node can disapear by means of commands from a button or switch. The are used to build larger gates.
-All Gate nodes obtain a unique number which is shown as node infotext.
+
+This extension provides Timer, Sequencer, Repeater, Gate, Door, Access Lock, Mesecons Converter and Lamps, all with tubelib communication support.
+
+
+### Tubelib Gate Block
+
+The Gate block can disappear by means of commands from a button or switch. The are used to build larger gates.
+All Gate blocks obtain a unique number which is shown as block infotext.
 This number is used as destination address for commands.
-The texture of the Gate node can be configured after placement with the right mouse button.
+The texture of the Gate block can be configured after placement with the right mouse button.
 
 [[/images/tutorial18.png|gate]]
 
-The Access Lock node is a combination lock to open/close gates and doors (active for 4 seconds).
-The 4 digit code of the Lock and the destination node numbers of door/gate nodes can be configured after placement.
-(see Programmer)
 
 
-## Door node, Programmer
+#### [[/images/prog_icon.png|Prog:]] Tubelib Gate Block [tubelib_addons2:gateblock]
 
-The Door node works in the same manner than the Gate node. Also the Door nodes obtain a unique number which is shown as node infotext. These numbers can be collected by means of the Programmer.
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Access Lock
+
+The Access Lock block is a combination lock to open/close gates and doors (active for 4 seconds).
+The 4 digit code of the Lock and the destination block numbers of door/gate blocks can be configured after placement.
+
+[[/images/access_lock.png|access_lock]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Access Lock [tubelib_addons2:accesscontrol]
+
+> **States:**
+>   * *none*
+>
+> **Features:**
+>   * sends "on"/"off" events
+>   * Programmer support (store node numbers)
+>
+> **Supported Commands:**
+>   * *none*
+<br />
+
+
+
+### Tubelib Door Block
+
+The Door block works in the same manner than the Gate block. Also the Door blocks obtain a unique number which is shown as block infotext. These numbers can be collected by means of the Programmer.
 
 [[/images/tutorial19.png|door]]
 
-The Programmer is a tool to collect node numbers (right mouse button) from Door/Gate/Lamp or other nodes to program
-(left mouse button) Repeater nodes.
-This is especially useful if you want to switch on/off many node at the same time like for street lights.
 
-## Repeater
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Door Block [tubelib_addons2:doorblock]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Programmer
+
+The Programmer is a tool to collect block numbers (right mouse button) from Door/Gate/Lamp or other blocks to program
+(left mouse button) Repeater blocks.
+This is especially useful if you want to switch on/off many block at the same time like for street lights.
+
+[[/images/tubelib_addons2_programmer_wield.png|tubelib_addons2_programmer_wield]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Programmer [tubelib_addons2:programmer]
+
+> **States:**
+>   * *none*
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+>   * *none*
+<br />
+
+
+
+### Tubelib Repeater
 
 [[/images/tutorial20.png|repeater]]
 
-The Repeater is a multiplier node, sending received commands to all connected nodes. 
-The list of destination node numbers has to be configured, but can easily programmed by means of the Programmer.
+The Repeater is a multiplier block, sending received commands to all connected blocks. 
+The list of destination block numbers has to be configured, but can easily programmed by means of the Programmer.
+
+[[/images/repeater.png|repeater]]
 
 
-## Timer
 
-The Timer (in combination with Repeater nodes) can be used to turn e.g. the street lights on/off.
+#### [[/images/prog_icon.png|Prog:]] Tubelib Repeater [tubelib_addons2:repeater]
+
+> **States:**
+>   * *none*
+>
+> **Features:**
+>   * Programmer support (store node numbers)
+>
+> **Supported Commands:**
+>   * *none*
+<br />
+
+
+
+### Tubelib Timer
+The Timer (in combination with Repeater blocks) can be used to turn e.g. the street lights on/off.
 
 [[/images/tutorial21.png|timer]]
 
@@ -47,11 +154,30 @@ The timer checks the time every few seconds. If the block was just loaded, the t
 for commands.
 
 
-## Sequencer
-The Sequencer node allows to define sequences of on/off commands with time delays in between. 
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Timer [tubelib_addons2:timer]
+
+> **States:**
+>
+> **Features:**
+>   * sends "on"/"off" events
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Sequencer
+The Sequencer block allows to define sequences of on/off commands with time delays in between. 
+
+[[/images/sequencer.png|sequencer]]
+
 For this purpose, a sequence of up to 8 steps can be programmed, each with
-destination node numbers, on/off command, and time gap to the next step in seconds.
-The Sequencer can run endless or only once and can be switches on/off by other nodes.
+destination block numbers, on/off command, and time gap to the next step in seconds.
+The Sequencer can run endless or only once and can be switches on/off by other blocks.
 
 [[/images/tutorial22.png|sequencer]]
 
@@ -60,22 +186,183 @@ The  Sequencer allows also smaller times like 0.2 sec, but between the last and 
 a delay of 1 sec is needed (to prevent overload situations).
 
 
-## Color Lamp
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Sequencer [tubelib_addons2:sequencer]
+
+> **States:**
+>
+> **Features:**
+>   * sends "on"/"off" events
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Mesecons Converter
+Converter between Mesecons and Tubelib commands with Programmer support.
+Each mesecons signal will be translated into "on"/"off" commands and vice versa.
+
+[[/images/mesecon_converter.png|mesecon_converter]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Mesecons Converter [tubelib_addons2:mesecons_converter]
+
+> **States:**
+>   * *none*
+>
+> **Features:**
+>   * sends "on"/"off" events
+>   * Programmer support (store node numbers)
+>
+> **Supported Commands:**
+>   * *none*
+<br />
+
+
+
+### Tubelib Color Lamp
 
 [[/images/tutorial30.png|color_block]]
 
 The Color Lamp is available in two version, with and without unifieddyes support.
-If unifieddyes is not installed, the node color can be configured after node placement with 
+If unifieddyes is not installed, the block color can be configured after block placement with 
 the right mouse button. In this case 12 different colors available.
 [[/images/tutorial31.png|color_block]]
 
-If unifieddyes is installed, the node color can be changed according to the following:
-- Get some flowers, cactus, or coal.
-- Make some dye, maybe mix some of those dyes together to get more colors.
-- Place a color block on the ground.
-- Wield some dye and punch the block to change its color.
 
-## Invisible Lamp
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Color Lamp [tubelib_addons2:lamp]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Invisible Lamp
 
 Standard lamps are not bright enough, to illuminate large rooms. By means of the
 invisible helper lamp to be placed on different positions, the illuminated space can be enlarged.
+
+[[/images/tubelib_addons2_invisiblelamp_inventory.png|tubelib_addons2_invisiblelamp_inventory]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Invisible Lamp [tubelib_addons2:invisiblelamp]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Ceiling Lamp
+
+Ceiling lamp with tubelib support.
+
+[[/images/ceilinglamp.png|ceilinglamp]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Ceiling Lamp [tubelib_addons2:ceilinglamp]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Street Lamp
+
+Street lamp with tubelib support.
+
+[[/images/streetlamp.png|streetlamp]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Street Lamp [tubelib_addons2:streetlamp]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Industrial Lamp 1
+
+Industrial lamp with tubelib support.
+
+[[/images/tubelib_addons2_industriallamp_inv1.png|tubelib_addons2_industriallamp_inv1]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Industrial Lamp 1 [tubelib_addons2:industriallamp1]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
+
+### Tubelib Industrial Lamp 2
+
+Industrial lamp with tubelib support.
+
+[[/images/tubelib_addons2_industriallamp_inv2.png|tubelib_addons2_industriallamp_inv2]]
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Industrial Lamp 2 [tubelib_addons2:industriallamp2]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+<br />
+
+
