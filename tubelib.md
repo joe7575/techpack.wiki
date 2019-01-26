@@ -4,7 +4,7 @@
 * [[Tubelib Pusher|tubelib#tubelib-pusher]]
 * [[Tubelib Distributor|tubelib#tubelib-distributor]]
 * [[Tubelib Numbers|tubelib#tubelib-numbers]]
-* [[Tubelib Button/Switch|tubelib#tubelib-button-switch]]
+* [[Tubelib Button/Switch|tubelib#tubelib-buttonswitch]]
 * [[Tubelib Lamp|tubelib#tubelib-lamp]]
 * [[Tubelib Forceload Block|tubelib#tubelib-forceload-block]]
 * [[Tubelib Black Hole|tubelib#tubelib-black-hole]]
