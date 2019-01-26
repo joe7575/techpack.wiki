@@ -1,13 +1,23 @@
 ## Warehouse Boxes
 
 TechPack Warehouse Boxes to organize your warehouse/stock.
+This mod contains 3 boxes with different storage capacities.
 
-This mod contains 3 boxes with different storage capacities: 
-- a steel box with 8 x 400 items
-- a copper box with 8 x 1200 items
-- a gold box with 8 x 3600 items
+### Warehouse Box Steel
+[[/images/techpack_warehouse_steel.png|techpack_warehouse_steel]]
 
-[[/images/techpack_warehouse.png|techpack_warehouse]]
+A steel box with 8 x 400 items
+
+### Warehouse Box Copper
+[[/images/techpack_warehouse_copper.png|techpack_warehouse_copper]]
+
+A copper box with 8 x 1200 items
+
+### Warehouse Box Gold
+[[/images/techpack_warehouse_gold.png|techpack_warehouse_gold]]
+
+A gold box with 8 x 3600 items
+
 
 This boxes are chests with sorting and pushing features. Configured items are stored in the chest. Unconfigured items are passed through. 
 
@@ -26,5 +36,25 @@ The inventory form is divided in two areas:
 [[/images/techpack_warehouse_input_inv.png]] The input inventory. Placed item by the player will be moved to the storage above.
 
 The Warehouse Boxes are able to push items in both I/O directions. The direction (left/right) is depending on the last received item (opposite side).
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Warehouse Box Steel [techpack_warehouse:box_steel]
+
+> **States:**
+>   * "running", "stopped", "standby", "blocked", "defect"
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**state**": read the state of the block
+>   * via SmartLine Controller: `state`
+>   * via SaferLua Controller: `$get_status(num)`
+> * "**num_items**": read the number of stored items from the specified slot
+>   * via SaferLua Controller: `$get_num_items(num)`
+<br />
+
+
 
 

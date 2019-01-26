@@ -7,15 +7,15 @@
 ### SmartLine Controller
 [[/images/controller.png|controller]]
 
-The SmartLine Controller allows to control other Tubelib compatible nodes by means of IF-THIS-THEN-THAT rules.
+The SmartLine Controller allows to control other Tubelib compatible blocks by means of IF-THIS-THEN-THAT rules.
 These rules allow to execute actions based on conditions.
 Examples for conditions are:
  - the Player Detector detects a player
  - a button is pressed
- - a node state is fault, blocked, standby,...
+ - a block state is fault, blocked, standby,...
  
 Actions are:
- - turn on/off tubelib nodes, like lamps, door blocks, machines
+ - turn on/off tubelib blocks, like lamps, door blocks, machines
  - send chat messages to the owner
  - output a text message to the display
  - open/close doors
@@ -43,15 +43,15 @@ For condition and action a submenu is used:
 
 The controller executes all rules cyclically. The cycle time for each rule is configurable (1..1000 sec).
 The value 0 is used for an event driven execution of the rule. 
-This rule is called only if the controller has received a command from another node, such as buttons.
+This rule is called only if the controller has received a command from another block, such as buttons.
 
 Actions can be delayed. Therefore, the 'after' value can be set (0..1000 sec).
 
-Each Tubelib compatible node has a command interface and a unique node number.
-The node number is shown as node infotext. 
-This number is used as node reference for the controller rules.
+Each Tubelib compatible block has a command interface and a unique block number.
+The block number is shown as block infotext. 
+This number is used as block reference for the controller rules.
 
-The image above shows two rules, interacting with the nodes "0921" and "0923".
+The image above shows two rules, interacting with the blocks "0921" and "0923".
 The second action is a delayed action, it is executed 28 seconds after the condition becomes true.
 
 Keep in mind that the cycle time always has to be higher than the "after" value. 
@@ -67,7 +67,7 @@ The commands work according to the following examples:
 
 #### Form Tabs
 
-The node form has the following Tabs:
+The block form has the following Tabs:
 
  - the `rules` tab for the rules
  - the `outp` tab for debugging outputs via `print` action and for rule listings
@@ -98,30 +98,10 @@ The node form has the following Tabs:
 [[/images/battery.png|SaferLua Battery]]  
 
 The controller needs battery power to work.   
-The battery pack has to be placed near the controller (1 node distance).
+The battery pack has to be placed near the controller (1 block distance).
 The needed battery power is directly dependent on the CPU time the controller consumes.
 Because of that, it is important to reduce the cycle time of the rules as much as possible (which helps the admin to keep server lags down :))
   
-
-
-#### [[/images/prog_icon.png|Prog:]] Battery [smartline:battery]
-
-> **States:**
->   * "running", "stopped"
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
-> * "**control**": turn the device/block "on" or "off"
->   * via SmartLine Controller: `switch`
->   * via SaferLua Controller: `$send_cmnd(num, text)`
-> * "**state**": read the state of the block
->   * via SmartLine Controller: `state`
->   * via SaferLua Controller: `$get_status(num)`
-<br />
-
-
 
 ### Further information
  

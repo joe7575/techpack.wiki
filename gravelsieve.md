@@ -16,14 +16,17 @@ The sieved gravel can be crafted to Compressed Gravel and "cooked" in the furnac
 
 ### Gravel Sieve
 [[/images/gravel_sieve.png|gravel_sieve]]
+
 The normal Gravel Sieve for manual processing.
 
 
 ### Automatic Gravel Sieve
 [[/images/gravel_sieve_auto.png|gravel_sieve_auto]]
+
 The Automatic Gravel Sieve for automated processing.
 
 
 ### Hammer
 [[/images/gravel_sieve_hammer.png|gravel_sieve_hammer]]
+
 The Hammer to produce gravel from Cobblestone.

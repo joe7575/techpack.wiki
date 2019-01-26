@@ -29,8 +29,6 @@ All Gate blocks obtain a unique number which is shown as block infotext.
 This number is used as destination address for commands.
 The texture of the Gate block can be configured after placement with the right mouse button.
 
-[[/images/tutorial18.png|gate]]
-
 
 
 #### [[/images/prog_icon.png|Prog:]] Tubelib Gate Block [tubelib_addons2:gateblock]
@@ -53,6 +51,8 @@ The texture of the Gate block can be configured after placement with the right m
 
 The Access Lock block is a combination lock to open/close gates and doors (active for 4 seconds).
 The 4 digit code of the Lock and the destination block numbers of door/gate blocks can be configured after placement.
+
+[[/images/tutorial18.png|gate]]
 
 
 
