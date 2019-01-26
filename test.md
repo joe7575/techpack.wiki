@@ -22,9 +22,9 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
-#### Supported Commands:
+**Supported Commands:**
 * "**control**": turn the device/block "on" or "off"
   * via SmartLine Controller: `switch`
   * via SaferLua Controller: `$send_cmnd(num, text)`
@@ -42,9 +42,9 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
-#### Supported Commands:
+**Supported Commands:**
 * "**control**": turn the device/block "on" or "off"
   * via SmartLine Controller: `switch`
   * via SaferLua Controller: `$send_cmnd(num, text)`
@@ -81,9 +81,9 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
-#### Supported Commands:
+**Supported Commands:**
 * "**control**": turn the device/block "on" or "off"
   * via SmartLine Controller: `switch`
   * via SaferLua Controller: `$send_cmnd(num, text)`
@@ -145,7 +145,7 @@ You can control several blocks by means of one button. In this case all numbers 
    <tr> <td>Features:</td> <td colspan="2">sends "on"/"off" events</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
 #### Supported Commands: -
 
@@ -167,9 +167,9 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
-#### Supported Commands:
+**Supported Commands:**
 * "**control**": turn the device/block "on" or "off"
   * via SmartLine Controller: `switch`
   * via SaferLua Controller: `$send_cmnd(num, text)`
@@ -190,7 +190,7 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
 #### Supported Commands: -
 
@@ -213,9 +213,9 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
-#### Supported Commands:
+**Supported Commands:**
 * "**state**": read the state of the block
   * via SmartLine Controller: `state`
   * via SaferLua Controller: `$get_status(num)`
@@ -235,7 +235,7 @@ This tool is used to repair defect machines.
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
 #### Supported Commands: -
 
@@ -257,7 +257,7 @@ Each machine supporting the "defect" state can now be set to "defect" by means o
    <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
 </table>
 
-<table border="1" bgcolor="#808080" ><tr> <td width="100%" >
+<table border="1" bgcolor="#808080" ><tr width="100%"> <td width="100%" >
 
 #### Supported Commands: -
 
