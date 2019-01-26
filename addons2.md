@@ -1,4 +1,4 @@
-## Tubelib_addons2: Lamps and blocks to control and monitor your machinery
+## Lamps and blocks to control and monitor your machinery
 
 
 **Table of Contents**

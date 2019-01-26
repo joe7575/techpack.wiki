@@ -1,4 +1,4 @@
-## Tubelib_addons1: Blocks for Farming, Mining and Harvesting
+## Blocks for Farming, Mining and Harvesting
 
 
 **Table of Contents**

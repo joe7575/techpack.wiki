@@ -1,4 +1,4 @@
-## Tubelib: Basic Blocks for Item Transport
+## Basic Blocks for Item Transport
 
 **Table of Contents**
 * [[Tubelib Pusher|tubelib#tubelib-pusher]]
@@ -190,6 +190,8 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
 The Forceload Block keeps the corresponding area loaded and the machines operational as far as the player is logged in. If the player leaves the game, all areas will be unloaded.
 The maximum number of Forceload Blocks per player is configurable (default 12).
 
+[[/images/forceload_area.png|forceload]]
+
 
 
 #### [[/images/prog_icon.png|Prog:]] Tubelib Forceload Block [tubelib:forceload]
@@ -207,7 +209,7 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 
 The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
 
-[[/images/forceload_area.png|forceload]]
+[[/images/forceload.png|forceload]]
 
 
 ### Tubelib Black Hole
