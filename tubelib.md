@@ -3,7 +3,6 @@
 **Table of Contents**
 * [[Tubelib Pusher|tubelib#tubelib-pusher]]
 * [[Tubelib Distributor|tubelib#tubelib-distributor]]
-* [[Tubelib Numbers|tubelib#tubelib-numbers]]
 * [[Tubelib Button/Switch|tubelib#tubelib-buttonswitch]]
 * [[Tubelib Lamp|tubelib#tubelib-lamp]]
 * [[Tubelib Forceload Block|tubelib#tubelib-forceload-block]]
@@ -25,7 +24,15 @@ Start the Pusher with a right-click. It shows the state 'running' as infotext.
 The Pusher moves items from left to right (IN to OUT).
 If the source chest is empty, the Pusher goes into 'standby' state for some seconds. If the destination
 chest is full, the Pusher goes into 'blocked' state.
-All states can be read by means of the SmartLine and SaferLua Controllers (see following tables)
+All states can be read by means of the SmartLine and SaferLua Controllers (see following chapters)
+
+For larger distances Tubes are used.
+
+[[/images/tutorial02.png|pusher with tubes]]
+
+Tubes allow the connection of two blocks. Tube forks are not possible. You have to use chests or other inventory blocks as hubs to build more complex structures. Tubes for itself are passive. But Tubes can be used in both direction at the same time. The maximum tube length is limited to 200 blocks.  
+**"Straight ahead tubes" can be placed with the help of the "sneak" button.**  
+This is required to pass through chests or other blocks without being contacted.
 
 
 
@@ -67,15 +74,6 @@ All states can be read by means of the SmartLine and SaferLua Controllers (see f
 
 
 
-For larger distances Tubes are used.
-
-[[/images/tutorial02.png|pusher with tubes]]
-
-Tubes allow the connection of two blocks. Tube forks are not possible. You have to use chests or other inventory blocks as hubs to build more complex structures. Tubes for itself are passive. But Tubes can be used in both direction at the same time. The maximum tube length is limited to 200 blocks.  
-**"Straight ahead tubes" can be placed with the help of the "sneak" button.**  
-This is required to pass through chests or other blocks without being contacted.
-
-
 ### Tubelib Distributor
 
 For sorting tasks Distributors are used.
@@ -111,7 +109,6 @@ The Distributor works as filter and pusher. It allows to divide and distribute i
 <br />
 
 
-
 [[/images/tutorial04.png|distributor1]]
 
 Here 3 ports for red, blue and green wool are used. The color of the port correspond to the color of the output sides.
@@ -122,21 +119,17 @@ Unconfigured but activated filters are used for items, which do not fit to all o
 If the Distributor can’t push an item into a block with an inventory (such as a chest) because that inventory is full, 
 but there is one open and unconfigured output, it will use this output port.
 
-
 [[/images/tutorial05.png|distributor2]]
-
-
-### Tubelib Numbers
-
-All Tubelib blocks, which can be controlled, obtain a unique number which is shown as node infotext.
-This number is used as destination address for commands and events.
-
-[[/images/tutorial06.png|infotext]]
 
 
 ### Tubelib Button/Switch
 
-The Button/Switch is a simple communication block to turn on/off other blocks by means of commands.
+The Button/Switch is a simple communication block to turn on/off other blocks by means of tubelib commands.
+All Tubelib blocks, which can be controlled, obtain a unique number which is shown as block infotext.
+
+[[/images/tutorial06.png|infotext]]
+
+This number is used as destination address for commands and events.
 To turn the Pusher on/off, the number (here 0407) has to be entered into the Button formspec.
 (Don't forget the leading zeros!)
 
@@ -192,6 +185,10 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 
 [[/images/forceload_area.png|forceload]]
 
+The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
+
+[[/images/forceload.png|forceload]]
+
 
 
 #### [[/images/prog_icon.png|Prog:]] Tubelib Forceload Block [tubelib:forceload]
@@ -206,10 +203,6 @@ The maximum number of Forceload Blocks per player is configurable (default 12).
 >   * *none*
 <br />
 
-
-The loaded area per block is a cube with 16 m side length (according to a Minetest block). Punching the block makes the area visible and invisible again.
-
-[[/images/forceload.png|forceload]]
 
 
 ### Tubelib Black Hole
@@ -236,7 +229,12 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
 
 
 ### Tubelib Repair Kit
-This tool is used to repair defect machines.
+Almost all machine blocks can become defective after some hours of activity. The switch into the state "defect". 
+
+[[/images/defect.png|defect]]
+
+This tool is used to repair defect machines. You have to left-click the block to repair the machine.
+But you will lose your Repair Kit instead.
 
 [[/images/repair_kit.png|repair_kit]]
 
@@ -257,7 +255,7 @@ This tool is used to repair defect machines.
 
 
 ### Tubelib End Wrench
-Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench (for Controller program testing purposes).
+Each machine supporting the "defect" state can now be set to "defect" by means of the Tubelib End Wrench tool. This is only useful for Controller program testing purposes.
 
 [[/images/end_wrench.png|end_wrench]]
 

@@ -24,7 +24,7 @@ This extension provides Timer, Sequencer, Repeater, Gate, Door, Access Lock, Mes
 ### Tubelib Gate Block
 [[/images/gate.png|gate]]
 
-The Gate block can disappear by means of commands from a button or switch. The are used to build larger gates.
+The Gate block can disappear by means of commands from a button or switch. It is commonly used to build larger gates.
 All Gate blocks obtain a unique number which is shown as block infotext.
 This number is used as destination address for commands.
 The texture of the Gate block can be configured after placement with the right mouse button.
@@ -72,7 +72,7 @@ The 4 digit code of the Lock and the destination block numbers of door/gate bloc
 
 
 ### Tubelib Door Block
-[[/images/gate.png|gate]]
+[[/images/door.png|gate]]
 
 The Door block works in the same manner than the Gate block. Also the Door blocks obtain a unique number which is shown as block infotext. These numbers can be collected by means of the Programmer.
 
@@ -101,8 +101,6 @@ The Door block works in the same manner than the Gate block. Also the Door block
 The Programmer is a tool to collect block numbers (right mouse button) from Door/Gate/Lamp or other blocks to program
 (left mouse button) Repeater blocks.
 This is especially useful if you want to switch on/off many block at the same time like for street lights.
-
-[[/images/tubelib_addons2_programmer_wield.png|tubelib_addons2_programmer_wield]]
 
 
 

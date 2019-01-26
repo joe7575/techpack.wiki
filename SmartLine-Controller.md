@@ -1,3 +1,12 @@
+**Table of Contents**
+* [[SmartLine Controller|SmartLine-Controller#smartline-controller]]
+* [[Battery|SmartLine-Controller#battery]]
+* [[Further information|SmartLine-Controller#further-information]]
+
+
+### SmartLine Controller
+[[/images/controller.png|controller]]
+
 The SmartLine Controller allows to control other Tubelib compatible nodes by means of IF-THIS-THEN-THAT rules.
 These rules allow to execute actions based on conditions.
 Examples for conditions are:
@@ -18,7 +27,7 @@ Symbolic examples:
 - IF a chest becomes full THEN stop the production of items
 
 
-## Rules Window
+#### Rules Window
  
 [[/images/slc_ex4_form.png|controller form]]
 
@@ -48,7 +57,7 @@ The second action is a delayed action, it is executed 28 seconds after the condi
 Keep in mind that the cycle time always has to be higher than the "after" value. 
 Otherwise the cycle frequency can't be fulfilled.
 
-## Edit commands
+#### Edit commands
 
 The Controller supports edit commands to exchange, copy or delete rows.
 The commands work according to the following examples:
@@ -56,7 +65,7 @@ The commands work according to the following examples:
 - 'c 1 2'  copy row 1 to 2
 - 'd 3'    delete row 3
 
-## Form Tabs
+#### Form Tabs
 
 The node form has the following Tabs:
 
@@ -66,15 +75,57 @@ The node form has the following Tabs:
  - the `help` tab with some further help
 
 
-The controller needs battery power to work.   
+
+#### [[/images/prog_icon.png|Prog:]] SmartLine Controller [smartline:controller]
+
+> **States:**
+>   * "running", "stopped"
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+> * "**state**": read the state of the block
+>   * via SmartLine Controller: `state`
+>   * via SaferLua Controller: `$get_status(num)`
+<br />
+
+
+### Battery
 [[/images/battery.png|SaferLua Battery]]  
+
+The controller needs battery power to work.   
 The battery pack has to be placed near the controller (1 node distance).
 The needed battery power is directly dependent on the CPU time the controller consumes.
 Because of that, it is important to reduce the cycle time of the rules as much as possible (which helps the admin to keep server lags down :))
   
-  
+
+
+#### [[/images/prog_icon.png|Prog:]] Battery [smartline:battery]
+
+> **States:**
+>   * "running", "stopped"
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+> * "**state**": read the state of the block
+>   * via SmartLine Controller: `state`
+>   * via SaferLua Controller: `$get_status(num)`
+<br />
+
+
+
+### Further information
+ 
 For some controller examples, see [[SmartLine Controller examples|SmartLine-Controller-Examples]].  
-For an overview over all supported nodes, see [[nodes|nodes]].
 
 
 
