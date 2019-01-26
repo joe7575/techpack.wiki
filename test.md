@@ -16,43 +16,41 @@ chest is full, the Pusher goes into 'blocked' state.
 All states can be read by means of the SmartLine and SaferLua Controllers (see following tables)
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/pusher.png" alt="Tubelib Pusher" width="50%" height="50%"/></th> <th>Tubelib Pusher</th> <th colspan="2">tubelib:pusher</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib Pusher [tubelib:pusher]
 
-**Supported Commands:**
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-
-</td> </tr> </table>
-
+> **States:**
+>   * "running", "stopped", "standby", "blocked", "defect"
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+> * "**state**": read the state of the block
+>   * via SmartLine Controller: `state`
+>   * via SaferLua Controller: `$get_status(num)`
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/fast_pusher.png" alt="Fast Pusher" width="50%" height="50%"/></th> <th>Fast Pusher</th> <th colspan="2">tubelib_addons1:pusher_fast</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
 
-**Supported Commands:**
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
+#### Fast Pusher [tubelib_addons1:pusher_fast]
 
-</td> </tr> </table>
+> **States:**
+>   * "running", "stopped", "standby", "blocked", "defect"
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+> * "**state**": read the state of the block
+>   * via SmartLine Controller: `state`
+>   * via SaferLua Controller: `$get_status(num)`
 
 
 
@@ -75,30 +73,29 @@ For sorting tasks Distributors are used.
 The Distributor works as filter and pusher. It allows to divide and distribute incoming items into 4 tube channels. The channels can be switched on/off and individually configured with up to 6 items per channel. The filter passes the configured items and restrains all others.
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/distributor.png" alt="Tubelib Distributor" width="50%" height="50%"/></th> <th>Tubelib Distributor</th> <th colspan="2">tubelib:distributor</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">"running", "stopped", "standby", "blocked", "defect"</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib Distributor [tubelib:distributor]
 
-**Supported Commands:**
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-* "**filter**": enable/disable one of the four filters ("red"/"green"/"blue"/"yellow")
-  * via SmartLine Controller: `set_filter`
-  * via SaferLua Controller: `$set_filter(num, slot, val)`
-* "**counter**": read the counter value of already processed items
-  * via SaferLua Controller: `$get_counter(num)`
-* "**clear**": clear the item counter (set to 0)
-  * via SaferLua Controller: `$clear_counter(num)`
-
-</td> </tr> </table>
+> **States:**
+>   * "running", "stopped", "standby", "blocked", "defect"
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
+> * "**state**": read the state of the block
+>   * via SmartLine Controller: `state`
+>   * via SaferLua Controller: `$get_status(num)`
+> * "**filter**": enable/disable one of the four filters ("red"/"green"/"blue"/"yellow")
+>   * via SmartLine Controller: `set_filter`
+>   * via SaferLua Controller: `$set_filter(num, slot, val)`
+> * "**counter**": read the counter value of already processed items
+>   * via SaferLua Controller: `$get_counter(num)`
+> * "**clear**": clear the item counter (set to 0)
+>   * via SaferLua Controller: `$clear_counter(num)`
 
 
 
@@ -139,17 +136,17 @@ You can control several blocks by means of one button. In this case all numbers 
 [[/images/tutorial08.png|button]]
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/button.png" alt="Tubelib Button/Switch" width="50%" height="50%"/></th> <th>Tubelib Button/Switch</th> <th colspan="2">tubelib:button</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">sends "on"/"off" events</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib Button/Switch [tubelib:button]
 
-#### Supported Commands: -
-
-</td> </tr> </table>
+> **States:**
+>   * -
+>
+> **Features:**
+> sends "on"/"off" events
+>
+> **Supported Commands:**
+>   * -
 
 
 
@@ -161,20 +158,18 @@ The Lamp can be turned on/off by means of the right-clicks or by means of messag
 [[/images/tutorial09.png|lamp]]
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/lamp.png" alt="Tubelib Lamp" width="50%" height="50%"/></th> <th>Tubelib Lamp</th> <th colspan="2">tubelib:lamp</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib Lamp [tubelib:lamp]
 
-**Supported Commands:**
-* "**control**": turn the device/block "on" or "off"
-  * via SmartLine Controller: `switch`
-  * via SaferLua Controller: `$send_cmnd(num, text)`
-
-</td> </tr> </table>
+> **States:**
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
 
 
 
@@ -184,17 +179,17 @@ The Forceload Block keeps the corresponding area loaded and the machines operati
 The maximum number of Forceload Blocks per player is configurable (default 12).
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/forceload.png" alt="Tubelib Forceload Block" width="50%" height="50%"/></th> <th>Tubelib Forceload Block</th> <th colspan="2">tubelib:forceload</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib Forceload Block [tubelib:forceload]
 
-#### Supported Commands: -
-
-</td> </tr> </table>
+> **States:**
+>   * -
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+>   * -
 
 
 
@@ -207,20 +202,19 @@ The loaded area per block is a cube with 16 m side length (according to a Minete
 The Tubelib Black Hole Block let items disappear. If your machine produces to much or unneeded items, push them into the Black Hole.
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/black_hole.png" alt="Tubelib Black Hole" width="50%" height="50%"/></th> <th>Tubelib Black Hole</th> <th colspan="2">tubelib:blackhole</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">number of disappeared items</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib Black Hole [tubelib:blackhole]
 
-**Supported Commands:**
-* "**state**": read the state of the block
-  * via SmartLine Controller: `state`
-  * via SaferLua Controller: `$get_status(num)`
-
-</td> </tr> </table>
+> **States:**
+>   * number of disappeared items
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+> * "**state**": read the state of the block
+>   * via SmartLine Controller: `state`
+>   * via SaferLua Controller: `$get_status(num)`
 
 
 
@@ -229,17 +223,17 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
 This tool is used to repair defect machines.
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/repair_kit.png" alt="Tubelib Repair Kit" width="50%" height="50%"/></th> <th>Tubelib Repair Kit</th> <th colspan="2">tubelib:repairkit</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib Repair Kit [tubelib:repairkit]
 
-#### Supported Commands: -
-
-</td> </tr> </table>
+> **States:**
+>   * -
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+>   * -
 
 
 
@@ -251,17 +245,17 @@ Each machine supporting the "defect" state can now be set to "defect" by means o
 * right-click (place) set aging counter to 999999. Machine goes defect with the next operating cycle.
 
 
-<table> 
-   <tr> <th><img src="/joe7575/techpack/wiki/images/end_wrench.png" alt="Tubelib End Wrench" width="50%" height="50%"/></th> <th>Tubelib End Wrench</th> <th colspan="2">tubelib:end_wrench</th> </tr> 
-   <tr> <td>States:</td> <td colspan="2">-</td> </tr> 
-   <tr> <td>Features:</td> <td colspan="2">-</td> </tr> 
-</table>
 
-<table border="1"> <tr> <td>
+#### Tubelib End Wrench [tubelib:end_wrench]
 
-#### Supported Commands: -
-
-</td> </tr> </table>
+> **States:**
+>   * -
+>
+> **Features:**
+>   * -
+>
+> **Supported Commands:**
+>   * -
 
 
 
