@@ -1,9 +1,9 @@
-* [[Flashing Signal Tower|Examples#flashing-signal-tower]]
-* [[Hello World|Examples#hello-world]]
-* [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
-* [[Monitoring your machinery by means of the Collector|Example#monitoring-your-machinery-by-means-of-the-collector]]
-* [[Harvester Fuel Control|Examples#harvester-fuel-control]]
-* [[Balancer|Examples#balancer]]
+* [[Flashing Signal Tower|SmartLine-Controller-Examples#flashing-signal-tower]]
+* [[Hello World|SmartLine-Controller-Examples#hello-world]]
+* [[Monitoring Chest & Furnace|SmartLine-Controller-Examples#monitoring-chest--furnace]]
+* [[Monitoring your machinery by means of the Collector|SmartLine-Controller-Examples#monitoring-your-machinery-by-means-of-the-collector]]
+* [[Harvester Fuel Control|SmartLine-Controller-Examples#harvester-fuel-control]]
+* [[Balancer|SmartLine-Controller-Examples#balancer]]
 
 
 ## Flashing Signal Tower
@@ -66,7 +66,11 @@ to the SmartLine Controller if something happens.
 - The SmartLine Controller with turn on the red tower light if something happens
 - In addition an "on" event is sent to the central SmartLine Controller in your "office"
 
-Remark: "Cyle/s" = 0 means, execute the rule only if an event occurred.
+Remarks: 
+- '0344' is the number of the Collector
+- '0346' is the number of the Signal Tower
+- '0347' is the number of your central Controller
+- "Cycle/s" = 0 means, execute the rule only if an event occurred.
 
 
 
