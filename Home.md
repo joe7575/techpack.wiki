@@ -25,6 +25,7 @@
 * [[HighPerf Pushing Chest [tubelib_addons3:pushing_chest] | addons3#HighPerf Pushing Chest]]
 * [[Liquid Sampler [tubelib_addons1:liquidsampler] | addons1#Liquid Sampler]]
 * [[SaferLua Controller [sl_controller:controller] | SaferLua-Controller#SaferLua Controller]]
+* [[SaferLua Controller Terminal [sl_controller:terminal] | SaferLua-Controller#SaferLua Controller Terminal]]
 * [[SmartLine Button/Switch [smartline:button] | SmartLine#SmartLine Button/Switch]]
 * [[SmartLine Controller [smartline:controller2] | SmartLine#SmartLine Controller]]
 * [[SmartLine Display [smartline:display] | SmartLine#SmartLine Display]]
