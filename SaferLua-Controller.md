@@ -5,7 +5,6 @@
 * [[Battery|SaferLua-Controller#battery]]
 * [[Central Server|SaferLua-Controller#central-server]]
 * [[SaferLua Controller Terminal|SaferLua-Controller#saferlua-controller-terminal]]
-* [[Central Server|SaferLua-Controller#central-server]]
 
 
 ### SaferLua Controller
@@ -43,16 +42,17 @@ To store data non-volatile, a Server node is available.
 [[/images/server.png|SaferLua Server]]
 
 The Server node can be placed everywhere. It can also be used for communication purposes between several Controllers.
-For special Server commands, see  [Server Commands](SL-Controller-Commands#server-commands).
 The Server has a form to enter valid usernames for server access.
+
+For special Server commands, see  [Server Commands](SL-Controller-Commands#server-commands).
 
 
 ### SaferLua Controller Terminal
-### Central Server
+
 [[/images/terminal.png|terminal]]
 
 The Terminal is used to send command strings to the controller.
 In turn, the controller can send text strings to the terminal.
-For special Terminal commands, see  [Server Commands](SL-Controller-Commands#terminal-commands).
+For special Terminal commands, see  [Terminal Commands](SL-Controller-Commands#terminal-commands).
 
 
