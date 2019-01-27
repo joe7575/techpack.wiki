@@ -1,6 +1,7 @@
 * [[Flashing Signal Tower|Examples#flashing-signal-tower]]
 * [[Hello World|Examples#hello-world]]
 * [[Monitoring Chest & Furnace|Examples#monitoring-chest--furnace]]
+* [[Monitoring your machinery by means of the Collector|Example#monitoring-your-machinery-by-means-of-the-collector]]
 * [[Harvester Fuel Control|Examples#harvester-fuel-control]]
 * [[Balancer|Examples#balancer]]
 
@@ -34,6 +35,39 @@ output the retrieved state to the display, referenced via the '*' character.
 [[/images/slc_ex3_form.png]]
 
 [[/images/slc_ex3_animation.png]]
+
+
+## Monitoring your machinery by means of the Collector
+Assuming you have a Harvester/Fermenter/Reformer machinery according to the following picture.
+
+[[/images/slc_ex6_machinery.png]]
+
+To be able to monitor all 7 active blocks (Harvester, 3x Pusher, Distributor, Fermenter, Reformer)
+you would need 7 rules for your SmartLine Controller.
+This could be simplified by means of a SmartLine Collector block.
+
+[[/images/slc_ex6_controller.png]]
+
+- Place the SmartLine Collector near by the SmartLine Controller
+- Collect all 7 numbers by means of the Tubelib Programmer
+- Program the SmartLine Collector with the seven numbers and with the number of the 
+  SmartLine Controller (here '0345')
+- set the error level to "3 fault" and press "Save"
+
+[[/images/slc_ex6_collector.png]]
+
+The Collector will cyclically monitor your machinery and send an "on" event
+to the SmartLine Controller if something happens.
+
+- Program the SmartLine Controller according to the following image:
+
+[[/images/slc_ex6_cont_form.png]]
+
+- The SmartLine Controller with turn on the red tower light if something happens
+- In addition an "on" event is sent to the central SmartLine Controller in your "office"
+
+Remark: "Cyle/s" = 0 means, execute the rule only if an event occurred.
+
 
 
 ## Harvester Fuel Control
