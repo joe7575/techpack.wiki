@@ -5,7 +5,7 @@
 * [[Harvester Fuel Control|SmartLine-Controller-Examples#harvester-fuel-control]]
 * [[Balancer|SmartLine-Controller-Examples#balancer]]
 
-
+<br />
 ## Flashing Signal Tower
 A simple example with 4 rules to generate a flashing Signal Tower.
 The rules are executed every 4 seconds, each rule with a different
@@ -17,6 +17,7 @@ delay time ("after"), which leads to this flashing pattern.
 
 
 
+<br />
 ## Hello World
 "Hello world" example with output on the Display.
 Both rules are executed only once ("Initial after start").
@@ -26,6 +27,7 @@ Both rules are executed only once ("Initial after start").
 [[/images/slc_ex2_animation.png]]
 
 
+<br />
 ## Monitoring Chest & Furnace
 More realistic example to output Pusher states on the Display.
 If the Pusher state is not running, output the state to the display.
@@ -37,6 +39,7 @@ output the retrieved state to the display, referenced via the '*' character.
 [[/images/slc_ex3_animation.png]]
 
 
+<br />
 ## Monitoring your machinery by means of the Collector
 Assuming you have a Harvester/Fermenter/Reformer machinery according to the following picture.
 
@@ -73,7 +76,7 @@ Remarks:
 - "Cycle/s" = 0 means, execute the rule only if an event occurred.
 
 
-
+<br />
 ## Harvester Fuel Control
 To pump only the necessary amount of fuel into the Harvester (or Quarry),
 the following example can be used.
@@ -86,6 +89,7 @@ The second rule will be executed if condition 1 was true (condition reference).
 [[/images/slc_ex4_animation.png]]
 
 
+<br />
 ## Balancer
 The Autocrafter need one or more items depending on the recipe to craft the output.
 For example the rail recipe need 2 wood and 6 steel items to generate 18 rail items.
