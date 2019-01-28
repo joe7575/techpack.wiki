@@ -7,6 +7,7 @@
 * [[Tubelib Door Block|addons2#tubelib-door-block]]
 * [[Tubelib Programmer|addons2#tubelib-programmer]]
 * [[Tubelib Repeater|addons2#tubelib-repeater]]
+* [[Tubelib Logic Not|addons2#tubelib-logic-not]]
 * [[Tubelib Timer|addons2#tubelib-timer]]
 * [[Tubelib Sequencer|addons2#tubelib-sequencer]]
 * [[Tubelib Mesecons Converter|addons2#tubelib-mesecons-converter]]
@@ -129,6 +130,28 @@ The list of destination block numbers has to be configured, but can easily progr
 
 
 #### [[/images/prog_icon.png|Prog:]] Tubelib Repeater [tubelib_addons2:repeater]
+
+> **States:**
+>   * *none*
+>
+> **Features:**
+>   * Programmer support (store node numbers)
+>
+> **Supported Commands:**
+>   * *none*
+<br />
+
+
+
+### Tubelib Logic Not
+[[/images/logic_not.png|logic_not]]
+
+The "Logic Not" inverts the received on/off command and send it to all connected blocks. 
+The list of destination block numbers has to be configured, but can easily programmed by means of the Programmer.
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Logic Not [tubelib_addons2:logic_not]
 
 > **States:**
 >   * *none*

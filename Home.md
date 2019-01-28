@@ -55,6 +55,7 @@
 * [[Tubelib Industrial Lamp 2 [tubelib_addons2:industriallamp2] | addons2#Tubelib Industrial Lamp 2]]
 * [[Tubelib Invisible Lamp [tubelib_addons2:invisiblelamp] | addons2#Tubelib Invisible Lamp]]
 * [[Tubelib Lamp [tubelib:lamp] | tubelib#Tubelib Lamp]]
+* [[Tubelib Logic Not [tubelib_addons2:logic_not] | addons2#Tubelib Logic Not]]
 * [[Tubelib Mesecons Converter [tubelib_addons2:mesecons_converter] | addons2#Tubelib Mesecons Converter]]
 * [[Tubelib Programmer [tubelib_addons2:programmer] | addons2#Tubelib Programmer]]
 * [[Tubelib Protected Chest [tubelib_addons1:chest] | addons1#Tubelib Protected Chest]]
