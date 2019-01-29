@@ -1,7 +1,7 @@
 The [[SaferLua Controller]] distinguishes between the initialization phase (just after the controller was started) and the continuous operational phase, in which the normal code is executed. 
 
 ## Initialization
-During the initialization phase the function `init()` is executed once. The `init()` function is typically used to initialize variables, e.g. clean the display, or reset other [[nodes]]:
+During the initialization phase the function `init()` is executed once. The `init()` function is typically used to initialize variables, e.g. clean the display, or reset other blocks:
 
     -- initialize variables
     counter = 1
@@ -32,7 +32,7 @@ The provided number must be an integer value.
 The cycle frequency can be changed in the `init()` function, but also in the `loop()` function.
 
 ## Events
-To have the possibility to react directly on a received commands, the [[SaferLua Controller]] supports events.
+You have the possibility to react directly on a received commands, the [[SaferLua Controller]] supports events.
 Events are usually turned off, but can be activated with the command `events()`:
 
     $events(true)    -- enable events

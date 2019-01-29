@@ -42,9 +42,14 @@ The Server is used to store data permanently/non-volatile. It can also be used t
 ## Terminal commands
 The Terminal can send text strings as events to the Controller.
 In contrast the Controller can send text strings to the terminal.
-* `$get_string()` - Read a text command received from the Terminal
-* `$terminal(num, text)` - Send a text string to the Terminal
+* `$get_term()` - Read a text command received from the Terminal
+* `$put_term(num, text)` - Send a text string to the Terminal.  _num_ is the number of the Terminal.
 
+## Message commands
+Messages are used to transport data between Controllers. Messages are text strings or any other data plus the sender number.
+Incoming messages are stored in a message queue (up to 10) and can be read one after the other.
+* `$get_msg()` - Read a received message. The function returns the sender number and the message.
+* `$send_msg(num, msg)` - end a message to another controller.  _num_ is the destination number.
 
 ## Further commands
 * `$chat(text,...)` - Send yourself a chat message. This function allows up to 3 text strings.
