@@ -49,7 +49,7 @@ In contrast the Controller can send text strings to the terminal.
 Messages are used to transport data between Controllers. Messages are text strings or any other data plus the sender number.
 Incoming messages are stored in a message queue (up to 10) and can be read one after the other.
 * `$get_msg()` - Read a received message. The function returns the sender number and the message.
-* `$send_msg(num, msg)` - end a message to another controller.  _num_ is the destination number.
+* `$send_msg(num, msg)` - Send a message to another Controller.  _num_ is the destination number.
 
 ## Further commands
 * `$chat(text,...)` - Send yourself a chat message. This function allows up to 3 text strings.
