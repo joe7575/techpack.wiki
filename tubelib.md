@@ -80,7 +80,9 @@ For sorting tasks Distributors are used.
 
 [[/images/tutorial03.png|pusher with distributor]]
 
-The Distributor works as filter and pusher. It allows to divide and distribute incoming items into 4 tube channels. The channels can be switched on/off and individually configured with up to 6 items per channel. The filter passes the configured items and restrains all others.
+The Distributor works as filter and pusher. It allows to divide and distribute 
+incoming items into 4 tube channels. The channels can be switched on/off and individually 
+configured with up to 20 items per channel. The filter passes the configured items and restrains all others.
 
 
 
