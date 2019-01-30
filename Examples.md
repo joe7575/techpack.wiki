@@ -6,6 +6,7 @@
 * [[Idle Function|Examples#idle-function]]
 * [[Stopwatch|Examples#stopwatch]]
 * [[Balancer|Examples#balancer]]
+* [[Email|Examples#email]]
 
 
 ## Simple Counter
@@ -300,21 +301,21 @@ init() code:
 loop() code:
 
     -- read from Terminal and send the message
-	s = $get_term()
-	if s then
-		name,text = unpack(string.split(s, ":", false, 1))
-		num = $server_read(SERVER, name)
-		if num then
-		    $send_msg(num, text)
-		    $put_term(TERM, "message sent")
-		end
-	end
+    s = $get_term()
+    if s then
+        name,text = unpack(string.split(s, ":", false, 1))
+        num = $server_read(SERVER, name)
+        if num then
+            $send_msg(num, text)
+            $put_term(TERM, "message sent")
+        end
+    end
 
     -- read message and output to terminal
-	num,text = $get_msg()
-	if num then
-		name = $server_read(SERVER, num)
-		if name then
-		    $put_term(TERM, name..": "..text)
-		end
-	end
+    num,text = $get_msg()
+    if num then
+        name = $server_read(SERVER, num)
+        if name then
+            $put_term(TERM, name..": "..text)
+        end
+    end
