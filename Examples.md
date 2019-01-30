@@ -6,7 +6,7 @@
 * [[Idle Function|Examples#idle-function]]
 * [[Stopwatch|Examples#stopwatch]]
 * [[Balancer|Examples#balancer]]
-* [[Email|Examples#email]]
+* [[Emails|Examples#emails]]
 
 
 ## Simple Counter
