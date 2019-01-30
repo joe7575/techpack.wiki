@@ -269,3 +269,52 @@ loop() code:
         $send_cmnd(IN_WOOD, "on")
     end
 
+## Emails
+For an email system you need a Central Server and a SaferLua Controller with Terminal per player.
+The Central Server serves as database for player name/node number resolution.
+
+![Emails](images/emails.png)
+
+* Each Player needs its own Terminal and Controller. The Terminal has to be connected with the Controller
+* Each Controller runs the same Lua Script, only the numbers and the owner names are different
+* To send a message, enter the receiver name and the text message like `Tom: hello` into the Terminal
+* The Lua script will determine the destination number and send the message to the destination Controller
+* All players who should be able to take part in the email system have to be entered into the Server form
+
+init() code:
+
+	$loopcycle(0)
+	$events(true)
+
+    -- Start: update to your conditions
+	TERM = "27309"
+    CONTROLLER = "27310"
+    NAME = "Tom"
+	SERVER = "27312"
+    -- End: update to your conditions
+
+	$server_write(SERVER, NAME, CONTROLLER)
+	$server_write(SERVER, CONTROLLER, NAME)
+
+
+loop() code:
+
+    -- read from Terminal and send the message
+	s = $get_term()
+	if s then
+		name,text = unpack(string.split(s, ":", false, 1))
+		num = $server_read(SERVER, name)
+		if num then
+		    $send_msg(num, text)
+		    $put_term(TERM, "message sent")
+		end
+	end
+
+    -- read message and output to terminal
+	num,text = $get_msg()
+	if num then
+		name = $server_read(SERVER, num)
+		if name then
+		    $put_term(TERM, name..": "..text)
+		end
+	end
