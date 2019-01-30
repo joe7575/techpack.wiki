@@ -274,7 +274,7 @@ loop() code:
 For an email system you need a Central Server and a SaferLua Controller with Terminal per player.
 The Central Server serves as database for player name/node number resolution.
 
-![Emails](images/emails.png)
+![Emails](images/email.png)
 
 * Each Player needs its own Terminal and Controller. The Terminal has to be connected with the Controller
 * Each Controller runs the same Lua Script, only the numbers and the owner names are different
