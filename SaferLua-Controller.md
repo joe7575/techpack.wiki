@@ -53,6 +53,16 @@ For special Server commands, see  [Server Commands](SL-Controller-Commands#serve
 
 The Terminal is used to send command strings to the controller.
 In turn, the controller can send text strings to the terminal.
-For special Terminal commands, see  [Terminal Commands](SL-Controller-Commands#terminal-commands).
+The Terminal has a help system for internal commands. Its supports the following commands:
+
+- `clear` = clear the screen
+- `help`  = output this message
+- `pub`   = switch terminal to public use (everybody can enter commands)
+- `priv`  = switch terminal to private use (only the owner can enter commands)
+- `send <num> on/off`  = send on/off event to e. g. lamps (for testing purposes)
+- `msg <num> <text>`   = send a text message to another Controller (for testing purposes)
+
+
+For special Terminal commands for the SaferLua Controller, see  [Terminal Commands](SL-Controller-Commands#terminal-commands).
 
 
