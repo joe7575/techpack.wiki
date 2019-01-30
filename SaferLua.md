@@ -20,6 +20,7 @@ SaferLua directly supports the following standard functions:
  - math.random
  - tonumber
  - tostring
+ - unpack
  - type
  - string.byte
  - string.char
@@ -33,6 +34,8 @@ SaferLua directly supports the following standard functions:
  - string.rep
  - string.sub
  - string.upper
+ - string.split
+ - string.trim
 
 Each SaferLua program has access to the following system variables:
 - ticks - a counter increment for each call of `loop()`. See [[Examples]].
