@@ -231,7 +231,7 @@ The Tubelib Black Hole Block let items disappear. If your machine produces to mu
 
 
 ### Tubelib Repair Kit
-Almost all machine blocks can become defective after some hours of activity. The switch into the state "defect". 
+Almost all machine blocks can become defective after some hours of activity. They switch into the state "defect". 
 
 [[/images/defect.png|defect]]
 
