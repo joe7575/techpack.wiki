@@ -3,6 +3,7 @@
 **Table of Contents**
 * [[SmartLine Button/Switch|SmartLine#smartline-buttonswitch]]
 * [[SmartLine Repeater|SmartLine#smartline-repeater]]
+* [[SmartLine T-FlipFlop|SmartLine#SmartLine-t-flipflop]]
 * [[SmartLine State Collector|SmartLine#smartline-state-collector]]
 * [[SmartLine Timer|SmartLine#smartline-timer]]
 * [[SmartLine Sequencer|SmartLine#smartline-sequencer]]
@@ -59,6 +60,36 @@ The list of destination block numbers has to be configured, but can easily progr
 >   * *none*
 <br />
 
+
+
+
+Fetched https://github.com/joe7575/techpack/wiki/SmartLine
+
+Hier ist der Wiki-Textblock im gleichen Format wie die anderen SmartLine-Blöcke:
+
+---
+
+### SmartLine T-FlipFlop
+
+The T-FlipFlop toggles its output state on every received "on" signal. This allows
+to build simple on/off control chains where a single repeated trigger alternately
+switches connected blocks on and off. An optional control input number can be
+configured; commands sent from that number set the output directly to "on" or
+reset it to "off", overriding the toggle behaviour.
+
+#### ![](https://github.com/joe7575/techpack/wiki/images/prog_icon.png) SmartLine T-FlipFlop [smartline:flipflop]
+
+**States:**
+- none
+
+**Features:**
+- Toggles output on every received "on" command
+- Optional control input for direct set ("on") / reset ("off")
+- Sends "on"/"off" events to configured output numbers on every state change
+
+**Supported Commands:**
+- "on": toggle the output state (or set, if sent from the configured control input)
+- "off": reset the output state (only effective from the configured control input)
 
 
 ### SmartLine State Collector
