@@ -17,7 +17,7 @@ The following SmartLine blocks are functional identical to the Tubelib blocks wi
 the only different is the block housing. (see [[addons2]])
 
 ### SmartLine Button/Switch
-[[/images/sl_button.png]]  
+<img width="48" height="48" alt="sl_flipflop" src="https://github.com/user-attachments/assets/6412f4bb-144d-46bd-ae9b-4bd2fe0ed843" />  
 You can switch on/off other blocks by means of the Button/Switch.
 To switch the block on/off, the number of the block has to be entered into the Button form.
 (Don't forget the leading zeros!)
