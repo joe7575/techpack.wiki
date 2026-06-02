@@ -17,7 +17,7 @@ The following SmartLine blocks are functional identical to the Tubelib blocks wi
 the only different is the block housing. (see [[addons2]])
 
 ### SmartLine Button/Switch
-<img width="48" height="48" alt="sl_flipflop" src="https://github.com/user-attachments/assets/6412f4bb-144d-46bd-ae9b-4bd2fe0ed843" />  
+[[/images/sl_button.png]]   
 You can switch on/off other blocks by means of the Button/Switch.
 To switch the block on/off, the number of the block has to be entered into the Button form.
 (Don't forget the leading zeros!)
@@ -62,7 +62,7 @@ The list of destination block numbers has to be configured, but can easily progr
 
 
 ### SmartLine T-FlipFlop
-[[/images/sl_repeater.png]]  
+[[/images/sl_flipflop.png]]  
 The T-FlipFlop toggles its output state on every received "on" signal. This allows
 to build simple on/off control chains where a single repeated trigger alternately
 switches connected blocks on and off. An optional control input number can be
