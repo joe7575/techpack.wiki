@@ -46,7 +46,7 @@ sends an "on" command after each player interaction, followed by an "off" comman
 ### HighPerf Pusher 
 [[/images/hp_pusher.png]]  
 The Pusher is a pulling/pushing block, moving items from one inventory block to another (e.g. chests).
-This Pusher moves one item stack every 2 seconds form a HighPerf Chest or from the Harvester 
+This Pusher moves one item stack every 2 seconds form a HighPerf Chest, Autocrafter, Grinder, and Harvester 
 to any other inventory block.
 
 
