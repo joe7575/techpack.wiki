@@ -69,7 +69,7 @@ switches connected blocks on and off. An optional control input number can be
 configured; commands sent from that number set the output directly to "on" or
 reset it to "off", overriding the toggle behaviour.
 
-#### ![](https://github.com/joe7575/techpack/wiki/images/prog_icon.png) SmartLine T-FlipFlop [smartline:flipflop]
+#### [[/images/prog_icon.png|Prog:]] SmartLine T-FlipFlop [smartline:flipflop]
 
 > **States:**
 > - none
