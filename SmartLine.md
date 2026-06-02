@@ -71,17 +71,19 @@ reset it to "off", overriding the toggle behaviour.
 
 #### ![](https://github.com/joe7575/techpack/wiki/images/prog_icon.png) SmartLine T-FlipFlop [smartline:flipflop]
 
-**States:**
-- none
-
-**Features:**
-- Toggles output on every received "on" command
-- Optional control input for direct set ("on") / reset ("off")
-- Sends "on"/"off" events to configured output numbers on every state change
+> **States:**
+> - none
+>
+> **Features:**
+> - Toggles output on every received "on" command
+> - Optional control input for direct set ("on") / reset ("off")
+> - Sends "on"/"off" events to configured output numbers on every state change
 
 **Supported Commands:**
 - "on": toggle the output state (or set, if sent from the configured control input)
 - "off": reset the output state (only effective from the configured control input)
+<br />
+
 
 
 ### SmartLine State Collector
