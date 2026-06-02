@@ -61,16 +61,8 @@ The list of destination block numbers has to be configured, but can easily progr
 <br />
 
 
-
-
-Fetched https://github.com/joe7575/techpack/wiki/SmartLine
-
-Hier ist der Wiki-Textblock im gleichen Format wie die anderen SmartLine-Blöcke:
-
----
-
 ### SmartLine T-FlipFlop
-
+[[/images/sl_repeater.png]]  
 The T-FlipFlop toggles its output state on every received "on" signal. This allows
 to build simple on/off control chains where a single repeated trigger alternately
 switches connected blocks on and off. An optional control input number can be
