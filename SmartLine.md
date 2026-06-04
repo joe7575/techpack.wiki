@@ -3,7 +3,6 @@
 **Table of Contents**
 * [[SmartLine Button/Switch|SmartLine#smartline-buttonswitch]]
 * [[SmartLine Repeater|SmartLine#smartline-repeater]]
-* [[SmartLine T-FlipFlop|SmartLine#SmartLine-t-flipflop]]
 * [[SmartLine State Collector|SmartLine#smartline-state-collector]]
 * [[SmartLine Timer|SmartLine#smartline-timer]]
 * [[SmartLine Sequencer|SmartLine#smartline-sequencer]]
@@ -17,7 +16,7 @@ The following SmartLine blocks are functional identical to the Tubelib blocks wi
 the only different is the block housing. (see [[addons2]])
 
 ### SmartLine Button/Switch
-[[/images/sl_button.png]]   
+[[/images/sl_button.png]]  
 You can switch on/off other blocks by means of the Button/Switch.
 To switch the block on/off, the number of the block has to be entered into the Button form.
 (Don't forget the leading zeros!)
@@ -58,30 +57,6 @@ The list of destination block numbers has to be configured, but can easily progr
 >
 > **Supported Commands:**
 >   * *none*
-<br />
-
-
-### SmartLine T-FlipFlop
-[[/images/sl_flipflop.png]]  
-The T-FlipFlop toggles its output state on every received "on" signal. This allows
-to build simple on/off control chains where a single repeated trigger alternately
-switches connected blocks on and off. An optional control input number can be
-configured; commands sent from that number set the output directly to "on" or
-reset it to "off", overriding the toggle behaviour.
-
-#### [[/images/prog_icon.png|Prog:]] SmartLine T-FlipFlop [smartline:flipflop]
-
-> **States:**
-> - none
->
-> **Features:**
-> - Toggles output on every received "on" command
-> - Optional control input for direct set ("on") / reset ("off")
-> - Sends "on"/"off" events to configured output numbers on every state change
-
-**Supported Commands:**
-- "on": toggle the output state (or set, if sent from the configured control input)
-- "off": reset the output state (only effective from the configured control input)
 <br />
 
 

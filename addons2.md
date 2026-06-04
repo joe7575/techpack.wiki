@@ -2,9 +2,10 @@
 
 
 **Table of Contents**
-* [[Tubelib Gate Block|addons2#tubelib-gate-block]]
 * [[Tubelib Access Lock|addons2#tubelib-access-lock]]
 * [[Tubelib Door Block|addons2#tubelib-door-block]]
+* [[Tubelib Gate Block|addons2#tubelib-gate-block]]
+* [[Tubelib Gate Controller|addons2#tubelib-gate-controller]]
 * [[Tubelib Programmer|addons2#tubelib-programmer]]
 * [[Tubelib Repeater|addons2#tubelib-repeater]]
 * [[Tubelib Logic Not|addons2#tubelib-logic-not]]
@@ -20,31 +21,6 @@
 
 
 This extension provides Timer, Sequencer, Repeater, Gate, Door, Access Lock, Mesecons Converter and Lamps, all with tubelib communication support.
-
-
-### Tubelib Gate Block
-[[/images/gate.png|gate]]
-
-The Gate block can disappear by means of commands from a button or switch. It is commonly used to build larger gates.
-All Gate blocks obtain a unique number which is shown as block infotext.
-This number is used as destination address for commands.
-The texture of the Gate block can be configured after placement with the right mouse button.
-
-
-
-#### [[/images/prog_icon.png|Prog:]] Tubelib Gate Block [tubelib_addons2:gateblock]
-
-> **States:**
->
-> **Features:**
->   * *none*
->
-> **Supported Commands:**
-> * "**control**": turn the device/block "on" or "off"
->   * via SmartLine Controller: `switch`
->   * via SaferLua Controller: `$send_cmnd(num, text)`
-<br />
-
 
 
 ### Tubelib Access Lock
@@ -75,13 +51,75 @@ The 4 digit code of the Lock and the destination block numbers of door/gate bloc
 ### Tubelib Door Block
 [[/images/door.png|gate]]
 
-The Door block works in the same manner than the Gate block. Also the Door blocks obtain a unique number which is shown as block infotext. These numbers can be collected by means of the Programmer.
+The Door block is used to build larger gates together with the Gate Controller.
+All Door blocks obtain a unique number which is shown as block infotext.
+This number is entered into the Gate Controller to register the block.
+The texture of the Door block can be configured after placement with the right mouse button.
+
+**Note:** Door blocks cannot be controlled directly via 'on'/'off' commands.
+They must be managed exclusively through a Gate Controller.
 
 [[/images/tutorial19.png|door]]
 
 
 
 #### [[/images/prog_icon.png|Prog:]] Tubelib Door Block [tubelib_addons2:doorblock]
+
+> **States:**
+>   * *none*
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+>   * *none*
+<br />
+
+
+
+### Tubelib Gate Block
+[[/images/gate.png|gate]]
+
+The Gate block works in the same manner as the Door block and is used to build larger gates.
+All Gate blocks obtain a unique number which is shown as block infotext.
+This number is entered into the Gate Controller to register the block.
+The texture of the Gate block can be configured after placement with the right mouse button.
+
+**Note:** Gate blocks cannot be controlled directly via 'on'/'off' commands.
+They must be managed exclusively through a Gate Controller.
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Gate Block [tubelib_addons2:gateblock]
+
+> **States:**
+>   * *none*
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+>   * *none*
+<br />
+
+
+
+### Tubelib Gate Controller
+[[/images/gate_controller.png|gate_controller]]
+
+The Gate Controller manages up to 8 Door or Gate blocks.
+Enter the block numbers into the controller's configuration form and click "Save" to register them.
+To prevent blocks from being lost, the Gate Controller physically removes the registered blocks from
+the world and stores them in its internal inventory when the gate opens, and places them back
+when the gate closes.
+
+- **'on' command** → closes the gate (places all blocks back into the world)
+- **'off' command** → opens the gate (removes all blocks into the internal inventory)
+- **"Load gate" button** → opens the gate manually via the configuration form (same as 'off'); useful for the initial setup to verify all registered blocks are correctly recognized before automating the gate.
+
+
+
+#### [[/images/prog_icon.png|Prog:]] Tubelib Gate Controller [tubelib_addons2:gate_controller]
 
 > **States:**
 >

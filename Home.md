@@ -49,6 +49,7 @@
 * [[Tubelib Forceload Block [tubelib:forceload] | tubelib#Tubelib Forceload Block]]
 * [[Tubelib Funnel [tubelib_addons1:funnel] | addons1#Tubelib Funnel]]
 * [[Tubelib Gate Block [tubelib_addons2:gateblock] | addons2#Tubelib Gate Block]]
+* [[Tubelib Gate Controller [tubelib_addons2:gate_controller] | addons2#Tubelib Gate Controller]]
 * [[Tubelib Grinder [tubelib_addons1:grinder] | addons1#Tubelib Grinder]]
 * [[Tubelib Harvester Base [tubelib_addons1:harvester_base] | addons1#Tubelib Harvester Base]]
 * [[Tubelib Industrial Lamp 1 [tubelib_addons2:industriallamp1] | addons2#Tubelib Industrial Lamp 1]]
