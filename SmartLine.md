@@ -2,6 +2,7 @@
 
 **Table of Contents**
 * [[SmartLine Button/Switch|SmartLine#smartline-buttonswitch]]
+* [[SmartLine T-FlipFlop|SmartLine#smartline-t-flipflop]]
 * [[SmartLine Repeater|SmartLine#smartline-repeater]]
 * [[SmartLine State Collector|SmartLine#smartline-state-collector]]
 * [[SmartLine Timer|SmartLine#smartline-timer]]
@@ -36,6 +37,33 @@ You can control several blocks by means of one button. In this case all numbers 
 >
 > **Supported Commands:**
 >   * *none*
+<br />
+
+
+
+### SmartLine T-FlipFlop
+[[[/images/sl_flipflop.png]]  
+The T-FlipFlop toggles its output state on every received `on` signal.
+A control input can be configured to set (`on`) or reset (`off`) the output state directly,
+without toggling. On every state change, an `on` or `off` command is sent to all configured
+output block numbers.
+
+- **Output node numbers**: Space-separated list of target block numbers.
+- **Control input number**: A single block number whose `on` command sets and `off` command resets the output directly (bypassing the toggle logic).
+
+
+
+#### [[/images/prog_icon.png|Prog:]] SmartLine T-FlipFlop [smartline:flipflop]
+
+> **States:**
+>
+> **Features:**
+>   * *none*
+>
+> **Supported Commands:**
+> * "**control**": turn the device/block "on" or "off"
+>   * via SmartLine Controller: `switch`
+>   * via SaferLua Controller: `$send_cmnd(num, text)`
 <br />
 
 

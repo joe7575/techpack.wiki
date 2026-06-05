@@ -34,6 +34,7 @@
 * [[SmartLine Sequencer [smartline:sequencer] | SmartLine#SmartLine Sequencer]]
 * [[SmartLine Signal Tower [smartline:signaltower] | SmartLine#SmartLine Signal Tower]]
 * [[SmartLine State Collector [smartline:collector] | SmartLine#SmartLine State Collector]]
+* [[SmartLine T-FlipFlop [smartline:flipflop] | SmartLine#SmartLine T-FlipFlop]]
 * [[SmartLine Timer [smartline:timer] | SmartLine#SmartLine Timer]]
 * [[Tubelib Access Lock [tubelib_addons2:accesscontrol] | addons2#Tubelib Access Lock]]
 * [[Tubelib Autocrafter [tubelib_addons1:autocrafter] | addons1#Tubelib Autocrafter]]
