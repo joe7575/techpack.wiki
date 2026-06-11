@@ -113,9 +113,9 @@ To prevent blocks from being lost, the Gate Controller physically removes the re
 the world and stores them in its internal inventory when the gate opens, and places them back
 when the gate closes.
 
-- **'on' command** → closes the gate (places all blocks back into the world)
-- **'off' command** → opens the gate (removes all blocks into the internal inventory)
-- **"Load gate" button** → opens the gate manually via the configuration form (same as 'off'); useful for the initial setup to verify all registered blocks are correctly recognized before automating the gate.
+- **'on' command** → opens the gate (removes all blocks into the internal inventory)
+- **'off' command** → closes the gate (places all blocks back into the world)
+- **"Load gate" button** → opens the gate manually via the configuration form (same as 'on'); useful for the initial setup to verify all registered blocks are correctly recognized before automating the gate.
 
 
 
